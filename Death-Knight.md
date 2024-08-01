@@ -19,9 +19,9 @@ The Death Knight subclasses are:
 <h3>
 <a href="Death Knight - Blood"><img alt="Blood DK Icon" height="50" align="center" src="images/ClassIcons/BloodDK.png"/>Blood</a>
 &nbsp;⋅
-<a href="Death Knight - Blood"><img alt="Frost DK Icon" height="50" align="center" src="images/ClassIcons/FrostDK.png"/>Frost</a>
+<a href="Death Knight - Frost"><img alt="Frost DK Icon" height="50" align="center" src="images/ClassIcons/FrostDK.png"/>Frost</a>
 &nbsp;⋅
-<a href="Death Knight - Blood"><img alt="Unholy DK Icon" height="50" align="center" src="images/ClassIcons/UnholyDK.png"/>Unholy</a>
+<a href="Death Knight - Unholy"><img alt="Unholy DK Icon" height="50" align="center" src="images/ClassIcons/UnholyDK.png"/>Unholy</a>
 </h3>
 </span>
 
@@ -199,7 +199,7 @@ The Death Knight subclasses are:
 - [Athletics](https://bg3.wiki/wiki/Athletics), [Deception](https://bg3.wiki/wiki/Deception), [Intimidation](https://bg3.wiki/wiki/Intimidation), [Perception](https://bg3.wiki/wiki/Perception), [Sleight of Hand](https://bg3.wiki/wiki/Sleight_Of_Hand), [Survival](https://bg3.wiki/wiki/Athletics)
 
 **Starting Equipment**
-- Runed Soulblade, Acherus Knight's Mail, Acherus Knight's Greaves, Acherus Knight's Gauntlets
+- {{ get .loca "hd23a3240g5445g4f23g923fg16b6cb121258" }}, {{ get .loca "hb2c30a75g3fb5g4642g92c3gd83694b7b82d" }}, {{ get .loca "h8c149768gf29fg4699g91d3g67e953236b3d" }}, {{ get .loca "h8b40104eg7963g4426gb2efgde604c08d5c6" }}
 
 ### Rune Casting
 
@@ -233,7 +233,7 @@ The Death Knight subclasses are:
 
 - Costs 1 Action, 1 Frost Rune
 - Weapon Attack
-- Chill your weapon with icy power and strike an enemy for a bonus [1d4](# "Rune Die") Cold damage and slow their movement speed by 3m for 2 turns.
+- {{ getf .loca "h448adaceg9464g44a0g96b4ga01a6f757b7b" "[1d4](# \"Rune Die\") Cold damage" "3m" }}
 
 
 <img align="left" alt="Death Strike Icon" height="40" src="images/ControllerIcons/skills_png/Action_DeathKnight_DeathStrike.png" />
@@ -241,7 +241,7 @@ The Death Knight subclasses are:
 ### Death Strike
 - Costs 1 Action, 1 Blood Rune
 - Weapon Attack
-- A deadly strike that deals an extra [1d4](# "Rune Die") Force damage and heals you for [2d4](# "2 Rune Die"). If you already have full hit points, gain [4](# "Rune Die Total") temporary hit points instead.
+- {{ getf .loca "hdf823ca8g47feg4126g96d4gb5c0d30fc627" "[1d4](# \"Rune Die\") Force damage" "[2d4](# \"2 Rune Die\")" "[4](# \"Rune Die Total\")" }}
 
 
 <img align="left" alt="Death Coil Icon" height="40" src="images/ControllerIcons/skills_png/Action_DeathKnight_DeathCoil.png" />
@@ -249,39 +249,39 @@ The Death Knight subclasses are:
 ### Death Coil
 - Costs 1 Action, 1 Unholy Rune
 - Constitution Save, Half Damage on Success
-- Fire a blast of unholy energy, causing [3d4](# "3 Rune Die") Necrotic damage to an enemy target or restoring [3d4](# "3 Rune Die") hit points to an allied Undead target.
+- {{ getf .loca "h1f4eae18g1fe5g4567g9b5cg431d4f8d69bf" "[3d4](# \"3 Rune Die\") Necrotic damage" "[3d4](# \"3 Rune Die\") hit points" }}
 
 ### Lichborne
 
-You are considered to be Undead. You can't be Poisoned and are immune to many mind altering spells, but can't be healed by many traditional healing spells.
+{{ get .loca "hd2638eddg73ccg4effgbb1ag62cd837b48cb" }}
 
 *Note: This passive is not learned when [Multiclassing](https://bg3.wiki/wiki/Classes#Multiclassing) into Death Knight; only if you are a Death Knight at Level 1*
 
 ## Level 2
 
 [**Fighting Style**](https://bg3.wiki/wiki/Fighting_Style)
-- [Defence](https://bg3.wiki/wiki/Defence)
-  - You gain a +1 bonus to [Armour Class](https://bg3.wiki/wiki/Armour_Class) while wearing [Armour](https://bg3.wiki/wiki/Armour).
-- [Great Weapon Fighting](https://bg3.wiki/wiki/Great_Weapon_Fighting)
+- [ <img src="https://bg3.wiki/w/images/thumb/e/e2/Defence_Icon.webp/50px-Defence_Icon.webp.png" height="25" align="top" /> Defence](https://bg3.wiki/wiki/Defence)
+  - You gain a +1 bonus to [ <img src="https://bg3.wiki/w/images/a/ae/Armour_Class_Icon.png" height="25" align="top" /> Armour Class](https://bg3.wiki/wiki/Armour_Class) while wearing [Armour](https://bg3.wiki/wiki/Armour).
+- [ <img src="https://bg3.wiki/w/images/thumb/1/1f/Great_Weapon_Fighting_Icon.webp/50px-Great_Weapon_Fighting_Icon.webp.png" height="25" align="top" /> Great Weapon Fighting](https://bg3.wiki/wiki/Great_Weapon_Fighting)
   - When you roll a 1 or 2 on a damage die for an attack with a **Two-Handed** melee weapon, that die is rerolled once.
-- [Two-Weapon Fighting](https://bg3.wiki/wiki/Two-Weapon_Fighting)
+- [ <img src="https://bg3.wiki/w/images/thumb/5/54/Two-Weapon_Fighting_Icon.webp/50px-Two-Weapon_Fighting_Icon.webp.png" height="25" align="top" /> Two-Weapon Fighting](https://bg3.wiki/wiki/Two-Weapon_Fighting)
   - When you make an offhand attack, you can add your [Ability Modifier](https://bg3.wiki/wiki/Ability_Modifier) to the damage of the attack.
 
 ### Runeforging
 
-You gain the ability to engrave runes onto your weapons to enhance them with magical effects.
+{{ get .loca "h1dcb24acg6d03g4a45gbe65g9689080eb3e3" }}
 
 #### Rune of Razorice
 
-Engrave your weapon(s) with a rune that adds 1 Cold damage to attacks.
+{{ getf .loca "ha7dc3e14gc3b1g47c7gb454g5a2ca7ff2988" "1 Cold damage" }}
 
 #### Rune of the Fallen Crusader
 
-Engrave your weapon(s) with a rune that restores 1 hit point when you hit an enemy in combat.
+{{ getf .loca "hf14f6741g6c07g4322ga0edg5bb580209a8b" "1 hit point" }}
 
 #### Rune of the Stoneskin Gargoyle
 
-Engrave your weapon with a rune that gives its wielder +1 [Armour Class](https://bg3.wiki/wiki/Armour_Class). Works only for weapons being wielded with two hands.
+{{ getf .loca "h2bd24ad6gf5c5g4ecag8e1cgf4e281da8d22" | replace "Armour Class" "[Armour Class](https://bg3.wiki/wiki/Armour_Class)" }}
 
 ## Level 3
 
