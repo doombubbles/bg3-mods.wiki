@@ -52,7 +52,7 @@ Runes:
 
 ### Blood Shield
 
-While you have temporary <img src='https://bg3.wiki/w/images/thumb/a/ac/Healing_Icon.png/50px-Healing_Icon.png' height='25' align='top' />hit points, all <img src='https://bg3.wiki/w/images/7/7d/Bludgeoning_Damage_Icon.png' height='25' align='top' alt='Bludgeoning Damage' /> Bludgeoning, <img src='https://bg3.wiki/w/images/0/0b/Piercing_Damage_Icon.png' height='25' align='top' alt='Piercing Damage' /> Piercing and <img src='https://bg3.wiki/w/images/f/f0/Slashing_Damage_Icon.png' height='25' align='top' alt='Slashing Damage' /> Slashing damage you take is reduced by 1.
+While you have [<img src='https://bg3.wiki/w/images/2/25/HP_Icon.png' height='25' align='top' />**temporary hit points**](https://bg3.wiki/wiki/temporary_hit_points), all <img src='https://bg3.wiki/w/images/7/7d/Bludgeoning_Damage_Icon.png' height='25' align='top' alt='Bludgeoning Damage' />Bludgeoning, <img src='https://bg3.wiki/w/images/0/0b/Piercing_Damage_Icon.png' height='25' align='top' alt='Piercing Damage' />Piercing and <img src='https://bg3.wiki/w/images/f/f0/Slashing_Damage_Icon.png' height='25' align='top' alt='Slashing Damage' />Slashing damage you take is reduced by 1.
 
 This bonus increases to 2 at Level 8 and to 3 at Level 12.
 
@@ -79,7 +79,7 @@ Runes:
 
 ### Dark Succor
 
-Whenever you kill an enemy, your next <a href='Death Knight Spells#Death Strike'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathStrike.png' height='25' align='top' alt='Action_DeathKnight_DeathStrike.png' /> Death Strike</a> does not consume a Blood Rune.
+Whenever you kill an enemy, your next **<a href='Death Knight Spells#Death-Strike'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathStrike.png' height='25' align='top' alt='Action_DeathKnight_DeathStrike.png' />Death Strike</a>** does not consume a **Blood Rune**.
 
 ## Level 7
 
@@ -113,7 +113,7 @@ Runes:
 
 ### Crimson Scourge
 
-<a href='#Dark Succor'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathStrike.png' height='25' align='top' alt='Action_DeathKnight_DeathStrike.png' /> Dark Succor</a> also makes your next <a href='Death Knight Spells#Death and Decay'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathAndDecay.png' height='25' align='top' alt='Action_DeathKnight_DeathAndDecay.png' /> Death and Decay</a> consume no Runes, or your next <a href='Death Knight Spells#Death and Decay'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathAndDecay.png' height='25' align='top' alt='Action_DeathKnight_DeathAndDecay.png' /> Death and Decay</a> Recast consume no resources.
+**<a href='Death Knight - Blood#Dark-Succor'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathStrike.png' height='25' align='top' alt='Action_DeathKnight_DeathStrike.png' />Dark Succor</a>** also makes your next **<a href='Death Knight Spells#Death-and-Decay'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathAndDecay.png' height='25' align='top' alt='Action_DeathKnight_DeathAndDecay.png' />Death and Decay</a>** consume no **Runes**, or your next **<a href='Death Knight Spells#Death-and-Decay'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathAndDecay.png' height='25' align='top' alt='Action_DeathKnight_DeathAndDecay.png' />Death and Decay</a> Recast** consume no resources.
 
 ## Level 11
 
@@ -142,10 +142,10 @@ You gain power that rivals even that of the Lich that turned you. Choose one of 
 
 #### Empower Rune Weapon
 
-When attacking with a <a href='Death Knight#Runeforging'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_Runeforging.png' height='25' align='top' alt='Action_DeathKnight_Runeforging.png' /> Runeforged</a> weapon, you deal an additional 1d8 <img src='https://bg3.wiki/w/images/d/d1/Force_Damage_Icon.png' height='25' align='top' alt='Force Damage' /> Force damage.
+When attacking with a <a href='Death Knight#Runeforging'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_Runeforging.png' height='25' align='top' alt='Action_DeathKnight_Runeforging.png' />Runeforged</a> weapon, you deal an additional 1d8 <img src='https://bg3.wiki/w/images/d/d1/Force_Damage_Icon.png' height='25' align='top' alt='Force Damage' />Force damage.
 
 <img src="images/ControllerIcons/skills_png/Status_DeathKnight_BoneShield.png" height="40" align="left" alt="Status_DeathKnight_BoneShield.png" />
 
 #### Carnage
 
-While you have [temporary <img src='https://bg3.wiki/w/images/thumb/a/ac/Healing_Icon.png/50px-Healing_Icon.png' height='25' align='top' />hit points](https://bg3.wiki/wiki/temporary_hit_points), you can cast Rune spells as a <img src='https://bg3.wiki/w/images/c/c9/Bonus_Action_Icon.png' height='25' align='top' alt='ActionPoint' />Bonus Action.
+While you have **[temporary hit points](https://bg3.wiki/wiki/temporary_hit_points)**, you can cast Rune spells as a **<img src='https://bg3.wiki/w/images/c/c9/Bonus_Action_Icon.png' height='25' align='top' alt='ActionPoint' />Bonus Action**.

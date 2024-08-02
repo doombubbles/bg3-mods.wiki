@@ -7,10 +7,11 @@
 
 #### New Classes
 
-- [[ **Death Knight** | Death-Knight ]]
+- **[[ Death Knight | Death-Knight ]]**
   - [[ Blood | Death-Knight---Blood ]]
   - [[ Frost | Death-Knight---Frost ]]
   - [[ Unholy | Death-Knight---Unholy ]]
+  - [[ Spell List | Death-Knight-Spells ]]
 - [[ Witch | Witch ]]
 
 #### New Subclasses

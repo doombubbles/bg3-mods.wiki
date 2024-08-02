@@ -45,7 +45,7 @@ alt="Action_DeathKnight_Frostscythe.png" /> Frostscythe</a>
 
 ### Frozen Heart
 
-The <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' /> Cold damage dealt by your Rune spells is increased by %s.
+The <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold damage dealt by your Rune spells is increased by %s.
 
 This bonus increases to 2 at Level 8 and to 3 at Level 12.
 
@@ -72,7 +72,7 @@ Runes:
 
 ### Rime
 
-When you land a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) on a creature, your next <a href='Death Knight Spells#Howling Blast'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_HowlingBlast.png' height='25' align='top' alt='Action_DeathKnight_HowlingBlast.png' /> Howling Blast</a> has no resource cost.
+When you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)** on a creature, your next **<a href='Death Knight Spells#Howling-Blast'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_HowlingBlast.png' height='25' align='top' alt='Action_DeathKnight_HowlingBlast.png' />Howling Blast</a>** has no resource cost.
 
 ## Level 7
 
@@ -114,7 +114,7 @@ Runes:
 
 ### Killing Machine
 
-Your next <a href='Death Knight Spells#Obliterate'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_Obliterate.png' height='25' align='top' alt='Action_DeathKnight_Obliterate.png' /> Obliterate</a> or <a href='Death Knight Spells#Frostscythe'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_Frostscythe.png' height='25' align='top' alt='Action_DeathKnight_Frostscythe.png' /> Frostscythe</a> will be a guaranteed [Critical Hit](https://bg3.wiki/wiki/Critical_Hit).
+Your next **<a href='Death Knight Spells#Obliterate'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_Obliterate.png' height='25' align='top' alt='Action_DeathKnight_Obliterate.png' />Obliterate</a>** or **<a href='Death Knight Spells#Frostscythe'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_Frostscythe.png' height='25' align='top' alt='Action_DeathKnight_Frostscythe.png' />Frostscythe</a>** will be a guaranteed **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)**.
 
 Usable Once per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
 
@@ -145,10 +145,10 @@ You gain power that rivals even that of the Lich that turned you. Choose one of 
 
 #### Empower Rune Weapon
 
-When attacking with a <a href='Death Knight#Runeforging'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_Runeforging.png' height='25' align='top' alt='Action_DeathKnight_Runeforging.png' /> Runeforged</a> weapon, you deal an additional 1d8 <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' /> Cold damage.
+When attacking with a <a href='Death Knight#Runeforging'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_Runeforging.png' height='25' align='top' alt='Action_DeathKnight_Runeforging.png' />Runeforged</a> weapon, you deal an additional 1d8 <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold damage.
 
 <img src="images/ControllerIcons/skills_png/Action_DeathKnight_Obliterate.png" height="40" align="left" alt="Action_DeathKnight_Obliterate.png" />
 
 #### Obliteration
 
-When you hit a creature with <a href='Death Knight Spells#Obliterate'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_Obliterate.png' height='25' align='top' alt='Action_DeathKnight_Obliterate.png' /> Obliterate</a>, refund 1 Frost Rune. On a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit), refund 2.
+When you hit a creature with **<a href='Death Knight Spells#Obliterate'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_Obliterate.png' height='25' align='top' alt='Action_DeathKnight_Obliterate.png' />Obliterate</a>**, refund 1 **Frost Rune**. On a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)**, refund 2.

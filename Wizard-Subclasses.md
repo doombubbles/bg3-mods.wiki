@@ -32,7 +32,7 @@
 *"Beyond the eight traditional schools of magic, Wizards can also specialize in manipulating the very weave itself."*
 
 #### Level 2
-- Clearcasting: Whenever you expend a spell slot in combat, you have a chance based on the spell's level to gain Clearcasting, allowing you to cast your next spell without expending a spell slot.
+- Clearcasting: Whenever you expend a **spell slot** in combat, you have a chance based on the spell's level to gain **Clearcasting**, allowing you to cast your next spell without expending a **spell slot**.
 
 #### Level 6
 - Savant: You regain your Arcane Recovery charges on a Short Rest.
