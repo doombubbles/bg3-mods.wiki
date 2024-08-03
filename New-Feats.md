@@ -11,3 +11,5 @@
 **Slasher** - Once per turn, when you deal slashing damage to a creature, reduce its movement speed for a turn. When you crit with slashing damage, the target's attacks have disadvantage for 1 turn. Increase STR or DEX by 1.
 
 **Double Fist Puncher** - While you have nothing in your main hand and off hand, toggle to make unarmed attacks have a -5 to hit but deal +10 damage.
+
+**Heavy Weapon Master** - When you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)** or kill a target with a **Heavy** weapon you're **Proficient** with, you can make another attack with it as a **bonus action** that turn. When attacking with a **Heavy** weapon you're **Proficient** with, add your **Proficiency Bonus** to the damage. Your **<img src="https://bg3.wiki/w/images/thumb/4/43/Strength_Small_Icon.png/50px-Strength_Small_Icon.png" height="25" align="top" alt="Strength" />Strength** or **<img src="https://bg3.wiki/w/images/thumb/d/d1/Dexterity_Small_Icon.png/50px-Dexterity_Small_Icon.png" height="25" align="top" alt="Dexterity" /> Dexterity** increases by 1, to a maximum of 20.
