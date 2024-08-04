@@ -40,6 +40,8 @@ These changes will apply to other mods if you have DoombubblesTweaks below them 
 
 Arcana Domain now gets Mage Armor instead of Detect Magic, Counterspell instead of Dispel Magic, Polymoprh instead of Arcane Eye as domain spells.
 
+Their Channel Divinity also now correctly starts Banishing creatures at 5th level like in tabletop
+
 #### Artificer
 
 Arcane Firearm changed to "You know how to utilize a staff as an arcane firearm--a conduit for your destructive spells. While wielding a staff, you can add an extra 1d8 to damage rolls with your spells."
