@@ -24,7 +24,7 @@
 ### Death Coil
 - Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 1 <img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_UnholyRune.png" height="25" align="top" alt="UnholyRune" />Unholy Rune
 - [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), Half Damage on Success, 12m Range
-- Fire a blast of unholy energy, causing [3d4](## '3 Rune Die') <img src='https://bg3.wiki/w/images/3/39/Necrotic_Damage_Icon.png' height='25' align='top' alt='Necrotic Damage' />Necrotic damage to an enemy target or restoring [3d4](## '3 Rune Die') hit points to an allied Undead target.
+- <img src='https://bg3.wiki/w/images/8/84/Fire_Damage_Icon.png' height='25' align='top' alt='Fire Damage' />Fire a blast of unholy energy, causing [3d4](## '3 Rune Die') <img src='https://bg3.wiki/w/images/3/39/Necrotic_Damage_Icon.png' height='25' align='top' alt='Necrotic Damage' />Necrotic damage to an enemy target or restoring [3d4](## '3 Rune Die') hit points to an allied Undead target.
 
 ## Available Level 2
 

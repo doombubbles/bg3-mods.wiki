@@ -1,0 +1,35 @@
+<img align="right" alt="Arcane Wizard Class Icon" height="150" src="images/ClassIcons/Arcane.png" />
+
+**Arcane** is a modded Subclass of [Wizard](https://bg3.wiki/wiki/Wizard) that focuses on utilizing [ <img src="https://bg3.wiki/w/images/thumb/0/04/Arcane_Recovery_Charges_Icons.png/25px-Arcane_Recovery_Charges_Icons.png" height="25" align="top" alt="ArcaneRecovery" /> Arcane Recovery](https://bg3.wiki/wiki/Arcane_Recovery) and generally being able to cast additional spells.
+
+<h3>
+
+> "Beyond the eight traditional schools of magic, Wizards can also specialize in manipulating the very weave itself."
+
+</h3>
+
+# Subclass Features
+
+## Level 2
+
+<img src="https://bg3.wiki/w/images/4/40/PassiveFeature_RitualCaster_MemorizeSpells.png" height="40" align="left" alt="Memorize Spells" />
+
+### Clearcasting
+
+Whenever you expend a **spell slot** in combat, you have a chance based on the spell's level to gain **Clearcasting**, allowing you to cast your next spell without expending a **spell slot**.
+
+## Level 6
+
+<img src="https://bg3.wiki/w/images/b/b6/Spell_Slot_Restoration_Icon.webp" height="40" align="left" alt="Spell Slot Restoration" />
+
+### Savant
+
+You now regain all your **<img src='https://bg3.wiki/w/images/thumb/0/04/Arcane_Recovery_Charges_Icons.png/25px-Arcane_Recovery_Charges_Icons.png' height='25' align='top' alt='Arcane Receovery' />Arcane Recovery Charges** after a **[Short Rest](https://bg3.wiki/wiki/Short_Rest)**.
+
+## Level 10
+
+<img src="https://bg3.wiki/w/images/8/8e/Arcane_Eye_Icon.webp" height="40" align="left" alt="Arcane Eye" />
+
+### Arcane Intellect
+
+You and other members of your party gain a +2 bonus to **Intelligence** to a maximum of 22.
