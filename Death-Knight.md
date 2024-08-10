@@ -262,6 +262,10 @@ You are considered to be Undead. You can't be **Poisoned** and are immune to man
 
 You gain the ability to engrave runes onto your weapons to enhance them with magical effects.
 
+Runes do not have any effect if their wielders do not have the ability to **Runeforge**.
+
+Runes are more powerful when forged on **[Runeblades](#runeblades)**.
+
 <img align="left" alt="Action_DeathKnight_Razorice.png" height="40" src="images/ControllerIcons/skills_png/Action_DeathKnight_Razorice.png" />
 
 #### Rune of Razorice
@@ -278,7 +282,22 @@ Engrave your weapon(s) with a rune that restores 1 <img src='https://bg3.wiki/w/
 
 #### Rune of the Stoneskin Gargoyle
 
-Engrave your weapon with a rune that gives its wielder +1 **[Armour Class](https://bg3.wiki/wiki/Armour_Class)**. Works only for weapons being wielded with two hands.
+Engrave your weapon with a rune that gives its wielder +%!s(MISSING) to Strength and Constituion **Saving Throws**. Works only for weapons being wielded with two hands.
+
+
+<img src="https://bg3.wiki/w/images/9/92/Adamantine_Longsword_Unfaded_Icon.png" height="40" align="left" alt="" />
+
+#### Runeblades
+
+The Death Knight starter longsword "Runed Soulblade" is a special weapon classified as a **Runeblade**.
+
+When **Runeforged**, this weapon grows in power, as do the applied Runes.
+
+When a Rune is applied, this becomes Magical. At 4th Death Knight level, this gains up to a +1 Enchantment, increasing to +2 at 7th level and +3 at 10th level.
+
+These enchantments also increase the power of applied Runes.
+
+**More Runeblades may be added in the future**
 
 ### Rune Spells Known: 2
 

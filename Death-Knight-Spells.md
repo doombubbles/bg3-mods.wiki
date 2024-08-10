@@ -93,7 +93,7 @@
 ### Sacrifical Pact
 - Costs 1 <img src="https://bg3.wiki/w/images/c/c9/Bonus_Action_Icon.png" height="25" align="top" alt="ActionPoint" />Bonus Action, 1 <img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_BloodRune.png" height="25" align="top" alt="BloodRune" />Blood Rune
 - 9m Range
-- Destroy a summoned Undead ally to recover a third of your <img src='https://bg3.wiki/w/images/thumb/a/ac/Healing_Icon.png/50px-Healing_Icon.png' height='25' align='top' />**hit points**.
+- Destroy a summoned Undead ally to recover half your <img src='https://bg3.wiki/w/images/thumb/a/ac/Healing_Icon.png/50px-Healing_Icon.png' height='25' align='top' />**hit points**.
 
 ### Blood Only
 
@@ -147,7 +147,7 @@
 ### Outbreak
 - Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 1 <img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_UnholyRune.png" height="25" align="top" alt="UnholyRune" />Unholy Rune
 - <img src="https://bg3.wiki/w/images/thumb/6/6b/Constitution_Small_Icon.png/50px-Constitution_Small_Icon.png" height="25" align="top" alt="Constitution" />Constitution [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), 9m range, 3m AOE
-- Deal [3d4](## '3 Rune Die') <img src='https://bg3.wiki/w/images/3/39/Necrotic_Damage_Icon.png' height='25' align='top' alt='Necrotic Damage' />Necrotic damage to target and infect it and nearby enemies with **<a href='Death Knight Spells#Virulent-Plague'> <img src='images/ControllerIcons/skills_png/Status_DeathKnight_VirulentPlague.png' height='25' align='top' alt='Status_DeathKnight_VirulentPlague.png' />Virulent Plague</a>**.
+- Deal [3d4](## '3 Rune Die') <img src='https://bg3.wiki/w/images/3/39/Necrotic_Damage_Icon.png' height='25' align='top' alt='Necrotic Damage' />Necrotic damage to the target and infect it and nearby enemies with **<a href='Death Knight Spells#Virulent-Plague'> <img src='images/ControllerIcons/skills_png/Status_DeathKnight_VirulentPlague.png' height='25' align='top' alt='Status_DeathKnight_VirulentPlague.png' />Virulent Plague</a>**.
 - Full damage and 5 turn duration on failed save, half damage and 2 turn duration on succeeded save
 
 
