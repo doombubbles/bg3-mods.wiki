@@ -71,7 +71,7 @@ You pick new Fury attacks to know at Levels 3, 6 and 10.
 ### Bloodthirst
 - Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 1 <img src="https://bg3.wiki/w/images/thumb/d/d6/Rage_Charges_Icons.png/27px-Rage_Charges_Icons.png" height="25" align="top" alt="RageCharges" />Rage charge on hit
 - Weapon Attack
-- Assault the target in a bloodthirsty craze, restoring 1d6 + Barbarian Level <img src='https://bg3.wiki/w/images/thumb/a/ac/Healing_Icon.png/50px-Healing_Icon.png' height='25' align='top' />**hit points**.
+- Assault the target in a bloodthirsty craze, restoring some of your health.%!(EXTRA string=1d6 + Barbarian Level <img src='https://bg3.wiki/w/images/thumb/a/ac/Healing_Icon.png/50px-Healing_Icon.png' height='25' align='top' />**hit points**)
 
 
 <img src="https://bg3.wiki/w/images/1/12/Action_Barbarian_FrenziedStrike.png" height="40" align="left" alt="" />

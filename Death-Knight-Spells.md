@@ -24,7 +24,7 @@
 ### Death Coil
 - Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 1 <img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_UnholyRune.png" height="25" align="top" alt="UnholyRune" />Unholy Rune
 - [Constitution](https://bg3.wiki/wiki/Constitution) [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), Half Damage on Success, 12m Range
-- <img src='https://bg3.wiki/w/images/8/84/Fire_Damage_Icon.png' height='25' align='top' alt='Fire Damage' />Fire a blast of unholy energy, causing [3d4](## '3 Rune Die') <img src='https://bg3.wiki/w/images/3/39/Necrotic_Damage_Icon.png' height='25' align='top' alt='Necrotic Damage' />Necrotic damage to an enemy target or restoring [3d4](## '3 Rune Die') hit points to an allied Undead target.
+- Release a blast of unholy energy, causing [3d4](## '3 Rune Die') <img src='https://bg3.wiki/w/images/3/39/Necrotic_Damage_Icon.png' height='25' align='top' alt='Necrotic Damage' />Necrotic damage to an enemy target or restoring [3d4](## '3 Rune Die') hit points to an allied Undead target.
 
 ## Available Level 2
 
@@ -178,10 +178,12 @@
 - Create a barrier that makes creatures inside **[Resistant](https://bg3.wiki/wiki/Resistance)** to all damage that is not <img src='https://bg3.wiki/w/images/7/7d/Bludgeoning_Damage_Icon.png' height='25' align='top' alt='Bludgeoning Damage' />Bludgeoning, <img src='https://bg3.wiki/w/images/0/0b/Piercing_Damage_Icon.png' height='25' align='top' alt='Piercing Damage' />Piercing or <img src='https://bg3.wiki/w/images/f/f0/Slashing_Damage_Icon.png' height='25' align='top' alt='Slashing Damage' />Slashing.
 
 
+## Available Level 9
+
 <img src="images/ControllerIcons/skills_png/Action_DeathKnight_DarkTransformation.png" height="40" align="left" alt="Action_DeathKnight_DarkTransformation.png" />
 
 ### Dark Transformation
-- Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 3 <img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_UnholyRune.png" height="25" align="top" alt="UnholyRune" />Unholy Runes
+- Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 4 <img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_UnholyRune.png" height="25" align="top" alt="UnholyRune" />Unholy Runes
 - 3m range
 - Destroy a summoned Undead ally to transform it into a stronger one.
   - [Zombie](https://bg3.wiki/wiki/Zombie) -> [Ghoul](https://bg3.wiki/wiki/Ghoul_(Animate_Dead))
@@ -243,7 +245,7 @@
 - Cast [False Life](https://bg3.wiki/wiki/False_Life) as a 1st level "spell"
 
 
-<img src="https://bg3.wiki/w/images/6/62/Bane_Spell_Icon.webp" height="40" align="left" alt="" />
+<img src="https://bg3.wiki/w/images/1/19/Bane_spell_Icon.webp" height="40" align="left" alt="" />
 
 ### Scourge
 - Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 1 <img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_BloodRune.png" height="25" align="top" alt="BloodRune" /><img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_FrostRune.png" height="25" align="top" alt="FrostRune" /><img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_UnholyRune.png" height="25" align="top" alt="UnholyRune" /> Any Rune
@@ -283,11 +285,11 @@
 - Cast [Hold Person](https://bg3.wiki/wiki/Hold_Person) as a 2nd level "spell"
 
 
-<img src="https://bg3.wiki/w/images/9/91/Animate_Dead_Skeleton_Icon.webp" height="40" align="left" alt="" />
+<img src="https://bg3.wiki/w/images/1/16/Ray_Of_Enfeeblement_Icon.png" height="40" align="left" />
 
-### Raise Dead
-- Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 2 <img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_UnholyRune.png" height="25" align="top" alt="UnholyRune" />Unholy Runes per corpse
-- Cast [Animate Dead](https://bg3.wiki/wiki/Animate_Dead) as a 2nd level "spell"
+### Enfeeble
+- Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 2 <img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_UnholyRune.png" height="25" align="top" alt="UnholyRune" />Unholy Runes
+- Cast [Ray of Enfeeblement](https://bg3.wiki/wiki/Ray_of_Enfeeblement) as a 2nd level "spell"
 
 
 <img src="images/ControllerIcons/skills_png/Action_DeathKnight_RaiseAlly.png" height="40" align="left" alt="Action_DeathKnight_RaiseAlly.png" />
@@ -298,6 +300,12 @@
 
 
 ## 3 Rune
+
+<img src="https://bg3.wiki/w/images/9/91/Animate_Dead_Skeleton_Icon.webp" height="40" align="left" alt="" />
+
+### Raise Dead
+- Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 2 <img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_UnholyRune.png" height="25" align="top" alt="UnholyRune" />Unholy Runes per corpse
+- Cast [Animate Dead](https://bg3.wiki/wiki/Animate_Dead) as a 2nd level "spell"
 
 
 <img src="https://bg3.wiki/w/images/8/85/Vampiric_Touch_Icon.webp" height="40" align="left" alt="" />

@@ -45,7 +45,7 @@ alt="Action_DeathKnight_Frostscythe.png" /> Frostscythe</a>
 
 ### Frozen Heart
 
-The <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold damage dealt by your Rune spells is increased by %s.
+Your spells and Rune abilities deal additional <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold damage equal to your **Proficiency Bonus**.%!(EXTRA string=1)
 
 This bonus increases to 2 at Level 8 and to 3 at Level 12.
 
@@ -72,7 +72,7 @@ Runes:
 
 ### Rime
 
-When you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)** on a creature, your next **<a href='Death Knight Spells#Howling-Blast'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_HowlingBlast.png' height='25' align='top' alt='Action_DeathKnight_HowlingBlast.png' />Howling Blast</a>** has no resource cost.
+Once per turn, when you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)** on a creature, your next **<a href='Death Knight Spells#Howling-Blast'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_HowlingBlast.png' height='25' align='top' alt='Action_DeathKnight_HowlingBlast.png' />Howling Blast</a>** has no resource cost.
 
 ## Level 7
 
@@ -151,4 +151,4 @@ When attacking with a <a href='Death Knight#Runeforging'> <img src='images/Contr
 
 #### Obliteration
 
-When you hit a creature with **<a href='Death Knight Spells#Obliterate'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_Obliterate.png' height='25' align='top' alt='Action_DeathKnight_Obliterate.png' />Obliterate</a>**, refund 1 **Frost Rune**. On a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)**, refund 2.
+Once per turn, when you hit a creature with **<a href='Death Knight Spells#Obliterate'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_Obliterate.png' height='25' align='top' alt='Action_DeathKnight_Obliterate.png' />Obliterate</a>**, refund 1 **Frost Rune**. If it's a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)**, refund 2.

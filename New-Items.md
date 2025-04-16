@@ -1,5 +1,5 @@
 
-**Sacred Ring** - Gain the [Potent Cantrips](https://bg3.wiki/wiki/Potent_Cantrips) passive. Drops from the Scared Boar on the Ravaged Beach.
+**Sacred Ring** - Your Sacred Flame still does half damage on a failed save. Drops from the Scared Boar on the Ravaged Beach.
 
 **Ring of Unreasonable Force** - Whenever you deal Force damage to a creature, you can push the creature up to 3m away from you. Found as loot from one of the (yellow lootable) Flaming Fist Bodies in Waukeen's Rest.
 

@@ -217,7 +217,7 @@ The Death Knight subclasses are:
 - Death Knight Spells are Always Prepared. In exchange, Death Knights know fewer Spells at low levels.
 
 **Rune Casting**
-- Instead of spell slots, Death Knights use <img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_BloodRune.png" height="25" align="top" alt="BloodRune" /> Blood, <img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_FrostRune.png" height="25" align="top" alt="FrostRune" /> Frost, and <img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_UnholyRune.png" height="25" align="top" alt="UnholyRune" /> Unholy Runes to cast rune "spells"[*](# "Like Way of the Four Elements 'spells', these do not have the IsSpell tag and are considred Class Actions.").
+- Instead of spell slots, Death Knights use <img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_BloodRune.png" height="25" align="top" alt="BloodRune" /> Blood, <img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_FrostRune.png" height="25" align="top" alt="FrostRune" /> Frost, and <img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_UnholyRune.png" height="25" align="top" alt="UnholyRune" /> Unholy Runes to cast rune "spells"[*](# "Like Way of the Four Elements 'spells', these do not have the `IsSpell` tag and are instead considered Class Actions.").
 - Death Knights have a limited number of Runes, but regain them by taking a [Short Rest](https://bg3.wiki/wiki/Short_Rest) or [Long Rest](https://bg3.wiki/wiki/Long_Rest).
 - Death Knights learn higher level spells than other Martial/Caster hybrids, but they can't use them as often.
 
@@ -282,7 +282,7 @@ Engrave your weapon(s) with a rune that restores 1 <img src='https://bg3.wiki/w/
 
 #### Rune of the Stoneskin Gargoyle
 
-Engrave your weapon with a rune that gives its wielder +%!s(MISSING) to Strength and Constituion **Saving Throws**. Works only for weapons being wielded with two hands.
+Engrave your weapon with a rune that gives its wielder +1 to Strength and Constituion **Saving Throws**. Works only for weapons being wielded with two hands.
 
 
 <img src="https://bg3.wiki/w/images/9/92/Adamantine_Longsword_Unfaded_Icon.png" height="40" align="left" alt="" />
@@ -310,7 +310,7 @@ These enchantments also increase the power of applied Runes.
 <a href="Death Knight Spells#Abomination-Limb"> <img src="https://bg3.wiki/w/images/3/3e/Arms_of_Hadar_Icon.webp" height="25" align="top" /> Abomination Limb</a>,
 <a href="Death Knight Spells#Deaths-Advance"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_DeathsAdvance.png" height="25" align="top" alt="Action_DeathKnight_DeathsAdvance.png" /> Death's Advance</a>,
 <a href="Death Knight Spells#Gloom-Ward"> <img src="https://bg3.wiki/w/images/f/f2/False_Life_Icon.webp" height="25" align="top" /> Gloom Ward</a>,
-<a href="Death Knight Spells#Scourge"> <img src="https://bg3.wiki/w/images/6/62/Bane_Spell_Icon.webp" height="25" align="top" /> Scourge</a>,
+<a href="Death Knight Spells#Scourge"> <img src="https://bg3.wiki/w/images/1/19/Bane_spell_Icon.webp" height="25" align="top" /> Scourge</a>,
 <a href="Death Knight Spells#Chains-of-Ice"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_ChainsOfIce.png" height="25" align="top" alt="Action_DeathKnight_ChainsOfIce.png" /> Chains of Ice</a>,
 <a href="Death Knight Spells#Dark-Command"> <img src="https://bg3.wiki/w/images/7/7f/Command_Halt_Icon.webp" height="25" align="top" /> Dark Command</a>,
 <a href="Death Knight Spells#Evenly-Matched"> <img src="https://bg3.wiki/w/images/7/73/Compelled_Duel_Icon.webp" height="25" align="top" /> Evenly Matched</a>,
@@ -434,7 +434,7 @@ These enchantments also increase the power of applied Runes.
             New Rune Spells:
             <ul>
               <li>
-                <a href="Death Knight Spells#Raise-Dead"> <img src="https://bg3.wiki/w/images/9/91/Animate_Dead_Skeleton_Icon.webp" height="25" align="top" /> Raise Dead</a>
+                <a href="Death Knight Spells#Enfeeble"> <img src="https://bg3.wiki/w/images/1/16/Ray_Of_Enfeeblement_Icon.png" height="25" align="top" /> Enfeeble</a>
               </li>
             </ul>
           </li>
@@ -579,13 +579,13 @@ Extra Attack
             New Rune Spells:
             <ul>
               <li>
-                <a href="Death Knight Spells#Dark-Transformation"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_DarkTransformation.png" height="25" align="top" alt="Action_DeathKnight_DarkTransformation.png" /> Dark Transformation</a>
-              </li>
-              <li>
                 <a href="Death Knight Spells#Raise-Ally"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_RaiseAlly.png" height="25" align="top" alt="Action_DeathKnight_RaiseAlly.png" /> Raise Ally</a>
               </li>
               <li>
                 <a href="Death Knight Spells#Unholy-Aura"> <img src="images/ControllerIcons/skills_png/Spell_Conjuration_SpiritGuardians_Necrotic.png" height="25" align="top" alt="Spell_Conjuration_SpiritGuardians_Necrotic.png" /> Unholy Aura</a>
+              </li>
+              <li>
+                <a href="Death Knight Spells#Raise-Dead"> <img src="https://bg3.wiki/w/images/9/91/Animate_Dead_Skeleton_Icon.webp" height="25" align="top" /> Raise Dead</a>
               </li>
             </ul>
           </li>
@@ -694,6 +694,7 @@ Extra Attack
         (none)
       </td>
       <td>
+        New Rune Spells:
         <ul>
           <li>
             <a href="Death Knight Spells#Avalanche"> <img src="https://bg3.wiki/w/images/9/9b/Ice_Storm_Icon.webp" height="25" align="top" /> Avalanche</a>
@@ -701,7 +702,11 @@ Extra Attack
         </ul>
       </td>
       <td>
+        New Rune Spells:
         <ul>
+          <li>
+            <a href="Death Knight Spells#Dark-Transformation"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_DarkTransformation.png" height="25" align="top" alt="Action_DeathKnight_DarkTransformation.png" /> Dark Transformation</a>
+          </li>
           <li>
             <a href="Death Knight Spells#Raise-Gargoyle"> <img src="https://bg3.wiki/w/images/4/4f/Animate_Dead_Ghoul_Icon.webp" height="25" align="top" /> Raise Gargoyle</a>
           </li>
