@@ -12,11 +12,11 @@
 
 **Double Fist Puncher** - While you have nothing in your main hand and off hand, toggle to make unarmed attacks have a -5 to hit but deal +10 damage.
 
-**Heavy Weapon Master** - When you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)** or kill a target with a **Heavy** weapon you're **Proficient** with, you can make another attack with it as a **bonus action** that turn.
+**Heavy Weapon Master** - When you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)** or kill a target with a two-handed melee weapon or Heavy Crossbow you're **Proficient** with, you can make another attack with it as a **bonus action** that turn.
 
 
 
-When attacking with a **Heavy** weapon you're **Proficient** with, add your **Proficiency Bonus** to the damage.
+When attacking with a two-handed melee weapon or Heavy Crossbow you're **Proficient** with, add your **Proficiency Bonus** to the damage.
 
 
 

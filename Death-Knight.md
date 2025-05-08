@@ -291,9 +291,7 @@ Engrave your weapon with a rune that gives its wielder +1 to Strength and Consti
 
 The Death Knight starter longsword "Runed Soulblade" is a special weapon classified as a **Runeblade**.
 
-When **Runeforged**, this weapon grows in power, as do the applied Runes.
-
-When a Rune is applied, this becomes Magical. At 4th Death Knight level, this gains up to a +1 Enchantment, increasing to +2 at 7th level and +3 at 10th level.
+When **Runeforged**, this weapon binds to you and becomes Magical. At 4th Death Knight level, this gains up to a +1 Enchantment, increasing to +2 at 7th level and +3 at 10th level.
 
 These enchantments also increase the power of applied Runes.
 

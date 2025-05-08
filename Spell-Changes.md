@@ -24,6 +24,16 @@
 
 **Dip** - Can now dip weapons onto Karlach or characters with Fire Shield to light weapons on fire
 
+**Concentrated Blast** - No longer ends your own concentration, but has a cooldown of once per short rest
+
+**Destuctive Wave** - Added a pure Thunder variant
+
+**Flame Blade** - Now lasts until long rest like Shadow Blade does
+
+**Barksin** - No longer concentration, base AC is 17
+
+**Shadow Blade / Flame Blade** - While in your inventory, you gain the ability to infuse a different weapon with a coating for extra Psychic / Fire damage
+
 ### New Ritual Spells
 
 The following spells can now be casted as rituals out of combat

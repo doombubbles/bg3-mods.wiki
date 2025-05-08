@@ -137,7 +137,7 @@
 ### Frostscythe
 - Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 1 <img src="images/WoWDeathKnightClass/Shared/Resources/Icon_DK_FrostRune.png" height="25" align="top" alt="FrostRune" />Frost Rune
 - Weapon Attack, 3 targets within cone for half weapon damage
-- A sweeping attack that strikes up to 3 enemies in front of you for an additional [1d4](## 'Rune Die') <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold damage.
+- A sweeping attack that strikes up to 3 enemies in front of you for an additional 3.%!(EXTRA string=[1d4](## 'Rune Die') <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold damage)
 
 
 ### Unholy Only
