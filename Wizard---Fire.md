@@ -1,3 +1,5 @@
+# Fire Wizard
+
 <img align="right" alt="Fire Wizard Class Icon" height="150" src="images/ClassIcons/Fire.png" />
 
 **Fire** is a modded Subclass of [Wizard](https://bg3.wiki/wiki/Wizard) that focuses on utilizing <img src='https://bg3.wiki/w/images/8/84/Fire_Damage_Icon.png' height='25' align='top' alt='Fire Damage' /> Fire damage spells and synergizing with Critical Hits.
@@ -39,6 +41,10 @@ You learn [<img src="https://bg3.wiki/w/images/b/b8/Flame_Strike_Icon.webp" heig
 
 ### Firestarter
 
-Attacking a creature at full HP with a <img src='https://bg3.wiki/w/images/8/84/Fire_Damage_Icon.png' height='25' align='top' alt='Fire Damage' />Fire Spell is a guaranteed [Critical Hit](https://bg3.wiki/wiki/Critical_Hit).
+Once per **[Short Rest](https://bg3.wiki/wiki/Short_Rest)**, attacking a creature at full HP with a <img src='https://bg3.wiki/w/images/8/84/Fire_Damage_Icon.png' height='25' align='top' alt='Fire Damage' />Fire Spell is a guaranteed [Critical Hit](https://bg3.wiki/wiki/Critical_Hit).
 
-Usable Once per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+<img src="https://bg3.wiki/w/images/8/8e/Explosive_Blood_Icon.webp" height="40" align="left" alt="Explosive_Blood_Icon.webp" />
+
+### Cauterize
+
+Once per **Long Rest**, if you drop to 0 **hit point**, you regain 1 hit point instead of being **Downed** and gain **Dash**.

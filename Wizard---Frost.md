@@ -1,3 +1,5 @@
+# Frost Wizard
+
 <img align="right" alt="Frost Wizard Class Icon" height="150" src="images/ClassIcons/Frost.png" />
 
 **Frost** is a modded Subclass of [Wizard](https://bg3.wiki/wiki/Wizard) that focuses on utilizing <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold damage spells
@@ -15,7 +17,7 @@
 
 ### Shatter
 
-When **attacking** a creatue that is **Frozen** or **Prone** with a <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold spell, you have **Advantage** and the number you need to **roll** a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)** is reduced by 5. This effect can stack.
+When **attacking** a creatue that is **Frozen** or **Prone** with a <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold spell, you have **<img src='https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png' height='25' align='top' alt='35px-Advantage_Icon.png' />Advantage** and the number you need to **roll** a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)** is reduced by 5. This effect can stack.
 
 ## Level 6
 

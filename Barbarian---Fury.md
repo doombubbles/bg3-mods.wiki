@@ -95,7 +95,7 @@ You pick new Fury attacks to know at Levels 3, 6 and 10.
 ### Execute
 - Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 1 <img src="https://bg3.wiki/w/images/thumb/d/d6/Rage_Charges_Icons.png/27px-Rage_Charges_Icons.png" height="25" align="top" alt="RageCharges" />Rage charge on hit
 - Weapon Attack
-- Attempt to finish off a foe below 50% hit points, dealing an extra [2](## 'Proficiency Bonus')d6 damage damage. If the target dies, you refund the **<img src='https://bg3.wiki/w/images/thumb/d/d6/Rage_Charges_Icons.png/27px-Rage_Charges_Icons.png' height='25' align='top' alt='Rage Charge' />Rage Charge**.
+- Attempt to finish off a foe below 50% hit points, dealing an extra [2](## 'Proficiency Bonus')d6 damage damage.
 
 
 <img src="https://bg3.wiki/w/images/9/90/Whirlwind_Attack_Icon.webp" height="40" align="left" alt="" />

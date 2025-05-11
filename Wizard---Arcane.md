@@ -1,3 +1,5 @@
+# Arcane Wizard
+
 <img align="right" alt="Arcane Wizard Class Icon" height="150" src="images/ClassIcons/Arcane.png" />
 
 **Arcane** is a modded Subclass of [Wizard](https://bg3.wiki/wiki/Wizard) that focuses on utilizing [ <img src="https://bg3.wiki/w/images/thumb/0/04/Arcane_Recovery_Charges_Icons.png/25px-Arcane_Recovery_Charges_Icons.png" height="25" align="top" alt="ArcaneRecovery" /> Arcane Recovery](https://bg3.wiki/wiki/Arcane_Recovery) and generally being able to cast additional spells.
@@ -32,4 +34,4 @@ You now regain all your **<img src='https://bg3.wiki/w/images/thumb/0/04/Arcane_
 
 ### Arcane Intellect
 
-You and other members of your party gain a +2 bonus to **Intelligence** to a maximum of 22.
+You and other members of your party gain a +2 bonus to **<img src="https://bg3.wiki/w/images/thumb/7/7d/Intelligence_Small_Icon.png/20px-Intelligence_Small_Icon.png" height="25" align="top" alt="Intelligence" />Intelligence** to a maximum of 22.
