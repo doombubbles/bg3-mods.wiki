@@ -58,7 +58,7 @@ If one of your allies within 9m dies or falls unconscious, you gain 5 turns of *
 
 ### Art of War
 
-After you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)** against an enemy, you can use **<a href='Paladin---Abilities#exorcism'> <img src='images/ControllerIcons/skills_png/Action_Paladin_Exorcism.png' height='25' align='top' alt='Action_Paladin_Exorcism.png' />Exorcism</a>** once without expending a **<img src='https://bg3.wiki/w/images/thumb/4/4a/Channel_Oath_Icon.png/25px-Channel_Oath_Icon.png' height='25' align='top' alt='Channel Oath' />Channel Oath Charge**.
+After you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)** against an enemy, your next **<a href='Paladin---Abilities#exorcism'> <img src='images/ControllerIcons/skills_png/Action_Paladin_Exorcism.png' height='25' align='top' alt='Action_Paladin_Exorcism.png' />Exorcism</a>** will cost an **<img src='https://bg3.wiki/w/images/c/c9/Bonus_Action_Icon.png' height='25' align='top' alt='ActionPoint' />Bonus Action** instead of an <img src='https://bg3.wiki/w/images/f/f2/Action_Icon.png' height='25' align='top' alt='ActionPoint' />**Action** and not expend a **<img src='https://bg3.wiki/w/images/thumb/4/4a/Channel_Oath_Icon.png/25px-Channel_Oath_Icon.png' height='25' align='top' alt='Channel Oath' />Channel Oath Charge**.
 
 
 ## Level 9

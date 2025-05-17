@@ -25,7 +25,7 @@ When **attacking** a creatue that is **Frozen** or **Prone** with a <img src='ht
 
 ### Fingers of Frost
 
-Dealing <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold damage to a creature with spell grants you 2 turns of **Icicles**. You can expend 5 turns of **Icicles** to make your next <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold spell benefit from **Shatter** regardless of conditions.
+Dealing <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold damage to a creature with a spell grants you 2 turns of **Icicles**. You can expend 5 turns of **Icicles** to make your next <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold spell benefit from **Shatter** regardless of conditions.
 
 ## Level 10
 

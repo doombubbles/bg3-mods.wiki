@@ -103,7 +103,7 @@ You pick new Fury attacks to know at Levels 3, 6 and 10.
 ### Whirlwind
 - Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 1 <img src="https://bg3.wiki/w/images/thumb/d/d6/Rage_Charges_Icons.png/27px-Rage_Charges_Icons.png" height="25" align="top" alt="RageCharges" />Rage charge
 - 2m AOE Weapon Attack
-- Unleashes a whirlwind of steel, striking all nearby enemies. Until the end of your next turn, your melee weapon **attacks** can target 1 additional creature within range.%!(EXTRA string=1)
+- Unleashes a whirlwind of steel, striking all nearby enemies. For 1 turns, your Fury Attacks can target %!s(MISSING) additional creature(s) within range.
 
 <img src="images/ControllerIcons/skills_png/Action_Rush.png" height="40" align="left" alt="" />
 

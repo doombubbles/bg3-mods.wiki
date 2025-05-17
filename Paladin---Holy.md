@@ -47,7 +47,7 @@ You learn 4 new Oath Spells that are always prepared. They can come from the lis
 
 ### Infusion of Light
 
-Spend 1 **<img src='https://bg3.wiki/w/images/thumb/0/08/Lay_on_Hands_Resource_Icon.png/30px-Lay_on_Hands_Resource_Icon.png' height='25' align='top' alt='Lay on Hands' />Lay on Hands Charge** to make your next **<img src='https://bg3.wiki/w/images/thumb/4/4a/Channel_Oath_Icon.png/25px-Channel_Oath_Icon.png' height='25' align='top' alt='Channel Oath' />Channel Oath** that can restore hit points ability have maximized healing and damage.
+Spend 1 **<img src='https://bg3.wiki/w/images/thumb/0/08/Lay_on_Hands_Resource_Icon.png/30px-Lay_on_Hands_Resource_Icon.png' height='25' align='top' alt='Lay on Hands' />Lay on Hands Charge** to make your next **<img src='https://bg3.wiki/w/images/thumb/4/4a/Channel_Oath_Icon.png/25px-Channel_Oath_Icon.png' height='25' align='top' alt='Channel Oath' />Channel Oath** ability that can restore hit points have maximized healing and damage.
 
 
 ## Level 9
