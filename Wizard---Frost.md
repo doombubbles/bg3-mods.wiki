@@ -17,7 +17,7 @@
 
 ### Shatter
 
-When **attacking** a creatue that is **Frozen** or **Prone** with a <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold spell, you have **<img src='https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png' height='25' align='top' alt='35px-Advantage_Icon.png' />Advantage** and the number you need to **roll** a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)** is reduced by 5. This effect can stack.
+When using a <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold spell against a creatue that is **Frozen** or **Prone** from an Ice Surface, your **attack** has **<img src='https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png' height='25' align='top' alt='35px-Advantage_Icon.png' />Advantage** and the number you need to **roll** a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)** is reduced by 5. This effect can stack.
 
 ## Level 6
 
@@ -25,7 +25,7 @@ When **attacking** a creatue that is **Frozen** or **Prone** with a <img src='ht
 
 ### Fingers of Frost
 
-Dealing <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold damage to a creature with a spell grants you 2 turns of **Icicles**. You can expend 5 turns of **Icicles** to make your next <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold spell benefit from **Shatter** regardless of conditions.
+Dealing <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold damage to a creature grants you 2 turns of **Icicles**. You can expend 5 turns of **Icicles** to make your next <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold spell benefit from **Shatter** regardless of conditions.
 
 ## Level 10
 

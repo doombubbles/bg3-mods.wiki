@@ -16,7 +16,7 @@
 ### Death Strike
 - Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 1 <img src="images/ActionResources_c/Icons/Resources/BloodRune.png" height="25" align="top" alt="BloodRune" />Blood Rune on hit
 - Weapon Attack
-- A deadly strike that deals an extra [1d4](## 'Rune Die') <img src='https://bg3.wiki/w/images/d/d1/Force_Damage_Icon.png' height='25' align='top' alt='Force Damage' />Force damage and heals you for [1d4](## '2 Rune Die') hit points. If you already have full <img src='https://bg3.wiki/w/images/thumb/a/ac/Healing_Icon.png/50px-Healing_Icon.png' height='25' align='top' />**hit points**, gain [4](# 'Rune Die Total') [<img src='https://bg3.wiki/w/images/2/25/HP_Icon.png' height='25' align='top' />**temporary hit points**](https://bg3.wiki/wiki/temporary_hit_points) instead.
+- A deadly strike that deals an extra [1d4](## 'Rune Die') <img src='https://bg3.wiki/w/images/d/d1/Force_Damage_Icon.png' height='25' align='top' alt='Force Damage' />Force damage and heals you for [2d4](## '2 Rune Die') hit points. If you already have full <img src='https://bg3.wiki/w/images/thumb/a/ac/Healing_Icon.png/50px-Healing_Icon.png' height='25' align='top' />**hit points**, gain [4](# 'Rune Die Total') [<img src='https://bg3.wiki/w/images/2/25/HP_Icon.png' height='25' align='top' />**temporary hit points**](https://bg3.wiki/wiki/temporary_hit_points) instead.
 
 
 <img align="left" alt="Action_DeathKnight_DeathCoil.png" height="40" src="images/ControllerIcons/skills_png/Action_DeathKnight_DeathCoil.png" />
@@ -110,6 +110,15 @@
 - Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 1 <img src="images/ActionResources_c/Icons/Resources/BloodRune.png" height="25" align="top" alt="BloodRune" />Blood Rune on hit
 - Weapon Attack
 - Strike the target with a bonus [1d4](## 'Rune Die') <img src='https://bg3.wiki/w/images/d/d1/Force_Damage_Icon.png' height='25' align='top' alt='Force Damage' />Force Damage. If you're within **<a href='Death Knight Spells#death-and-decay'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathAndDecay.png' height='25' align='top' alt='Action_DeathKnight_DeathAndDecay.png' />Death and Decay</a>**, also deal [1d4](## 'Rune Die') <img src='https://bg3.wiki/w/images/d/d1/Force_Damage_Icon.png' height='25' align='top' alt='Force Damage' />Force Damage to all enemies within 3m.
+
+
+<img src="images/ControllerIcons/skills_png/Action_DeathKnight_BloodBoil.png" height="40" align="left" alt="Action_DeathKnight_BloodBoil.png" />
+
+### Blood Boil
+- Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 1 <img src="images/ActionResources_c/Icons/Resources/BloodRune.png" height="25" align="top" alt="BloodRune" />Blood Rune
+- <img src="https://bg3.wiki/w/images/thumb/6/6b/Constitution_Small_Icon.png/50px-Constitution_Small_Icon.png" height="25" align="top" alt="Constitution" />Constitution [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), 6m AOE
+- Deal [1d4](## 'Rune Die') <img src='https://bg3.wiki/w/images/d/d1/Force_Damage_Icon.png' height='25' align='top' alt='Force Damage' />Force Damage to nearby enemies and inflict them with **<a href='Death Knight Spells#blood-plague'> <img src='images/ControllerIcons/skills_png/Status_DeathKnight_BloodPlague.png' height='25' align='top' alt='Status_DeathKnight_BloodPlague.png' />Blood Plague</a>**.
+- Full damage and 5 turn duration on failed save, half damage and 2 turn duration on succeeded save
 
 
 ### Frost Only
