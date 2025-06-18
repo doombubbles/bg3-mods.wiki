@@ -80,7 +80,7 @@ Runes:
 
 ### Dark Succor
 
-Whenever you kill an enemy, your next **<a href='Death Knight Spells#death-strike'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathStrike.png' height='25' align='top' alt='Action_DeathKnight_DeathStrike.png' />Death Strike</a>** does not consume a **Blood Rune**.
+Whenever you kill an enemy, your next successful **<a href='Death Knight Spells#death-strike'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathStrike.png' height='25' align='top' alt='Action_DeathKnight_DeathStrike.png' />Death Strike</a>** will refund the spent **Blood Rune**.
 
 ## Level 7
 
