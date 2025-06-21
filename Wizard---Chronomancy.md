@@ -41,7 +41,7 @@ This includes:
 
 <img src="https://bg3.wiki/w/images/b/be/Slow_Icon.webp" height="40" align="left" alt="Slow Icon" />
 
-### Master of Time
+### Heightened Chronomancy
 
 Enemies have **<img src='https://bg3.wiki/w/images/thumb/b/b9/Disadvantage_Icon.png/33px-Disadvantage_Icon.png' height='25' align='top' alt='33px-Disadvantage_Icon.png' />Disadvantage** on **Saving Throws** against your **Slow** spell.
 
@@ -56,7 +56,7 @@ Creatures that you apply the **Haste** condition to will be **Slowed** for 1 tur
 
 ### Time Lord
 
-Once per **Long Rest**, when using **Alter Time** you can also return to the amount of **spell slots** you had.
+Once per **Long Rest**, when your **Alter Time** completes, you can also return to the total amount of **spell slots** you started with.
 
 
 ## Level 11

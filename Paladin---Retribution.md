@@ -26,6 +26,10 @@ Choose to either get [ <img src='https://bg3.wiki/w/images/4/4b/Divine_Smite_Ico
 ### Holy Power
 
 Your maximum number of **<img src='https://bg3.wiki/w/images/thumb/4/4a/Channel_Oath_Icon.png/25px-Channel_Oath_Icon.png' height='25' align='top' alt='Channel Oath' />Channel Oath Charges** becomes equal to your maximum number of **<img src='https://bg3.wiki/w/images/thumb/0/08/Lay_on_Hands_Resource_Icon.png/30px-Lay_on_Hands_Resource_Icon.png' height='25' align='top' alt='Lay on Hands' />Lay on Hands Charges**.
+
+- 3 at Levels 1 - 3
+- 4 at Levels 4 - 9
+- 5 at Levels 10 - 12
   
 ## Level 3
 
@@ -45,7 +49,9 @@ You learn 2 new Oath Spells that are always prepared. They can come from the lis
 
 ## Level 7
 
-Choice between:
+**Choose a Talent** - Choose one of the following class features.
+
+---
 
 <img src="images/ControllerIcons/skills_png/Action_Paladin_AuraOfRetribution.png" height="40" align="left" alt="Action_Paladin_AuraOfRetribution.png" />
 
@@ -58,7 +64,7 @@ If one of your allies within 9m dies or falls unconscious, you gain 5 turns of *
 
 ### Art of War
 
-After you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)** against an enemy, your next **<a href='Paladin---Abilities#exorcism'> <img src='images/ControllerIcons/skills_png/Action_Paladin_Exorcism.png' height='25' align='top' alt='Action_Paladin_Exorcism.png' />Exorcism</a>** will cost an **<img src='https://bg3.wiki/w/images/c/c9/Bonus_Action_Icon.png' height='25' align='top' alt='ActionPoint' />Bonus Action** instead of an <img src='https://bg3.wiki/w/images/f/f2/Action_Icon.png' height='25' align='top' alt='ActionPoint' />**Action** and not expend a **<img src='https://bg3.wiki/w/images/thumb/4/4a/Channel_Oath_Icon.png/25px-Channel_Oath_Icon.png' height='25' align='top' alt='Channel Oath' />Channel Oath Charge**.
+After you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)** against an enemy, your next **<a href='Paladin---Abilities#exorcism'> <img src='images/ControllerIcons/skills_png/Action_Paladin_Exorcism.png' height='25' align='top' alt='Action_Paladin_Exorcism.png' />Exorcism</a>** will cost a **<img src='https://bg3.wiki/w/images/c/c9/Bonus_Action_Icon.png' height='25' align='top' alt='ActionPoint' />Bonus Action** instead of an <img src='https://bg3.wiki/w/images/f/f2/Action_Icon.png' height='25' align='top' alt='ActionPoint' />**Action** and not expend a **<img src='https://bg3.wiki/w/images/thumb/4/4a/Channel_Oath_Icon.png/25px-Channel_Oath_Icon.png' height='25' align='top' alt='Channel Oath' />Channel Oath Charge**.
 
 
 ## Level 9
