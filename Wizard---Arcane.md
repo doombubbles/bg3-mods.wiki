@@ -2,7 +2,7 @@
 
 <img align="right" alt="Arcane Wizard Class Icon" height="150" src="images/ClassIcons/Arcane.png" />
 
-**Arcane** is a modded Subclass of [Wizard](https://bg3.wiki/wiki/Wizard) that focuses on utilizing [ <img src="https://bg3.wiki/w/images/thumb/0/04/Arcane_Recovery_Charges_Icons.png/25px-Arcane_Recovery_Charges_Icons.png" height="25" align="top" alt="ArcaneRecovery" /> Arcane Recovery Charges](https://bg3.wiki/wiki/Arcane_Recovery) in new ways .
+**Arcane** is a modded Subclass of [Wizard](https://bg3.wiki/wiki/Wizard) that focuses on utilizing [ <img src="https://bg3.wiki/w/images/thumb/0/04/Arcane_Recovery_Charges_Icons.png/25px-Arcane_Recovery_Charges_Icons.png" height="25" align="top" alt="ArcaneRecovery" /> Arcane Recovery Charges](https://bg3.wiki/wiki/Arcane_Recovery) in new ways.
 
 <h3>
 
@@ -106,6 +106,10 @@ You and other members of your party gain a +2 bonus to **<img src="https://bg3.w
 - Costs 1 **<img src='https://bg3.wiki/w/images/c/c9/Bonus_Action_Icon.png' height='25' align='top' alt='ActionPoint' />Bonus Action**
 - <img src='https://bg3.wiki/w/images/thumb/8/83/Concentration_Icon.png/16px-Concentration_Icon.png' height='25' align='top' alt='Concentration' />Concentration, Usable oncer per [Short Rest](https://bg3.wiki/wiki/Short_Rest)
 - Restore 1 **<img src='https://bg3.wiki/w/images/thumb/0/04/Arcane_Recovery_Charges_Icons.png/25px-Arcane_Recovery_Charges_Icons.png' height='25' align='top' alt='Arcane Receovery' />Arcane Recovery Charge** now, and 1 more at the start of each turn for 2 turns.
+
+
+
+### Evocation
 
 
 ## Level 11
