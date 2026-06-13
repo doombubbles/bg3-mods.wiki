@@ -46,9 +46,7 @@ alt="Action_DeathKnight_Frostscythe.png" /> Frostscythe</a>
 
 ### Frozen Heart
 
-You add your **Proficiency Bonus** to the <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold damage of your spells and Rune abilities.%!(EXTRA string=1)
-
-This bonus increases to 2 at Level 8 and to 3 at Level 12.
+You add your **Proficiency Bonus** to the <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold damage of your spells and Rune abilities.
 
 ## Level 5
 
@@ -146,7 +144,7 @@ You gain power that rivals even that of the Lich that turned you. Choose one of 
 
 #### Empower Rune Weapon
 
-When attacking with a <a href='Death Knight#runeforging'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_Runeforging.png' height='25' align='top' alt='Action_DeathKnight_Runeforging.png' />Runeforged</a> weapon, you deal an additional 1d8 <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold damage.
+%!(EXTRA string=1d8 <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold damage)
 
 <img src="images/ControllerIcons/skills_png/Action_DeathKnight_Obliterate.png" height="40" align="left" alt="Action_DeathKnight_Obliterate.png" />
 

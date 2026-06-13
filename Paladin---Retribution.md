@@ -90,4 +90,3 @@ Choose to either get [ <img src="https://bg3.wiki/w/images/f/fb/Improved_Divine_
 ### Divine Purpose
 
 Your attacks and spells in combat have a 20% chance to make your next **<img src='https://bg3.wiki/w/images/thumb/4/4a/Channel_Oath_Icon.png/25px-Channel_Oath_Icon.png' height='25' align='top' alt='Channel Oath' />Channel Oath** ability not expend any **<img src='https://bg3.wiki/w/images/thumb/4/4a/Channel_Oath_Icon.png/25px-Channel_Oath_Icon.png' height='25' align='top' alt='Channel Oath' />Channel Oath** charges.
-**[Critical Hits](https://bg3.wiki/wiki/Critical_Hit)** against **Paralyzed** enemies will only trigger this Once per **Long Rest**.

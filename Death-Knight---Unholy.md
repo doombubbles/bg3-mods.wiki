@@ -54,8 +54,6 @@ Your summons deal additional <img src='https://bg3.wiki/w/images/3/39/Necrotic_D
 
 If you have no summons near you, this bonus instead increases the <img src='https://bg3.wiki/w/images/3/39/Necrotic_Damage_Icon.png' height='25' align='top' alt='Necrotic Damage' />Necrotic damage of your spells and Rune abilities.
 
-This bonus increases to 2 at Level 8 and to 3 at Level 12.
-
 ## Level 5
 
 <h3>
@@ -162,7 +160,7 @@ You gain power that rivals even that of the Lich that turned you. Choose one of 
 
 #### Empower Rune Weapon
 
-When attacking with a <a href='Death Knight#runeforging'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_Runeforging.png' height='25' align='top' alt='Action_DeathKnight_Runeforging.png' />Runeforged</a> weapon, you deal an additional 1d8 <img src='https://bg3.wiki/w/images/3/39/Necrotic_Damage_Icon.png' height='25' align='top' alt='Necrotic Damage' />Necrotic damage.
+%!(EXTRA string=1d8 <img src='https://bg3.wiki/w/images/3/39/Necrotic_Damage_Icon.png' height='25' align='top' alt='Necrotic Damage' />Necrotic damage)
 
 <img src="images/ControllerIcons/skills_png/Status_DeathKnight_VirulentPlague.png" height="40" align="left" alt="Status_DeathKnight_VirulentPlague.png" />
 
