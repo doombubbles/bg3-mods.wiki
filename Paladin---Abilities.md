@@ -40,7 +40,7 @@
 - Available for Retribution/Holy/Protection Level 3+
 - Costs 1 **<img src='https://bg3.wiki/w/images/c/c9/Bonus_Action_Icon.png' height='25' align='top' alt='ActionPoint' />Bonus Action**, 1 **<img src='https://bg3.wiki/w/images/thumb/4/4a/Channel_Oath_Icon.png/25px-Channel_Oath_Icon.png' height='25' align='top' alt='Channel Oath' />Channel Oath Charge**
 - 10 turn duration
-- Call upon the Light and become an avatar of retribution, giving you bonus <img src='https://bg3.wiki/w/images/7/78/Radiant_Damage_Icon.png' height='25' align='top' alt='Radiant Damage' />Radiant damage and healing equal to your **Proficiency Bfonus** and reducing the number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) by 1.
+- Call upon the Light and become an avatar of retribution, giving you bonus <img src='https://bg3.wiki/w/images/7/78/Radiant_Damage_Icon.png' height='25' align='top' alt='Radiant Damage' />Radiant damage and healing equal to your **Proficiency Bonus** and reducing the number you need to roll a [Critical Hit](https://bg3.wiki/wiki/Critical_Hit) by 1.
 
 
 <img src="images/ControllerIcons/skills_png/Action_Paladin_Judgement_Light.png" height="40" align="left" alt="Action_Paladin_Judgement_Light.png" />

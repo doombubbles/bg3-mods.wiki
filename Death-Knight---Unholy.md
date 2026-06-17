@@ -160,7 +160,7 @@ You gain power that rivals even that of the Lich that turned you. Choose one of 
 
 #### Empower Rune Weapon
 
-%!(EXTRA string=1d8 <img src='https://bg3.wiki/w/images/3/39/Necrotic_Damage_Icon.png' height='25' align='top' alt='Necrotic Damage' />Necrotic damage)
+When attacking with a <a href='Death Knight#runeforging'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_Runeforging.png' height='25' align='top' alt='Action_DeathKnight_Runeforging.png' />Runeforged</a> weapon, you deal an additional 1d8 <img src='https://bg3.wiki/w/images/3/39/Necrotic_Damage_Icon.png' height='25' align='top' alt='Necrotic Damage' />Necrotic damage.
 
 <img src="images/ControllerIcons/skills_png/Status_DeathKnight_VirulentPlague.png" height="40" align="left" alt="Status_DeathKnight_VirulentPlague.png" />
 
