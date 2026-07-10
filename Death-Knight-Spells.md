@@ -67,7 +67,7 @@
 ### Mind Freeze
 - Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 1 <img src="images/ActionResources_c/Icons/Resources/FrostRune.png" height="25" align="top" alt="FrostRune" />Frost Rune
 - <img src="https://bg3.wiki/w/images/thumb/7/7d/Intelligence_Small_Icon.png/50px-Intelligence_Small_Icon.png" height="25" align="top" alt="Intelligence" /> [Saving Throw](https://bg3.wiki/wiki/Saving_Throw), 18m range
-- Break a target's **<img src='https://bg3.wiki/w/images/thumb/8/83/Concentration_Icon.png/16px-Concentration_Icon.png' height='25' align='top' alt='Concentration' />Concentration** and possibly prevent them from casting spells for 2 turns.
+- Break a target's **<img src='https://bg3.wiki/w/images/thumb/8/83/Concentration_Icon.png/16px-Concentration_Icon.png.webp' height='25' align='top' alt='Concentration' />Concentration** and possibly prevent them from casting spells for 2 turns.
 
 
 <img src="images/ControllerIcons/skills_png/Action_DeathKnight_PathOfFrost.png" height="40" align="left" alt="Action_DeathKnight_PathOfFrost.png" />

@@ -96,7 +96,7 @@ You and other members of your party gain a +2 bonus to **<img src="https://bg3.w
 
 ### Arcane Surge
 - Costs 1 <img src='https://bg3.wiki/w/images/f/f2/Action_Icon.png' height='25' align='top' alt='ActionPoint' />**Action**, 1 to 6 **<img src='https://bg3.wiki/w/images/thumb/0/04/Arcane_Recovery_Charges_Icons.png/25px-Arcane_Recovery_Charges_Icons.png' height='25' align='top' alt='Arcane Receovery' />Arcane Recovery Charges**
-- 18m range, 4m AOE, Usable oncer per [Short Rest](https://bg3.wiki/wiki/Short_Rest)
+- 18m range, 4m AOE, Usable once per [Short Rest](https://bg3.wiki/wiki/Short_Rest)
 - For each **<img src='https://bg3.wiki/w/images/thumb/0/04/Arcane_Recovery_Charges_Icons.png/25px-Arcane_Recovery_Charges_Icons.png' height='25' align='top' alt='Arcane Receovery' />Arcane Recovery Charge** you spend on this spell, deal 1d12 <img src='https://bg3.wiki/w/images/d/d1/Force_Damage_Icon.png' height='25' align='top' alt='Force Damage' />Force Damage and gain 1 turn of **Arcane Surge**, which adds 1d12 <img src='https://bg3.wiki/w/images/d/d1/Force_Damage_Icon.png' height='25' align='top' alt='Force Damage' />Force Damage to all damage you deal with spells. During the duration, you can restore **<img src='https://bg3.wiki/w/images/thumb/0/04/Arcane_Recovery_Charges_Icons.png/25px-Arcane_Recovery_Charges_Icons.png' height='25' align='top' alt='Arcane Receovery' />Arcane Recovery Charges** by killing enemies, up to the original amount spent.
 
 
@@ -104,7 +104,7 @@ You and other members of your party gain a +2 bonus to **<img src="https://bg3.w
 
 ### Evocation
 - Costs 1 **<img src='https://bg3.wiki/w/images/c/c9/Bonus_Action_Icon.png' height='25' align='top' alt='ActionPoint' />Bonus Action**
-- <img src='https://bg3.wiki/w/images/thumb/8/83/Concentration_Icon.png/16px-Concentration_Icon.png' height='25' align='top' alt='Concentration' />Concentration, Usable oncer per [Short Rest](https://bg3.wiki/wiki/Short_Rest)
+- <img src='https://bg3.wiki/w/images/thumb/8/83/Concentration_Icon.png/16px-Concentration_Icon.png.webp' height='25' align='top' alt='Concentration' />Concentration, Usable once per [Short Rest](https://bg3.wiki/wiki/Short_Rest)
 - Restore 1 **<img src='https://bg3.wiki/w/images/thumb/0/04/Arcane_Recovery_Charges_Icons.png/25px-Arcane_Recovery_Charges_Icons.png' height='25' align='top' alt='Arcane Receovery' />Arcane Recovery Charge** now, and 1 more at the start of each turn for 2 turns.
 
 

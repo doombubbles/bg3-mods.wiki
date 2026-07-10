@@ -25,22 +25,22 @@ Your fury becomes so great that you forego **Resistance** to <img src='https://b
 
 ### Single-Minded Fury
 
-When you make an offhand attack while Raging, you can add your Ability Score Modifier to the damage of the attack.
+When you make an offhand attack, you can add your Ability Score Modifier to the damage of the attack.
 
 *Does not stack with Two Weapon Fighting if obtained from another source*
 
 
 ## Level 6
 
-### Fury Attacks: 3 Known
-- Choose 2 additional [Fury Attacks](#fury-attacks) to know
+### Fury Attacks: 4 Known
+- Choose 2 additional [Fury Attack](#fury-attacks) to know
 
 
 <img src="https://bg3.wiki/w/images/e/e5/Mindless_Rage_Icon.webp" height="40" align="left" alt="" />
 
 ### Anger Management
 
-While **Raging**, whenever you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)** on a creature you refund any **<img src='https://bg3.wiki/w/images/thumb/d/d6/Rage_Charges_Icons.png/27px-Rage_Charges_Icons.png' height='25' align='top' alt='Rage Charge' />Rage Charges** spent on the **attack**.
+Whenever you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)** on a target, refund any spend **<img src='https://bg3.wiki/w/images/thumb/d/d6/Rage_Charges_Icons.png/27px-Rage_Charges_Icons.png' height='25' align='top' alt='Rage Charge' />Rage Charges** if it was a Fury Attack, or ignore its cooldown if it was an Arms Strike.
 
 
 <img src="https://bg3.wiki/w/images/0/0f/Dual_Wielder_Icon.webp" height="40" align="left" alt="" />
@@ -53,8 +53,8 @@ You can use Two-Weapon Fighting even if your weapons aren't [Light](https://bg3.
 
 ## Level 10
 
-### Fury Attacks: 4 Known
-- Choose 2 additional [Fury Attacks](#fury-attacks) to know
+### Fury Attacks: 6 Known
+- Choose 2 additional [Fury Attack](#fury-attacks) to know
 
 <img src="https://bg3.wiki/w/images/6/69/Reckless_Warcry_Icon.webp" height="40" align="left" alt="" />
 
@@ -72,7 +72,8 @@ You pick new Fury attacks to know at Levels 3, 6 and 10.
 ### Bloodthirst
 - Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 1 <img src="https://bg3.wiki/w/images/thumb/d/d6/Rage_Charges_Icons.png/27px-Rage_Charges_Icons.png" height="25" align="top" alt="RageCharges" />Rage charge on hit
 - Weapon Attack
-- Assault the target in a bloodthirsty craze, restoring some of your health.%!(EXTRA string=1d6 + Barbarian Level <img src='https://bg3.wiki/w/images/thumb/a/ac/Healing_Icon.png/50px-Healing_Icon.png' height='25' align='top' />**hit points**)
+- Assault the target in a bloodthirsty craze, restoring some of your health. On a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)**, you go into a [**Rage**](https://bg3.wiki/wiki/Rage).
+- 1d6 + Barbarian Level **hit points**
 
 
 <img src="https://bg3.wiki/w/images/1/12/Action_Barbarian_FrenziedStrike.png" height="40" align="left" alt="" />
@@ -104,11 +105,11 @@ You pick new Fury attacks to know at Levels 3, 6 and 10.
 ### Whirlwind
 - Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 1 <img src="https://bg3.wiki/w/images/thumb/d/d6/Rage_Charges_Icons.png/27px-Rage_Charges_Icons.png" height="25" align="top" alt="RageCharges" />Rage charge
 - 2m AOE Weapon Attack
-- Unleashes a whirlwind of steel, striking all nearby enemies. For 1 turns, your Fury Attacks can target %!s(MISSING) additional creature(s) within range.
+- Unleashes a whirlwind of steel, striking all nearby enemies.%!(EXTRA string=2, string=2)
 
 <img src="images/ControllerIcons/skills_png/Action_Rush.png" height="40" align="left" alt="" />
 
 ### Charge
 - Costs 1 <img src="https://bg3.wiki/w/images/c/c9/Bonus_Action_Icon.png" height="25" align="top" alt="ActionPoint" />Bonus Action, 1 <img src="https://bg3.wiki/w/images/thumb/d/d6/Rage_Charges_Icons.png/27px-Rage_Charges_Icons.png" height="25" align="top" alt="RageCharges" />Rage Charge
 - Weapon Attack, 9m range, <img src="https://bg3.wiki/w/images/thumb/4/43/Strength_Small_Icon.png/50px-Strength_Small_Icon.png" height="25" align="top" alt="Strength" />Strength [Saving Throw](https://bg3.wiki/wiki/Saving_Throw) ([Weapon Action DC](https://bg3.wiki/wiki/Dice_rolls#Save_DCs))
-- Charge to an enemy, striking them and possibly **[<img src='https://bg3.wiki/w/images/thumb/2/20/Restrained_Condition_Icon.webp/60px-Restrained_Condition_Icon.webp.png' height='25' align='top' /> restraining](https://bg3.wiki/wiki/Restrained_(Condition))** them for 1 turn(s).
+- Charge to an enemy, damaging and possibly **[<img src='https://bg3.wiki/w/images/thumb/2/20/Restrained_Condition_Icon.webp/60px-Restrained_Condition_Icon.webp.png' height='25' align='top' /> restraining](https://bg3.wiki/wiki/Restrained_(Condition))** them for 1 turn(s).
