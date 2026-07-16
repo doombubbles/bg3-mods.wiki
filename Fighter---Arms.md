@@ -12,11 +12,11 @@
 
 #### Arms Strikes: 3 Known
 
-Choose 3 [[Arms Strikes | #arms-strikes]] to know. Each Arms Strike can be used once per [Short Rest](https://bg3.wiki/wiki/Short_Rest), and missing with an attack-based Arms Strike does not expend its use.
+Choose 3 [[Arms Strikes | Fighter---Arms#arms-strikes]] to know. Each Arms Strike can be used once per [Short Rest](https://bg3.wiki/wiki/Short_Rest), and missing with an attack-based Arms Strike does not expend its use.
 
 #### Talent: 1 Known
 
-Choose 1 [[Warrior Talent | #warrior-talents]] from Double Time, Sudden Death, Deep Wounds, or Tactician.
+Choose 1 [[Warrior Talent | Fighter---Arms#warrior-talents]] from Double Time, Sudden Death, Deep Wounds, or Tactician.
 
 ### Level 5
 
