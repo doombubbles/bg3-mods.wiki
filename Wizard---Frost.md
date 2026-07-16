@@ -2,54 +2,51 @@
 
 <img align="right" alt="Frost Wizard Class Icon" height="150" src="images/ClassIcons/Frost.png" />
 
-**Frost** is a modded Subclass of [Wizard](https://bg3.wiki/wiki/Wizard) that focuses on utilizing <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold damage spells
-<h3>
-
+**Frost** is a modded Subclass of [Wizard](https://bg3.wiki/wiki/Wizard) that focuses on utilizing <a href='https://bg3.wiki/wiki/Cold'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_cold.png' height='25' align='top' alt='Cold Damage' />Cold</a> spells
 > "Beyond the eight traditional schools of magic, Wizards can also specialize in mastering the force of cold."
 
-</h3>
+## Subclass Features
 
-# Subclass Features
+### Level 2
 
-## Level 2
+<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_GlyphOfWarding_ExplosiveRunes_Cold.png" height="40" align="left" alt="" />
 
-<img src="https://bg3.wiki/w/images/6/63/Glyph_of_Warding_Cold_Icon.webp" height="40" align="left" alt="Glyph of Warding Cold" />
+#### Shatter
 
-### Shatter
+When using a <a href='https://bg3.wiki/wiki/Cold'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_cold.png' height='25' align='top' alt='Cold Damage' />Cold</a> spell against a creatue that is **Frozen** or **Prone** from an Ice Surface, your **attack** has **<a href='https://bg3.wiki/wiki/Advantage'><img src='Game/Shared/ico_advantage.png' height='25' align='top' alt='Advantage' />Advantage</a>** and the number you need to **roll** a **[Critical Hit](https://bg3.wiki/wiki/Critical_hit)** is reduced by 5. This effect can stack.
 
-When using a <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold spell against a creatue that is **Frozen** or **Prone** from an Ice Surface, your **attack** has **<img src='https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png' height='25' align='top' alt='35px-Advantage_Icon.png' />Advantage** and the number you need to **roll** a **[Critical Hit](https://bg3.wiki/wiki/Critical_Hit)** is reduced by 5. This effect can stack.
+### Level 6
 
-## Level 6
+<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_DraconicAncestry_White.png" height="40" align="left" alt="" />
 
-<img src="https://bg3.wiki/w/images/c/c9/Draconic_Ancestry_White_Cold_Icon.webp" height="40" align="left" alt="Draconic Ancestry White" />
+#### Fingers of Frost
 
-### Fingers of Frost
+Dealing <a href='https://bg3.wiki/wiki/Cold'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_cold.png' height='25' align='top' alt='Cold Damage' />Cold</a> damage to a creature grants you 2 turns of **Icicles**. You can expend 5 turns of **Icicles** to make your next <a href='https://bg3.wiki/wiki/Cold'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_cold.png' height='25' align='top' alt='Cold Damage' />Cold</a> spell benefit from **Shatter** regardless of conditions.
 
-Dealing <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold damage to a creature grants you 2 turns of **Icicles**. You can expend 5 turns of **Icicles** to make your next <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold spell benefit from **Shatter** regardless of conditions.
+### Level 10
 
-## Level 10
+<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_SplitEnchantment.png" height="40" align="left" alt="" />
 
-<img src="https://bg3.wiki/w/images/b/b1/Split_Enchantment_Icon.webp" height="40" align="left" alt="Split Enchantment" />
+#### Splitting Ice
 
-### Splitting Ice
+Your <a href='https://bg3.wiki/wiki/Cold'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_cold.png' height='25' align='top' alt='Cold Damage' />Cold</a> spells that would normally target only 1 creature can target an additional creature.
 
-Your <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' />Cold spells that would normally target only 1 creature can target an additional creature.
+<img src="Game/ControllerUIIcons/skills_png/Action_Monk_IceCube.png" height="40" align="left" alt="" />
 
-<img src="https://bg3.wiki/w/images/a/a3/Shaping_of_the_Ice_Icon.webp" height="40" align="left" alt="Shaping of the Ice" />
+#### Ice Block
 
-### Ice Block
-
-- Costs 1 <img src="https://bg3.wiki/w/images/c/c9/Bonus_Action_Icon.png" height="25" align="top" alt="ActionPoint" />Bonus Action
-- Once per Short Rest
+- Costs 1 <a href='https://bg3.wiki/wiki/Bonus_action'><img src='Game/ActionResources_c/Icons/c_ico_bonusAction.png' height='25' align='top' alt='Bonus Action' />Bonus Action</a>
+- Once per [Short Rest](https://bg3.wiki/wiki/Short_Rest)
 - Encase yourself in ice, becoming **Immune** to damage but unable to move or take actions until the start of your next turn.
 
-## Level 11
+### Level 11
 
 All WoW Wizard subclasses are able to learn the custom 6th level spell Time Warp
 
-<img src="images/ControllerIcons/skills_png/Spell_Wizard_TimeWarp.png" height="40" align="left" alt="Time Warp icon" />
+<img src="images/ControllerIcons/skills_png/Spell_Wizard_TimeWarp.png" height="40" align="left" alt="" />
 
 ### Time Warp
-- Costs 1 <img src="https://bg3.wiki/w/images/f/f2/Action_Icon.png" height="25" align="top" alt="ActionPoint" />Action, 1 <img src="https://bg3.wiki/w/images/thumb/e/ef/Spell_Slot_Icon.png/30px-Spell_Slot_Icon.png" height="25" align="top" alt="SpellSlot" /> Level 6 Spell Slot
+- Costs 1 <a href='https://bg3.wiki/wiki/Action'><img src='Game/ActionResources_c/Icons/c_ico_AP.png' height='25' align='top' alt='Action Point' />Action</a>, 1 <a href='https://bg3.wiki/wiki/Spell_slot'><img src='Game/ActionResources_c/Icons/c_ico_mini_spellSlot.png' height='25' align='top' alt='Spell Slot' />Spell Slot</a>: Level 6
 - 9m range, Concentration
-- Apply [Haste](https://bg3.wiki/wiki/Haste) to all allies within range
+- Apply <a href='https://bg3.wiki/wiki/Haste'><img src='Game/ControllerUIIcons/skills_png/Spell_Transmutation_Haste.png' height='25' align='top' alt='Haste' />Haste</a> to all allies within range
+

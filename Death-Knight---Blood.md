@@ -2,149 +2,149 @@
 
 <img align="right" alt="Blood Death Knight Class Icon" height="150" src="images/ClassIcons/BloodDK.png" />
 
-**Blood** is one of the Subclasses of <a href="Death Knight">Death Knight</a> that focuses on spending <img src="images/ActionResources_c/Icons/Resources/BloodRune.png" height="25" align="top" alt="BloodRune" /> Blood Runes to sustain itself with healing and shielding while dealing <img src="https://bg3.wiki/w/images/d/d1/Force_Damage_Icon.png" height="25" align="top" alt="Force Damage" /> Force damage to enemies.
+**Blood** is one of the Subclasses of [[Death Knight]] that focuses on spending <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune</a> to sustain itself with healing and shielding while dealing <a href='https://bg3.wiki/wiki/Force'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_force.png' height='25' align='top' alt='Force Damage' />Force</a> to enemies.
 <h3>
 
 > "You are a dark guardian who manipulates and corrupts life energy to sustain yourself in the face of an enemy onslaught."
 
 </h3>
 
-# Subclass Features
+## Subclass Features
 
-*This subclass obtains all the features from its base class, <a href="Death Knight">Death Knight</a>, in addition to its unique features outlined below.*
+*This subclass obtains all the features from its base class, [[Death Knight]], in addition to its unique features outlined below.*
 
-## Level 3
+### Level 3
 
 <h3>
-Runes: 
-2 <img src="images/ActionResources_c/Icons/Resources/BloodRune.png" height="25" align="top" alt="BloodRune" /> Blood, 
-1 <img src="images/ActionResources_c/Icons/Resources/FrostRune.png" height="25" align="top" alt="FrostRune" /> Frost, 
-1 <img src="images/ActionResources_c/Icons/Resources/UnholyRune.png" height="25" align="top" alt="UnholyRune" /> Unholy
+Runes:
+2 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune</a>,
+1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune</a>,
+1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune</a>
 </h3>
 
-### Known Rune Spells
+#### Known Rune Spells
 
 <ul>
   <li>
-    <a href="Death Knight Spells#blood-boil"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_BloodBoil.png" height="25" align="top" alt="Action_DeathKnight_BloodBoil.png" /> Blood Boil</a>
+    <a href='Death-Knight-Spells#blood-boil'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_BloodBoil.png' height='25' align='top' alt='Blood Boil' />Blood Boil</a>
   </li>
   <li>
-    <a href="Death Knight Spells#marrowrend"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_Marrowrend.png" height="25" align="top" alt="Action_DeathKnight_Marrowrend.png" /> Marrowrend</a>
+    <a href='Death-Knight-Spells#marrowrend'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_Marrowrend.png' height='25' align='top' alt='Marrowrend' />Marrowrend</a>
   </li>
   <li>
-    <a href="Death Knight Spells#heart-strike"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_HeartStrike.png" height="25" align="top" alt="Action_DeathKnight_HeartStrike.png" /> Heart Strike</a>
+    <a href='Death-Knight-Spells#heart-strike'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_HeartStrike.png' height='25' align='top' alt='Heart Strike' />Heart Strike</a>
   </li>
 </ul>
 
-### New Rune Spells
+#### New Rune Spells
 
 <ul>
   <li>
-    <a href="Death Knight Spells#dancing-rune-weapon"> <img src="https://bg3.wiki/w/images/7/73/Spiritual_Weapon_Halberd_Icon.webp" height="25" align="top" /> Dancing Rune Weapon</a>
+    <a href='Death-Knight-Spells#dancing-rune-weapon'><img src='Game/ControllerUIIcons/skills_png/Spell_Evocation_SpiritualWeapon.png' height='25' align='top' alt='Dancing Rune Weapon' />Dancing Rune Weapon</a>
   </li>
   <li>
-    <a href="Death Knight Spells#subduing-grasp Person"> <img src="https://bg3.wiki/w/images/7/75/Hold_Person_Icon.webp" height="25" align="top" /> Subduing Grasp: Person</a>
+    <a href='Death-Knight-Spells#subduing-grasp-person'><img src='Game/ControllerUIIcons/skills_png/Spell_Enchantment_HoldPerson.png' height='25' align='top' alt='Subduing Grasp: Person' />Subduing Grasp: Person</a>
   </li>
 </ul>
 
-## Level 4
+### Level 4
 
-<img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_BloodShield.png" height="40" align="left" alt="PassiveFeature_DeathKnight_BloodShield.png" />
+<img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_BloodShield.png" height="40" align="left" alt="" />
 
-### Blood Shield
+#### Blood Shield
 
-While you have [<img src='https://bg3.wiki/w/images/2/25/HP_Icon.png' height='25' align='top' />**temporary hit points**](https://bg3.wiki/wiki/temporary_hit_points), all <img src='https://bg3.wiki/w/images/7/7d/Bludgeoning_Damage_Icon.png' height='25' align='top' alt='Bludgeoning Damage' />Bludgeoning, <img src='https://bg3.wiki/w/images/0/0b/Piercing_Damage_Icon.png' height='25' align='top' alt='Piercing Damage' />Piercing and <img src='https://bg3.wiki/w/images/f/f0/Slashing_Damage_Icon.png' height='25' align='top' alt='Slashing Damage' />Slashing damage you take is reduced by your **Proficiency Bonus**.
+While you have <a href='https://bg3.wiki/wiki/Hit_points#Temporary_hit_points'><img src='Game/BottomBar/ico_extraHP.png' height='25' align='top' alt='Temporary Hit Points' />temporary hit points</a>, all <a href='https://bg3.wiki/wiki/Bludgeoning'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_blunt.png' height='25' align='top' alt='Bludgeoning Damage' />Bludgeoning</a>, <a href='https://bg3.wiki/wiki/Piercing'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_piercing.png' height='25' align='top' alt='Piercing Damage' />Piercing</a> and <a href='https://bg3.wiki/wiki/Slashing'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_slashing.png' height='25' align='top' alt='Slashing Damage' />Slashing</a> damage you take is reduced by your **Proficiency Bonus**.
 
-## Level 5
+### Level 5
 
 <h3>
-Runes: 
-3 <img src="images/ActionResources_c/Icons/Resources/BloodRune.png" height="25" align="top" alt="BloodRune" /> Blood, 
-1 <img src="images/ActionResources_c/Icons/Resources/FrostRune.png" height="25" align="top" alt="FrostRune" /> Frost, 
-1 <img src="images/ActionResources_c/Icons/Resources/UnholyRune.png" height="25" align="top" alt="UnholyRune" /> Unholy
+Runes:
+3 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune</a>,
+1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune</a>,
+1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune</a>
 </h3>
 
-### New Rune Spells
+#### New Rune Spells
 
 <ul>
   <li>
-    <a href="Death Knight Spells#san'layn-touch"> <img src="https://bg3.wiki/w/images/8/85/Vampiric_Touch_Icon.webp" height="25" align="top" /> San'layn Touch</a>
+    <a href='Death-Knight-Spells#sanlayn-touch'><img src='Game/ControllerUIIcons/skills_png/Spell_Necromancy_VampiricTouch.png' height='25' align='top' alt='San&#39;layn Touch' />San&#39;layn Touch</a>
   </li>
 </ul>
 
-## Level 6
+### Level 6
 
-<img src="images/ControllerIcons/skills_png/Action_DeathKnight_DeathStrike.png" height="40" align="left" alt="Action_DeathKnight_DeathStrike.png" />
+<img src="images/ControllerIcons/skills_png/Action_DeathKnight_DeathStrike.png" height="40" align="left" alt="" />
 
-### Dark Succor
+#### Dark Succor
 
-Whenever you kill an enemy, your next successful **<a href='Death Knight Spells#death-strike'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathStrike.png' height='25' align='top' alt='Action_DeathKnight_DeathStrike.png' />Death Strike</a>** will refund the spent **Blood Rune**.
+Whenever you kill an enemy, your next successful **<a href='Death-Knight-Spells#death-strike'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathStrike.png' height='25' align='top' alt='Death Strike' />Death Strike</a>** will refund the spent **<a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune</a>**.
 
-## Level 7
-
-<h3>
-Runes: 
-4 <img src="images/ActionResources_c/Icons/Resources/BloodRune.png" height="25" align="top" alt="BloodRune" /> Blood, 
-2 <img src="images/ActionResources_c/Icons/Resources/FrostRune.png" height="25" align="top" alt="FrostRune" /> Frost, 
-2 <img src="images/ActionResources_c/Icons/Resources/UnholyRune.png" height="25" align="top" alt="UnholyRune" /> Unholy
-</h3>
-
-## Level 9
+### Level 7
 
 <h3>
-Runes: 
-5 <img src="images/ActionResources_c/Icons/Resources/BloodRune.png" height="25" align="top" alt="BloodRune" /> Blood, 
-2 <img src="images/ActionResources_c/Icons/Resources/FrostRune.png" height="25" align="top" alt="FrostRune" /> Frost, 
-2 <img src="images/ActionResources_c/Icons/Resources/UnholyRune.png" height="25" align="top" alt="UnholyRune" /> Unholy
+Runes:
+4 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune</a>,
+2 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune</a>,
+2 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune</a>
 </h3>
 
-### New Rune Spells
+### Level 9
+
+<h3>
+Runes:
+5 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune</a>,
+2 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune</a>,
+2 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune</a>
+</h3>
+
+#### New Rune Spells
 
 <ul>
   <li>
-    <a href="Death Knight Spells#subduing-grasp-monster"> <img src="https://bg3.wiki/w/images/c/cf/Hold_Monster_Icon.webp" height="25" align="top" /> Subduing Grasp: Monster</a>
+    <a href='Death-Knight-Spells#subduing-grasp-monster'><img src='Game/ControllerUIIcons/skills_png/Spell_Enchantment_HoldMonster.png' height='25' align='top' alt='Subduing Grasp: Monster' />Subduing Grasp: Monster</a>
   </li>
 </ul>
 
-## Level 10
+### Level 10
 
-<img src="images/ControllerIcons/skills_png/Action_DeathKnight_DeathAndDecay.png" height="40" align="left" alt="Action_DeathKnight_DeathAndDecay.png" />
+<img src="images/ControllerIcons/skills_png/Action_DeathKnight_DeathAndDecay.png" height="40" align="left" alt="" />
 
-### Crimson Scourge
+#### Crimson Scourge
 
-**<a href='Death Knight - Blood#dark-succor'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathStrike.png' height='25' align='top' alt='Action_DeathKnight_DeathStrike.png' />Dark Succor</a>** also makes your next **<a href='Death Knight Spells#death-and-decay'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathAndDecay.png' height='25' align='top' alt='Action_DeathKnight_DeathAndDecay.png' />Death and Decay</a>** consume no **Runes**, or your next **<a href='Death Knight Spells#death-and-decay'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathAndDecay.png' height='25' align='top' alt='Action_DeathKnight_DeathAndDecay.png' />Death and Decay</a> Recast** consume no resources.
+**<a href='#dark-succor'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathStrike.png' height='25' align='top' alt='Dark Succor' />Dark Succor</a>** also makes your next **<a href='Death-Knight-Spells#death-and-decay'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathAndDecay.png' height='25' align='top' alt='Death and Decay' />Death and Decay</a>** consume no **Runes**, or your next **<a href='Death-Knight-Spells#death-and-decay'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathAndDecay.png' height='25' align='top' alt='Death and Decay' />Death and Decay</a> Recast** consume no resources.
 
-## Level 11
+### Level 11
 
 <h3>
-Runes: 
-6 <img src="images/ActionResources_c/Icons/Resources/BloodRune.png" height="25" align="top" alt="BloodRune" /> Blood, 
-2 <img src="images/ActionResources_c/Icons/Resources/FrostRune.png" height="25" align="top" alt="FrostRune" /> Frost, 
-2 <img src="images/ActionResources_c/Icons/Resources/UnholyRune.png" height="25" align="top" alt="UnholyRune" /> Unholy
+Runes:
+6 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune</a>,
+2 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune</a>,
+2 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune</a>
 </h3>
 
-### New Rune Spells
+#### New Rune Spells
 
 <ul>
   <li>
-    <a href="Death Knight Spells#bloodshot"> <img src="https://bg3.wiki/w/images/f/f7/Eyebite_Panicked_Icon.webp" height="25" align="top" /> Bloodshot</a>
+    <a href='Death-Knight-Spells#bloodshot'><img src='Game/ControllerUIIcons/skills_png/Spell_Eyebite_Panicked.png' height='25' align='top' alt='Bloodshot' />Bloodshot</a>
   </li>
 </ul>
 
-<img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_EmpowerRuneWeapon2.png" height="40" align="left" alt="PassiveFeature_DeathKnight_EmpowerRuneWeapon2.png" />
+<img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_EmpowerRuneWeapon2.png" height="40" align="left" alt="" />
 
-### Rune Mastery
+#### Rune Mastery
 
 You gain power that rivals even that of the Lich that turned you. Choose one of the following Passive Features.
 
-<img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_EmpowerRuneWeapon_Blood.png" height="40" align="left" alt="PassiveFeature_DeathKnight_EmpowerRuneWeapon_Blood.png" />
+<img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_EmpowerRuneWeapon_Blood.png" height="40" align="left" alt="" />
 
-#### Empower Rune Weapon
+##### Empower Rune Weapon
 
-When attacking with a <a href='Death Knight#runeforging'> <img src='images/ControllerIcons/skills_png/Action_DeathKnight_Runeforging.png' height='25' align='top' alt='Action_DeathKnight_Runeforging.png' />Runeforged</a> weapon, you deal an additional 1d8 <img src='https://bg3.wiki/w/images/d/d1/Force_Damage_Icon.png' height='25' align='top' alt='Force Damage' />Force damage.
+When attacking with a <a href='Death-Knight#runeforging'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_Runeforging.png' height='25' align='top' alt='Runeforging' />Runeforged</a> weapon, you deal an additional 1d8 <a href='https://bg3.wiki/wiki/Force'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_force.png' height='25' align='top' alt='Force Damage' />Force</a> damage.
 
-<img src="images/ControllerIcons/skills_png/Status_DeathKnight_BoneShield.png" height="40" align="left" alt="Status_DeathKnight_BoneShield.png" />
+<img src="images/ControllerIcons/skills_png/Status_DeathKnight_BoneShield.png" height="40" align="left" alt="" />
 
-#### Carnage
+##### Carnage
 
-While you have **[temporary hit points](https://bg3.wiki/wiki/temporary_hit_points)**, you can cast Rune spells as a **<img src='https://bg3.wiki/w/images/c/c9/Bonus_Action_Icon.png' height='25' align='top' alt='ActionPoint' />Bonus Action**.
+While you have **<a href='https://bg3.wiki/wiki/Hit_points#Temporary_hit_points'><img src='Game/BottomBar/ico_extraHP.png' height='25' align='top' alt='Temporary Hit Points' />temporary hit points</a>**, you can cast Rune spells as a **<a href='https://bg3.wiki/wiki/Bonus_action'><img src='Game/ActionResources_c/Icons/c_ico_bonusAction.png' height='25' align='top' alt='Bonus Action' />Bonus Action</a>**.

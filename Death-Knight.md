@@ -1,3 +1,5 @@
+# Death Knight
+
 **Death Knight** is a new character class added in this mod adapted from the World of Warcraft class of the same name. I was inspired to create this by [VivaSortiara](https://www.nexusmods.com/baldursgate3/users/187617384)'s [Death Knight Class](https://www.nexusmods.com/baldursgate3/mods/1725) mod. I liked some of their ideas but personally wanted a version that was changed more significantly from WoW to more match the mechanics and vibes of BG3 / DnD 5e Classes. This included things like not having a 0-100 resource like Runic Power, not having direct percentage proc chances, using actual BG3 art style for all the icons, incorporating existing 5e spells, etc.
 
 The end result is a Martial class that can utilize it's unique Rune resource to empower its attacks or to cast powerful spells. It has the most overall similarity with Paladin, Warlock, and Way of the Four Elements Monk.
@@ -17,11 +19,11 @@ The Death Knight subclasses are:
 
 <span>
 <h3>
-<a href="Death Knight - Blood"><img alt="Blood DK Icon" height="50" align="center" src="images/ClassIcons/BloodDK.png"/>Blood</a>
+<a href='Death-Knight---Blood'>Blood</a>
 &nbsp;⋅
-<a href="Death Knight - Frost"><img alt="Frost DK Icon" height="50" align="center" src="images/ClassIcons/FrostDK.png"/>Frost</a>
+<a href='Death-Knight---Frost'>Frost</a>
 &nbsp;⋅
-<a href="Death Knight - Unholy"><img alt="Unholy DK Icon" height="50" align="center" src="images/ClassIcons/UnholyDK.png"/>Unholy</a>
+<a href='Death-Knight---Unholy'>Unholy</a>
 </h3>
 </span>
 
@@ -41,11 +43,11 @@ The Death Knight subclasses are:
       <th><div align="center">Rune<br/>Die</div></th>
     </tr>
     <tr>
-      <td><a href="#level-1">1st</a></td>
+      <td><a href='#level-1'>1st</a></td>
       <td rowspan="4"><div align="center">+2</div></td>
       <td>
-        <a href="#rune-casting">Rune Casting</a>,
-        <a href="#level-1"> <img align="top"  height="25" src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_Lichborne.png" alt="PassiveFeature_DeathKnight_Lichborne.png" /> Lichborne</a>
+        <a href='#rune-casting'>Rune Casting</a>,
+        <a href='#level-1'>Lichborne</a>
       </td>
       <td><div align="center">-</div></td>
       <td><div align="center">1</div></td>
@@ -54,10 +56,10 @@ The Death Knight subclasses are:
       <td rowspan="3"><div align="center">1d4</div></td>
     </tr>
     <tr>
-      <td><a href="#level-2">2nd</a></td>
+      <td><a href='#level-2'>2nd</a></td>
       <td>
-        <a href="https://bg3.wiki/wiki/Fighting_Stylye">Fighting Style</a>,
-        <a href="#runeforging"> <img align="top"  height="25" src="images/ControllerIcons/skills_png/Action_DeathKnight_Runeforging.png" alt="Action_DeathKnight_Runeforging.png" /> Runeforging</a>
+        <a href='https://bg3.wiki/wiki/Fighting_Style'>Fighting Style</a>,
+        <a href='#runeforging'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_Runeforging.png' height='25' align='top' alt='Runeforging' />Runeforging</a>
       </td>
       <td><div align="center">2</div></td>
       <td><div align="center">1</div></td>
@@ -65,9 +67,9 @@ The Death Knight subclasses are:
       <td><div align="center">1</div></td>
     </tr>
     <tr>
-      <td><a href="#level-3">3rd</a></td>
+      <td><a href='#level-3'>3rd</a></td>
       <td>
-        <a href="#level-3"> <img src="images/ClassIcons/DeathKnight.png" height="25" align="top" /> Choose a subclass</a>
+        <a href='#level-3'>Choose a subclass</a>
       </td>
       <td><div align="center">3</div></td>
       <td><div align="center">2</div></td>
@@ -75,10 +77,10 @@ The Death Knight subclasses are:
       <td><div align="center">1</div></td>
     </tr>
     <tr>
-      <td><a href="#level-4">4th</a></td>
+      <td><a href='#level-4'>4th</a></td>
       <td>
-        <a href="https://bg3.wiki/wiki/Feat"> <img src="https://bg3.wiki/w/images/thumb/a/a9/Generic_Feature_Icon.webp/48px-Generic_Feature_Icon.webp.png" height="25" align="top" /> Feat</a>,
-        <a href="#level-4"> <img src="images/ClassIcons/DeathKnight.png" height="25" align="top" /> Subclass Feature</a>
+        <a href='https://bg3.wiki/wiki/Feat'><img src='Game/ControllerUIIcons/skills_png/PassiveFeature_Generic.png' height='25' align='top' alt='Feat' />Feat</a>,
+        <a href='#level-4'>Subclass Feature</a>
       </td>
       <td><div align="center">4</div></td>
       <td><div align="center">2</div></td>
@@ -87,10 +89,10 @@ The Death Knight subclasses are:
       <td rowspan="3"><div align="center">1d6</div></td>
     </tr>
     <tr>
-      <td><a href="#level-5">5th</a></td>
+      <td><a href='#level-5'>5th</a></td>
       <td rowspan="4"><div align="center">+3</div></td>
       <td>
-        <a href="https://bg3.wiki/wiki/Extra_Attack"> <img src="https://bg3.wiki/w/images/thumb/5/5a/Extra_Attack_Icon.webp/50px-Extra_Attack_Icon.webp.png" height="25" align="top" /> Extra Attack</a>
+        <a href='https://bg3.wiki/wiki/Extra_Attack'><img src='Game/ControllerUIIcons/skills_png/PassiveFeature_ExtraAttack.png' height='25' align='top' alt='Extra Attack' />Extra Attack</a>
       </td>
       <td><div align="center">5</div></td>
       <td><div align="center">3</div></td>
@@ -98,9 +100,9 @@ The Death Knight subclasses are:
       <td><div align="center">1</div></td>
     </tr>
     <tr>
-      <td><a href="#level-6">6th</a></td>
+      <td><a href='#level-6'>6th</a></td>
       <td>
-        <a href="#level-6"> <img src="images/ClassIcons/DeathKnight.png" height="25" align="top" /> Subclass Feature</a>
+        <a href='#level-6'>Subclass Feature</a>
       </td>
       <td><div align="center">6</div></td>
       <td><div align="center">3</div></td>
@@ -108,9 +110,9 @@ The Death Knight subclasses are:
       <td><div align="center">1</div></td>
     </tr>
     <tr>
-      <td><a href="#level-7">7th</a></td>
+      <td><a href='#level-7'>7th</a></td>
       <td>
-        <a href="#rune-tap"> <img align="top"  height="25" src="images/ControllerIcons/skills_png/Action_DeathKnight_RuneTap.png" alt="Action_DeathKnight_RuneTap.png" /> Rune Tap</a>
+        <a href='#rune-tap'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_RuneTap.png' height='25' align='top' alt='Rune Tap' />Rune Tap</a>
       </td>
       <td><div align="center">7</div></td>
       <td><div align="center">4</div></td>
@@ -119,9 +121,9 @@ The Death Knight subclasses are:
       <td rowspan="3"><div align="center">1d8</div></td>
     </tr>
     <tr>
-      <td><a href="#level-8">8th</a></td>
+      <td><a href='#level-8'>8th</a></td>
       <td>
-        <a href="https://bg3.wiki/wiki/Feat"> <img src="https://bg3.wiki/w/images/thumb/a/a9/Generic_Feature_Icon.webp/48px-Generic_Feature_Icon.webp.png" height="25" align="top" /> Feat</a>
+        <a href='https://bg3.wiki/wiki/Feat'><img src='Game/ControllerUIIcons/skills_png/PassiveFeature_Generic.png' height='25' align='top' alt='Feat' />Feat</a>
       </td>
       <td><div align="center">8</div></td>
       <td><div align="center">4</div></td>
@@ -129,10 +131,10 @@ The Death Knight subclasses are:
       <td><div align="center">2</div></td>
     </tr>
     <tr>
-      <td><a href="#level-9">9th</a></td>
+      <td><a href='#level-9'>9th</a></td>
       <td rowspan="4"><div align="center">+4</div></td>
-      <td> 
-        <a href="#will-of-the-necropolis"> <img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_WillOfTheNecropolis.png" height="25" align="top" alt="PassiveFeature_DeathKnight_WillOfTheNecropolis.png" /> Will of the Necropolis</a> 
+      <td>
+        <a href='#will-of-the-necropolis'><img src='images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_WillOfTheNecropolis.png' height='25' align='top' alt='Will of the Necropolis' />Will of the Necropolis</a>
       </td>
       <td><div align="center">9</div></td>
       <td><div align="center">5</div></td>
@@ -140,9 +142,9 @@ The Death Knight subclasses are:
       <td><div align="center">2</div></td>
     </tr>
     <tr>
-      <td><a href="#level-10">10th</a></td>
+      <td><a href='#level-10'>10th</a></td>
       <td>
-        <a href="#level-10"> <img src="images/ClassIcons/DeathKnight.png" height="25" align="top" /> Subclass Feature</a>
+        <a href='#level-10'>Subclass Feature</a>
       </td>
       <td><div align="center">10</div></td>
       <td><div align="center">6</div></td>
@@ -151,9 +153,9 @@ The Death Knight subclasses are:
       <td rowspan="3"><div align="center">1d10</div></td>
     </tr>
     <tr>
-      <td><a href="#level-11">11th</a></td>
+      <td><a href='#level-11'>11th</a></td>
       <td>
-        <a href="#rune-mastery"> <img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_EmpowerRuneWeapon2.png" height="25" align="top" alt="PassiveFeature_DeathKnight_EmpowerRuneWeapon2.png" /> Rune Mastery</a>
+        <a href='#rune-mastery'><img src='images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_EmpowerRuneWeapon2.png' height='25' align='top' alt='Rune Mastery' />Rune Mastery</a>
       </td>
       <td><div align="center">11</div></td>
       <td><div align="center">6</div></td>
@@ -161,9 +163,9 @@ The Death Knight subclasses are:
       <td><div align="center">2</div></td>
     </tr>
     <tr>
-      <td><a href="#level-12">12th</a></td>
+      <td><a href='#level-12'>12th</a></td>
       <td>
-        <a href="https://bg3.wiki/wiki/Feat"> <img src="https://bg3.wiki/w/images/thumb/a/a9/Generic_Feature_Icon.webp/48px-Generic_Feature_Icon.webp.png" height="25" align="top" /> Feat</a>
+        <a href='https://bg3.wiki/wiki/Feat'><img src='Game/ControllerUIIcons/skills_png/PassiveFeature_Generic.png' height='25' align='top' alt='Feat' />Feat</a>
       </td>
       <td><div align="center">12</div></td>
       <td><div align="center">6</div></td>
@@ -173,9 +175,9 @@ The Death Knight subclasses are:
   </tbody>
 </table>
 
-**Note**: [Proficiency bonus](https://bg3.wiki/wiki/Proficiency_bonus) is based on [character level](https://bg3.wiki/wiki/Character_level), not class level. It's included in the table for convenience.
+**Note**: <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Proficiency+bonus'>Proficiency bonus</a> is based on <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=character+level'>character level</a>, not class level. It's included in the table for convenience.
 
-# Class Information
+## Class Information
 
 **Hit pints**
 
@@ -184,110 +186,110 @@ The Death Knight subclasses are:
 
 **Key abilities**
 
-- [ <img src="https://bg3.wiki/w/images/thumb/4/43/Strength_Small_Icon.png/50px-Strength_Small_Icon.png" height="25" align="top" alt="Strength" /> Strength](https://bg3.wiki/wiki/Strength) or [ <img src="https://bg3.wiki/w/images/thumb/d/d1/Dexterity_Small_Icon.png/50px-Dexterity_Small_Icon.png" height="25" align="top" alt="Dexterity" /> Dexterity](https://bg3.wiki/wiki/Dexterity) for physical attacks
-- [ <img src="https://bg3.wiki/w/images/thumb/7/7d/Intelligence_Small_Icon.png/50px-Intelligence_Small_Icon.png" height="25" align="top" alt="Intelligence" /> Intelligence](https://bg3.wiki/wiki/Intelligence) for Rune Spell DCs and Attack Rolls
-- [ <img src="https://bg3.wiki/w/images/thumb/6/6b/Constitution_Small_Icon.png/50px-Constitution_Small_Icon.png" height="25" align="top" alt="Constitution" /> Constitution](https://bg3.wiki/wiki/Constitution) for Hit Points and [ <img src="https://bg3.wiki/w/images/0/07/Concentration_Icons.png" height="25" align="top" /> Concentration](https://bg3.wiki/wiki/Concentration) Checks
+- <a href='https://bg3.wiki/wiki/Strength'><img src='Game/AbilityIcons/strength.png' height='25' align='top' alt='Strength' />Strength</a> or <a href='https://bg3.wiki/wiki/Dexterity'><img src='Game/AbilityIcons/dexterity.png' height='25' align='top' alt='Dexterity' />Dexterity</a> for physical attacks
+- <a href='https://bg3.wiki/wiki/Intelligence'><img src='Game/AbilityIcons/intelligence.png' height='25' align='top' alt='Intelligence' />Intelligence</a> for Rune Spell DCs and Attack Rolls
+- <a href='https://bg3.wiki/wiki/Constitution'><img src='Game/AbilityIcons/constitution.png' height='25' align='top' alt='Constitution' />Constitution</a> for Hit Points and <a href='https://bg3.wiki/wiki/Concentration'><img src='Game/Tooltips/ico_concentration.png' height='25' align='top' alt='Concentration' />Concentration</a> Checks
 
 **Saving Throw Proficiencies**
-- [ <img src="https://bg3.wiki/w/images/thumb/6/6b/Constitution_Small_Icon.png/50px-Constitution_Small_Icon.png" height="25" align="top" alt="Constitution" /> Constitution](https://bg3.wiki/wiki/Constitution), [ <img src="https://bg3.wiki/w/images/thumb/7/7d/Intelligence_Small_Icon.png/50px-Intelligence_Small_Icon.png" height="25" align="top" alt="Intelligence" /> Intelligence](https://bg3.wiki/wiki/Intelligence)
+- <a href='https://bg3.wiki/wiki/Constitution'><img src='Game/AbilityIcons/constitution.png' height='25' align='top' alt='Constitution' />Constitution</a>, <a href='https://bg3.wiki/wiki/Intelligence'><img src='Game/AbilityIcons/intelligence.png' height='25' align='top' alt='Intelligence' />Intelligence</a>
 
 **Equipment proficiencies**
-- [ <img src="https://bg3.wiki/w/images/thumb/d/de/Simple_Weapon_Prof_Icon.png/50px-Simple_Weapon_Prof_Icon.png" height="25" align="top" /> Simple weapons](https://bg3.wiki/wiki/Simple_weapons), [ <img src="https://bg3.wiki/w/images/thumb/1/17/Martial_Weapon_Prof_Icon.png/50px-Martial_Weapon_Prof_Icon.png" height="25" align="top" /> Martial weapons](https://bg3.wiki/wiki/Martial_weapons)
-- [ <img src="https://bg3.wiki/w/images/thumb/1/17/Light_Armour_Icon.png/50px-Light_Armour_Icon.png" height="25" align="top" /> Light armour](https://bg3.wiki/wiki/Armour#List_of_light_armour), [ <img src="https://bg3.wiki/w/images/thumb/7/73/Medium_Armour_Icon.png/50px-Medium_Armour_Icon.png" height="25" align="top" /> Medium armour](https://bg3.wiki/wiki/Armour#List_of_medium_armour), [ <img src="https://bg3.wiki/w/images/thumb/b/b7/Heavy_Armour_Icon.png/50px-Heavy_Armour_Icon.png" height="25" align="top" /> Heavy armour](https://bg3.wiki/wiki/Armour#List_of_heavy_armour)
+- <a href='https://bg3.wiki/wiki/Simple_weapons'><img src='Game/CharacterPanel/ico_prof_simple.png' height='25' align='top' alt='Simple Weapons' />Simple weapons</a>, <a href='https://bg3.wiki/wiki/Martial_weapons'><img src='Game/CharacterPanel/ico_prof_martial.png' height='25' align='top' alt='Martial Weapons' />Martial weapons</a>
+- <a href='https://bg3.wiki/wiki/Armour#List_of_light_armour'><img src='Game/Shared_c/ProficiencyIcons/ico_proficiency_lightArmour.png' height='25' align='top' alt='Light Armour' />Light armour</a>, <a href='https://bg3.wiki/wiki/Armour#List_of_medium_armour'><img src='Game/Shared_c/ProficiencyIcons/ico_proficiency_mediumArmour.png' height='25' align='top' alt='Medium Armour' />Medium armour</a>, <a href='https://bg3.wiki/wiki/Armour#List_of_heavy_armour'><img src='Game/Shared_c/ProficiencyIcons/ico_proficiency_heavyArmour.png' height='25' align='top' alt='Heavy Armour' />Heavy armour</a>
 
 **Skills with proficiency (Choose 2)**
-- [ <img src="https://bg3.wiki/w/images/thumb/3/30/Athletics_Icon.png/50px-Athletics_Icon.png" height="25" align="top" /> Athletics](https://bg3.wiki/wiki/Athletics), [ <img src="https://bg3.wiki/w/images/thumb/1/1c/Deception_Icon.png/50px-Deception_Icon.png" height="25" align="top" /> Deception](https://bg3.wiki/wiki/Deception), [ <img src="https://bg3.wiki/w/images/thumb/e/e2/Intimidation_Icon.png/50px-Intimidation_Icon.png" height="25" align="top" /> Intimidation](https://bg3.wiki/wiki/Intimidation), [ <img src="https://bg3.wiki/w/images/thumb/9/92/Perception_Icon.png/50px-Perception_Icon.png" height="25" align="top" /> Perception](https://bg3.wiki/wiki/Perception), [ <img src="https://bg3.wiki/w/images/thumb/4/46/Sleight_of_Hand_Icon.png/50px-Sleight_of_Hand_Icon.png" height="25" align="top" /> Sleight of Hand](https://bg3.wiki/wiki/Sleight_Of_Hand), [ <img src="https://bg3.wiki/w/images/thumb/2/2d/Survival_Icon.png/50px-Survival_Icon.png" height="25" align="top" /> Survival](https://bg3.wiki/wiki/Athletics)
+- <a href='https://bg3.wiki/wiki/Athletics'><img src='Game/Shared_c/c_SkillsIcons/Athletics.png' height='25' align='top' alt='Athletics' />Athletics</a>, <a href='https://bg3.wiki/wiki/Deception'><img src='Game/Shared_c/c_SkillsIcons/Deception.png' height='25' align='top' alt='Deception' />Deception</a>, <a href='https://bg3.wiki/wiki/Intimidation'><img src='Game/Shared_c/c_SkillsIcons/Intimidation.png' height='25' align='top' alt='Intimidation' />Intimidation</a>, <a href='https://bg3.wiki/wiki/Perception'><img src='Game/Shared_c/c_SkillsIcons/Perception.png' height='25' align='top' alt='Perception' />Perception</a>, <a href='https://bg3.wiki/wiki/Sleight_Of_Hand'><img src='Game/Shared_c/c_SkillsIcons/SleightOfHand.png' height='25' align='top' alt='Sleight of Hand' />Sleight of Hand</a>, <a href='https://bg3.wiki/wiki/Survival'><img src='Game/Shared_c/c_SkillsIcons/Survival.png' height='25' align='top' alt='Survival' />Survival</a>
 
 **Starting Equipment**
-- <img src="https://bg3.wiki/w/images/9/92/Adamantine_Longsword_Unfaded_Icon.png" height="25" align="top" /> Runed Soulblade,
-  <img src="https://bg3.wiki/w/images/c/c9/Reaper%27s_Embrace_Unfaded_Icon.png" height="25" align="top" /> Acherus Knight's Mail, 
-  <img src="https://bg3.wiki/w/images/a/ac/Boots_Metal_B_Unfaded_Icon.png" height="25" align="top" /> Acherus Knight's Greaves, 
-  <img src="https://bg3.wiki/w/images/8/88/Gloves_Metal_2_Unfaded_Icon.png" height="25" align="top" /> Acherus Knight's Gauntlets
+- <img src="Icons/Textures/Icons/Icons_Items_2.DDS/Item_WPN_HUM_Longsword_Adamantine_A.png" height="25" align="top" /> Runed Soulblade,
+  <img src="Icons/Textures/Icons/Icons_Items_2.DDS/Item_ARM_Ketheric_Body_B.png" height="25" align="top" /> Acherus Knight's Mail,
+  <img src="Icons/Textures/Icons/Icons_Items_2.DDS/Item_ARM_Boots_Metal_B.png" height="25" align="top" /> Acherus Knight's Greaves,
+  <img src="Icons/Textures/Icons/Icons_Items_2.DDS/Item_ARM_Gloves_Metal_2.png" height="25" align="top" /> Acherus Knight's Gauntlets
 
 ### Rune Casting
 
-*For a list of rune spells available to the Death Knight, see [List of Death Knight Spells](Death-Knight-Spells)*
+*For a list of rune spells available to the Death Knight, see [[Death-Knight-Spells | List of Death Knight Spells]]*
 
 **Spellcasting Ability**
 
-- [Intelligence](https://bg3.wiki/wiki/Intelligence)
+- <a href='https://bg3.wiki/wiki/Intelligence'><img src='Game/AbilityIcons/intelligence.png' height='25' align='top' alt='Intelligence' />Intelligence</a>
 
 **Known spells**
 
 - Death Knight Spells are Always Prepared. In exchange, Death Knights know fewer Spells at low levels.
 
 **Rune Casting**
-- Instead of spell slots, Death Knights use <img src="images/ActionResources_c/Icons/Resources/BloodRune.png" height="25" align="top" alt="BloodRune" /> Blood, <img src="images/ActionResources_c/Icons/Resources/FrostRune.png" height="25" align="top" alt="FrostRune" /> Frost, and <img src="images/ActionResources_c/Icons/Resources/UnholyRune.png" height="25" align="top" alt="UnholyRune" /> Unholy Runes to cast rune "spells"[*](# "Like Way of the Four Elements 'spells', these do not have the `IsSpell` tag and are instead considered Class Actions.").
+- Instead of spell slots, Death Knights use <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune</a>, <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune</a>, and <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune</a> to cast rune "spells"[*](# "Like Way of the Four Elements 'spells', these do not have the `IsSpell` tag and are instead considered Class Actions.").
 - Death Knights have a limited number of Runes, but regain them by taking a [Short Rest](https://bg3.wiki/wiki/Short_Rest) or [Long Rest](https://bg3.wiki/wiki/Long_Rest).
 - Death Knights learn higher level spells than other Martial/Caster hybrids, but they can't use them as often.
 
-# Level Information
+## Level Information
 
-## Level 1
+### Level 1
 
-<img align="left"  height="40" src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_RuneDie.png" alt="PassiveFeature_DeathKnight_RuneDie.png" />
+<img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_RuneDie.png" height="40" align="left" alt="" />
 
-### Rune Die: 1d4
+#### Rune Die: 1d4
 
 
-### Runes: 1 <img align="top"  height="25" src="images/ActionResources_c/Icons/Resources/BloodRune.png" alt="" /> Blood, 1 <img src="images/ActionResources_c/Icons/Resources/FrostRune.png" height="25" align="top" alt="Icon_DK_FrostRune.png" /> Frost, 1 <img src="images/ActionResources_c/Icons/Resources/UnholyRune.png" height="25" align="top" alt="Icon_DK_UnholyRune.png" /> Unholy
+#### Runes: 1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune</a>, 1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune</a>, 1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune</a>
 
-### Initial Rune Spells
+#### Initial Rune Spells
 
-<a href="Death Knight Spells#death-strike"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_DeathStrike.png" height="25" align="top" alt="Action_DeathKnight_DeathStrike.png" /> Death Strike</a>,
-<a href="Death Knight Spells#frost-Strike"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_FrostStrike.png" height="25" align="top" alt="Action_DeathKnight_FrostStrike.png" /> Frost Strike</a>,
-<a href="Death Knight Spells#feath-Coil"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_DeathCoil.png" height="25" align="top" alt="Action_DeathKnight_DeathCoil.png" /> Death Coil</a>
+<a href='Death-Knight-Spells#death-strike'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathStrike.png' height='25' align='top' alt='Death Strike' />Death Strike</a>,
+<a href='Death-Knight-Spells#frost-strike'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_FrostStrike.png' height='25' align='top' alt='Frost Strike' />Frost Strike</a>,
+<a href='Death-Knight-Spells#death-coil'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathCoil.png' height='25' align='top' alt='Death Coil' />Death Coil</a>
 
-<img align="left"  height="40" src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_Lichborne.png" alt="PassiveFeature_DeathKnight_Lichborne.png" />
+<img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_Lichborne.png" height="40" align="left" alt="" />
 
-### Lichborne
+#### Lichborne
 
 You are considered to be Undead. You can't be **Poisoned** and are immune to many mind altering spells, but can't be healed by many traditional healing spells.
 
 *Note: This passive is not learned when [Multiclassing](https://bg3.wiki/wiki/Classes#Multiclassing) into Death Knight--only if you are a Death Knight at Level 1*
 
-## Level 2
+### Level 2
 
-[**Fighting Style**](https://bg3.wiki/wiki/Fighting_Style)
-- [ <img src="https://bg3.wiki/w/images/thumb/e/e2/Defence_Icon.webp/50px-Defence_Icon.webp.png" height="25" align="top" /> Defence](https://bg3.wiki/wiki/Defence)
-  - You gain a +1 bonus to [ <img src="https://bg3.wiki/w/images/a/ae/Armour_Class_Icon.png" height="25" align="top" /> Armour Class](https://bg3.wiki/wiki/Armour_Class) while wearing [Armour](https://bg3.wiki/wiki/Armour).
-- [ <img src="https://bg3.wiki/w/images/thumb/1/1f/Great_Weapon_Fighting_Icon.webp/50px-Great_Weapon_Fighting_Icon.webp.png" height="25" align="top" /> Great Weapon Fighting](https://bg3.wiki/wiki/Great_Weapon_Fighting)
+**[Fighting Style](https://bg3.wiki/wiki/Fighting_Style)**
+- <a href='https://bg3.wiki/wiki/Defence'><img src='Game/ControllerUIIcons/skills_png/PassiveFeature_FightingStyle_Defense.png' height='25' align='top' alt='Defence' />Defence</a>
+  - You gain a +1 bonus to <a href='https://bg3.wiki/wiki/Armour_Class'><img src='Game/Tooltips/ico_AC.png' height='25' align='top' alt='Armour Class' />Armour Class</a> while wearing <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Armour'>Armour</a>.
+- <a href='https://bg3.wiki/wiki/Great_Weapon_Fighting'><img src='Game/ControllerUIIcons/skills_png/PassiveFeature_FightingStyle_GreatWeaponFighting.png' height='25' align='top' alt='Great Weapon Fighting' />Great Weapon Fighting</a>
   - When you roll a 1 or 2 on a damage die for an attack with a **Two-Handed** melee weapon, that die is rerolled once.
-- [ <img src="https://bg3.wiki/w/images/thumb/5/54/Two-Weapon_Fighting_Icon.webp/50px-Two-Weapon_Fighting_Icon.webp.png" height="25" align="top" /> Two-Weapon Fighting](https://bg3.wiki/wiki/Two-Weapon_Fighting)
-  - When you make an offhand attack, you can add your [Ability Modifier](https://bg3.wiki/wiki/Ability_Modifier) to the damage of the attack.
+- <a href='https://bg3.wiki/wiki/Two-Weapon_Fighting'><img src='Game/ControllerUIIcons/skills_png/PassiveFeature_FightingStyle_TwoWeaponFighting.png' height='25' align='top' alt='Two-Weapon Fighting' />Two-Weapon Fighting</a>
+  - When you make an offhand attack, you can add your <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Ability+Modifier'>Ability Modifier</a> to the damage of the attack.
 
-<img align="left" alt="Action_DeathKnight_Runeforging.png" height="40" src="images/ControllerIcons/skills_png/Action_DeathKnight_Runeforging.png" />
+<img src="images/ControllerIcons/skills_png/Action_DeathKnight_Runeforging.png" height="40" align="left" alt="" />
 
-### Runeforging
+#### Runeforging
 
 You gain the ability to engrave runes onto your weapons to enhance them with magical effects.
 
 Runes do not have any effect if their wielders do not have the ability to **Runeforge**.
 
-Runes are more powerful when forged on **[Runeblades](#runeblades)**.
+Runes are more powerful when forged on **<a href='#runeblades'><img src='Icons/Textures/Icons/Icons_Items_2.DDS/Item_WPN_HUM_Longsword_Adamantine_A.png' height='25' align='top' alt='Runeblades' />Runeblades</a>**.
 
-<img align="left" alt="Action_DeathKnight_Razorice.png" height="40" src="images/ControllerIcons/skills_png/Action_DeathKnight_Razorice.png" />
+<img src="images/ControllerIcons/skills_png/Action_DeathKnight_Razorice.png" height="40" align="left" alt="" />
 
-#### Rune of Razorice
+##### Rune of Razorice
 
-Engrave your weapon(s) with a rune that adds 1 <img src='https://bg3.wiki/w/images/0/05/Cold_Damage_Icon.png' height='25' align='top' alt='Cold Damage' /> Cold damage to attacks.
+Engrave your weapon(s) with a rune that adds 1 <a href='https://bg3.wiki/wiki/Cold'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_cold.png' height='25' align='top' alt='Cold Damage' />Cold</a> to attacks.
 
-<img align="left" alt="Action_DeathKnight_FallenCrusader.png" height="40" src="images/ControllerIcons/skills_png/Action_DeathKnight_FallenCrusader.png" />
+<img src="images/ControllerIcons/skills_png/Action_DeathKnight_FallenCrusader.png" height="40" align="left" alt="" />
 
-#### Rune of the Fallen Crusader
+##### Rune of the Fallen Crusader
 
-Engrave your weapon(s) with a rune that restores 1 <img src='https://bg3.wiki/w/images/thumb/a/ac/Healing_Icon.png/50px-Healing_Icon.png' height='25' align='top' alt='Hit Points' /> hit point when you hit an enemy in combat.
+Engrave your weapon(s) with a rune that restores 1 <a href='https://bg3.wiki/wiki/Hit_points'><img src='Game/Shared/ico_healing.png' height='25' align='top' alt='Hit Points' />hit point</a> when you hit an enemy in combat.
 
-<img align="left" alt="Action_DeathKnight_Stoneskin_Gargoyle.png" height="40" src="images/ControllerIcons/skills_png/Action_DeathKnight_Stoneskin_Gargoyle.png" />
+<img src="images/ControllerIcons/skills_png/Action_DeathKnight_Stoneskin_Gargoyle.png" height="40" align="left" alt="" />
 
-#### Rune of the Stoneskin Gargoyle
+##### Rune of the Stoneskin Gargoyle
 
 Engrave your weapon with a rune that gives its wielder +1 to Strength and Constituion **Saving Throws**. Works only for weapons being wielded with two hands.
 
 
-<img src="https://bg3.wiki/w/images/9/92/Adamantine_Longsword_Unfaded_Icon.png" height="40" align="left" alt="" />
+<img src="Icons/Textures/Icons/Icons_Items_2.DDS/Item_WPN_HUM_Longsword_Adamantine_A.png" height="40" align="left" alt="" />
 
-#### Runeblades
+##### Runeblades
 
 The Death Knight starter longsword "Runed Soulblade" is a special weapon classified as a **Runeblade**.
 
@@ -297,38 +299,38 @@ These enchantments also increase the power of applied Runes.
 
 **More Runeblades may be added in the future**
 
-### Rune Spells Known: 2
+#### Rune Spells Known: 2
 
-- Choose 2 Rune Spells from the <a href ="Death Knight Spells">Death Knight Spell List</a>.
+- Choose 2 Rune Spells from the [[Death-Knight-Spells | Death Knight Spell List]].
 
-### New Rune Spells
+#### New Rune Spells
 
-<a href="Death Knight Spells#anti-Magic-Shell"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_AntiMagicShell.png" height="25" align="top" alt="Action_DeathKnight_AntiMagicShell.png" /> Anti-Magic Shell</a>,
-<a href="Death Knight Spells#armor-of-Arthas"> <img src="https://bg3.wiki/w/images/8/87/Armour_Of_Agathys_2_Icon.png" height="25" align="top" /> Armour of Arthas</a>,
-<a href="Death Knight Spells#abomination-Limb"> <img src="https://bg3.wiki/w/images/3/3e/Arms_of_Hadar_Icon.webp" height="25" align="top" /> Abomination Limb</a>,
-<a href="Death Knight Spells#deaths-advance"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_DeathsAdvance.png" height="25" align="top" alt="Action_DeathKnight_DeathsAdvance.png" /> Death's Advance</a>,
-<a href="Death Knight Spells#gloom-ward"> <img src="https://bg3.wiki/w/images/f/f2/False_Life_Icon.webp" height="25" align="top" /> Gloom Ward</a>,
-<a href="Death Knight Spells#scourge"> <img src="https://bg3.wiki/w/images/1/19/Bane_spell_Icon.webp" height="25" align="top" /> Scourge</a>,
-<a href="Death Knight Spells#chains-of-ice"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_ChainsOfIce.png" height="25" align="top" alt="Action_DeathKnight_ChainsOfIce.png" /> Chains of Ice</a>,
-<a href="Death Knight Spells#dark-command"> <img src="https://bg3.wiki/w/images/7/7f/Command_Halt_Icon.webp" height="25" align="top" /> Dark Command</a>,
-<a href="Death Knight Spells#evenly-matched"> <img src="https://bg3.wiki/w/images/7/73/Compelled_Duel_Icon.webp" height="25" align="top" /> Evenly Matched</a>,
-<a href="Death Knight Spells#death-and-decay"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_DeathAndDecay.png" height="25" align="top" alt="Action_DeathKnight_DeathAndDecay.png" /> Death and Decay</a>,
-<a href="Death Knight Spells#mind-Freeze"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_MindFreeze.png" height="25" align="top" alt="Action_DeathKnight_MindFreeze.png" /> Mind Freeze</a>,
-<a href="Death Knight Spells#path-of-frost"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_PathOfFrost.png" height="25" align="top" alt="Action_DeathKnight_PathOfFrost.png" /> Path of Frost</a>
+<a href='Death-Knight-Spells#anti-magic-shell'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_AntiMagicShell.png' height='25' align='top' alt='Anti-Magic Shell' />Anti-Magic Shell</a>,
+<a href='Death-Knight-Spells#armour-of-arthas'><img src='Game/ControllerUIIcons/skills_png/Spell_Abjuration_ArmorOfAgathys.png' height='25' align='top' alt='Armour of Arthas' />Armour of Arthas</a>,
+<a href='Death-Knight-Spells#abomination-limb'><img src='Game/ControllerUIIcons/skills_png/Spell_Conjuration_ArmsOfHadar_2.png' height='25' align='top' alt='Abomination Limb' />Abomination Limb</a>,
+<a href='Death-Knight-Spells#deaths-advance'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathsAdvance.png' height='25' align='top' alt='Death&#39;s Advance' />Death&#39;s Advance</a>,
+<a href='Death-Knight-Spells#gloom-ward'><img src='Game/ControllerUIIcons/skills_png/Spell_Necromancy_FalseLife.png' height='25' align='top' alt='Gloom Ward' />Gloom Ward</a>,
+<a href='Death-Knight-Spells#scourge'><img src='Game/ControllerUIIcons/skills_png/Spell_Enchantment_Bane_2.png' height='25' align='top' alt='Scourge' />Scourge</a>,
+<a href='Death-Knight-Spells#chains-of-ice'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_ChainsOfIce.png' height='25' align='top' alt='Chains of Ice' />Chains of Ice</a>,
+<a href='Death-Knight-Spells#dark-command'><img src='Game/ControllerUIIcons/skills_png/Spell_Enchantment_CommandHalt.png' height='25' align='top' alt='Dark Command' />Dark Command</a>,
+<a href='Death-Knight-Spells#evenly-matched'><img src='Game/ControllerUIIcons/skills_png/Spell_Enchantment_CompelledDuel.png' height='25' align='top' alt='Evenly Matched' />Evenly Matched</a>,
+<a href='Death-Knight-Spells#death-and-decay'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathAndDecay.png' height='25' align='top' alt='Death and Decay' />Death and Decay</a>,
+<a href='Death-Knight-Spells#mind-freeze'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_MindFreeze.png' height='25' align='top' alt='Mind Freeze' />Mind Freeze</a>,
+<a href='Death-Knight-Spells#path-of-frost'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_PathOfFrost.png' height='25' align='top' alt='Path of Frost' />Path of Frost</a>
 
-## Level 3
+### Level 3
 
-### Rune Spells Known: 3
+#### Rune Spells Known: 3
 
-- Choose 1 additional Rune Spell from the <a href ="Death Knight Spells">Death Knight Spell List</a>.
-- Optionally, choose 1 known Rune Spell and replace it with another in the <a href ="Death Knight Spells">Death Knight Spell List</a>.
+- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
 
-### New Rune Spells
+#### New Rune Spells
 
-<a href="Death Knight Spells#death-grip"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_DeathGrip.png" height="25" align="top" alt="Action_DeathKnight_DeathGrip.png" /> Death Grip</a>,
-<a href="Death Knight Spells#sacrificial-pact"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_SacrificialPact.png" height="25" align="top" alt="Action_DeathKnight_SacrificialPact.png" /> Sacrificial Pact</a>
+<a href='Death-Knight-Spells#death-grip'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathGrip.png' height='25' align='top' alt='Death Grip' />Death Grip</a>,
+<a href='Death-Knight-Spells#sacrificial-pact'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_SacrificialPact.png' height='25' align='top' alt='Sacrificial Pact' />Sacrificial Pact</a>
 
-### Select a subclass
+#### Select a subclass
 
 <table>
   <tbody>
@@ -337,21 +339,21 @@ These enchantments also increase the power of applied Runes.
         <div align="center">
           <img src="images/ClassIcons/BloodDK.png" alt="Blood DK" height=150 />
           <br/>
-          <a href="Death Knight - Blood">Blood</a>
+          <a href='Death-Knight---Blood'>Blood</a>
         </div>
       </th>
       <th>
         <div align="center">
         <img src="images/ClassIcons/FrostDK.png" alt="Frost DK" height=150 />
           <br/>
-          <a href="Death Knight - Frost">Frost</a>
+          <a href='Death-Knight---Frost'>Frost</a>
         </div>
       </th>
       <th>
         <div align="center">
         <img src="images/ClassIcons/UnholyDK.png" alt="Unholy DK" height=150 />
           <br/>
-          <a href="Death Knight - Unholy">Unholy</a>
+          <a href='Death-Knight---Unholy'>Unholy</a>
         </div>
       </th>
     </tr>
@@ -359,19 +361,19 @@ These enchantments also increase the power of applied Runes.
       <td>
         <ul>
           <li>
-            +1 <img src="images/ActionResources_c/Icons/Resources/BloodRune.png" height="25" align="top" alt="BloodRune" /> Blood Rune
+            +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune</a>
           </li>
           <li>
             Known Rune Spells:
             <ul>
               <li>
-                <a href="Death Knight Spells#blood-boil"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_BloodBoil.png" height="25" align="top" alt="Action_DeathKnight_BloodBoil.png" /> Blood Boil</a>
+                <a href='Death-Knight-Spells#blood-boil'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_BloodBoil.png' height='25' align='top' alt='Blood Boil' />Blood Boil</a>
               </li>
               <li>
-                <a href="Death Knight Spells#marrowrend"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_Marrowrend.png" height="25" align="top" alt="Action_DeathKnight_Marrowrend.png" /> Marrowrend</a>
+                <a href='Death-Knight-Spells#marrowrend'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_Marrowrend.png' height='25' align='top' alt='Marrowrend' />Marrowrend</a>
               </li>
               <li>
-                <a href="Death Knight Spells#heart-Strike"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_HeartStrike.png" height="25" align="top" alt="Action_DeathKnight_HeartStrike.png" /> Heart Strike</a>
+                <a href='Death-Knight-Spells#heart-strike'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_HeartStrike.png' height='25' align='top' alt='Heart Strike' />Heart Strike</a>
               </li>
             </ul>
           </li>
@@ -379,10 +381,10 @@ These enchantments also increase the power of applied Runes.
             New Rune Spells:
             <ul>
               <li>
-                <a href="Death Knight Spells#dancing-rune-weapon"> <img src="https://bg3.wiki/w/images/7/73/Spiritual_Weapon_Halberd_Icon.webp" height="25" align="top" /> Dancing Rune Weapon</a>
+                <a href='Death-Knight-Spells#dancing-rune-weapon'><img src='Game/ControllerUIIcons/skills_png/Spell_Evocation_SpiritualWeapon.png' height='25' align='top' alt='Dancing Rune Weapon' />Dancing Rune Weapon</a>
               </li>
               <li>
-                <a href="Death Knight Spells#subduing-grasp-person"> <img src="https://bg3.wiki/w/images/7/75/Hold_Person_Icon.webp" height="25" align="top" /> Subduing Grasp: Person</a>
+                <a href='Death-Knight-Spells#subduing-grasp-person'><img src='Game/ControllerUIIcons/skills_png/Spell_Enchantment_HoldPerson.png' height='25' align='top' alt='Subduing Grasp: Person' />Subduing Grasp: Person</a>
               </li>
             </ul>
           </li>
@@ -391,19 +393,19 @@ These enchantments also increase the power of applied Runes.
       <td>
         <ul>
           <li>
-            +1 <img src="images/ActionResources_c/Icons/Resources/FrostRune.png" height="25" align="top" alt="FrostRune" /> Frost Rune
+            +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune</a>
           </li>
           <li>
             Known Rune Spells:
             <ul>
               <li>
-                <a href="Death Knight Spells#howling-blast"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_HowlingBlast.png" height="25" align="top" alt="Action_DeathKnight_HowlingBlast.png" /> Howling Blast</a>
+                <a href='Death-Knight-Spells#howling-blast'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_HowlingBlast.png' height='25' align='top' alt='Howling Blast' />Howling Blast</a>
               </li>
               <li>
-                <a href="Death Knight Spells#obliterate"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_Obliterate.png" height="25" align="top" alt="Action_DeathKnight_Obliterate.png" /> Obliterate</a>
+                <a href='Death-Knight-Spells#obliterate'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_Obliterate.png' height='25' align='top' alt='Obliterate' />Obliterate</a>
               </li>
               <li>
-                <a href="Death Knight Spells#frostscythe"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_Frostscythe.png" height="25" align="top" alt="Action_DeathKnight_Frostscythe.png" /> Frostscythe</a>
+                <a href='Death-Knight-Spells#frostscythe'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_Frostscythe.png' height='25' align='top' alt='Frostscythe' />Frostscythe</a>
               </li>
             </ul>
           </li>
@@ -412,19 +414,19 @@ These enchantments also increase the power of applied Runes.
       <td>
         <ul>
           <li>
-            +1 <img src="images/ActionResources_c/Icons/Resources/UnholyRune.png" height="25" align="top" alt="UnholyRune" /> Unholy Rune
+            +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune</a>
           </li>
           <li>
             Known Rune Spells:
             <ul>
               <li>
-                <a href="Death Knight Spells#outbreak"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_Outbreak.png" height="25" align="top" alt="Action_DeathKnight_Outbreak.png" /> Outbreak</a>
+                <a href='Death-Knight-Spells#outbreak'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_Outbreak.png' height='25' align='top' alt='Outbreak' />Outbreak</a>
               </li>
               <li>
-                <a href="Death Knight Spells#festering-strike"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_FesteringStrike.png" height="25" align="top" alt="Action_DeathKnight_FesteringStrike.png" /> Festering Strike</a>
+                <a href='Death-Knight-Spells#festering-strike'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_FesteringStrike.png' height='25' align='top' alt='Festering Strike' />Festering Strike</a>
               </li>
               <li>
-                <a href="Death Knight Spells#scourge-strike"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_ScourgeStrike.png" height="25" align="top" alt="Action_DeathKnight_ScourgeStrike.png" /> Scourge Strike</a>
+                <a href='Death-Knight-Spells#scourge-strike'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_ScourgeStrike.png' height='25' align='top' alt='Scourge Strike' />Scourge Strike</a>
               </li>
             </ul>
           </li>
@@ -432,7 +434,7 @@ These enchantments also increase the power of applied Runes.
             New Rune Spells:
             <ul>
               <li>
-                <a href="Death Knight Spells#enfeeble"> <img src="https://bg3.wiki/w/images/1/16/Ray_Of_Enfeeblement_Icon.png" height="25" align="top" /> Enfeeble</a>
+                <a href='Death-Knight-Spells#enfeeble'><img src='Game/ControllerUIIcons/skills_png/Spell_Necromancy_RayOfInfeeblement.png' height='25' align='top' alt='Enfeeble' />Enfeeble</a>
               </li>
             </ul>
           </li>
@@ -442,38 +444,38 @@ These enchantments also increase the power of applied Runes.
   </tbody>
 </table>
 
-## Level 4
+### Level 4
 
-### Choose a [Feat](https://bg3.wiki/wiki/Feat).
+#### Choose a <a href='https://bg3.wiki/wiki/Feat'><img src='Game/ControllerUIIcons/skills_png/PassiveFeature_Generic.png' height='25' align='top' alt='Feat' />Feat</a>.
 
-<img align="left"  height="40" src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_RuneDie.png" alt="PassiveFeature_DeathKnight_RuneDie.png" />
+<img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_RuneDie.png" height="40" align="left" alt="" />
 
-### Rune Die: 1d6
+#### Rune Die: 1d6
 
-### Rune Spells Known: 4
+#### Rune Spells Known: 4
 
-- Choose 1 additional Rune Spell from the <a href ="Death Knight Spells">Death Knight Spell List</a>.
-- Optionally, choose 1 known Rune Spell and replace it with another in the <a href ="Death Knight Spells">Death Knight Spell List</a>.
+- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
 
 
-### Subclass feature
+#### Subclass feature
 
 <table>
   <tbody>
     <tr>
       <th>
         <div align="center">
-          <a href="Death Knight - Blood">Blood</a>
+          <a href='Death-Knight---Blood'>Blood</a>
         </p>
       </th>
       <th>
         <div align="center">
-          <a href="Death Knight - Frost">Frost</a>
+          <a href='Death-Knight---Frost'>Frost</a>
         </p>
       </th>
       <th>
         <div align="center">
-          <a href="Death Knight - Unholy">Unholy</a>
+          <a href='Death-Knight---Unholy'>Unholy</a>
         </p>
       </th>
     </tr>
@@ -481,21 +483,21 @@ These enchantments also increase the power of applied Runes.
       <td>
         <ul>
           <li>
-            <a href="Death Knight - Bloodblood-shield"> <img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_BloodShield.png" height="25" align="top" alt="PassiveFeature_DeathKnight_BloodShield.png" /> Blood Shield</a>
+            <a href='Death-Knight---Blood#blood-shield'><img src='images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_BloodShield.png' height='25' align='top' alt='Blood Shield' />Blood Shield</a>
           </li>
         </ul>
       </td>
       <td>
         <ul>
           <li>
-            <a href="Death Knight - Frost#frozen-heart"> <img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_FrozenHeart.png" height="25" align="top" alt="PassiveFeature_DeathKnight_FrozenHeart.png" /> Frozen Heart</a>
+            <a href='Death-Knight---Frost#frozen-heart'><img src='images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_FrozenHeart.png' height='25' align='top' alt='Frozen Heart' />Frozen Heart</a>
           </li>
         </ul>
       </td>
       <td>
         <ul>
           <li>
-            <a href="Death Knight - Unholy#dreadblade"> <img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_Dreadblade.png" height="25" align="top" alt="PassiveFeature_DeathKnight_Dreadblade.png" /> Dreadblade</a>
+            <a href='Death-Knight---Unholy#dreadblade'><img src='images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_Dreadblade.png' height='25' align='top' alt='Dreadblade' />Dreadblade</a>
           </li>
         </ul>
       </td>
@@ -504,38 +506,37 @@ These enchantments also increase the power of applied Runes.
 </table>
 
 
-## Level 5
+### Level 5
 
-<h3><a href="https://bg3.wiki/wiki/Extra_Attack">
-<img src="https://bg3.wiki/w/images/thumb/5/5a/Extra_Attack_Icon.webp/80px-Extra_Attack_Icon.webp.png" height="40" align="left" alt="Extra Attack" />
-Extra Attack
-</a></h3>
+<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_ExtraAttack.png" height="40" align="left" alt="" />
+
+### Extra Attack
 
 - You can attack twice, instead of once, whenever you take the Attack action on your turn.
 
-### Rune Spells Known: 5
+#### Rune Spells Known: 5
 
-- Choose 1 additional Rune Spell from the <a href ="Death Knight Spells">Death Knight Spell List</a>.
-- Optionally, choose 1 known Rune Spell and replace it with another in the <a href ="Death Knight Spells">Death Knight Spell List</a>.
+- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
 
-### Subclass feature
+#### Subclass feature
 
 <table>
   <tbody>
     <tr>
       <th>
         <div align="center">
-          <a href="Death Knight - Blood">Blood</a>
+          <a href='Death-Knight---Blood'>Blood</a>
         </p>
       </th>
       <th>
         <div align="center">
-          <a href="Death Knight - Frost">Frost</a>
+          <a href='Death-Knight---Frost'>Frost</a>
         </p>
       </th>
       <th>
         <div align="center">
-          <a href="Death Knight - Unholy">Unholy</a>
+          <a href='Death-Knight---Unholy'>Unholy</a>
         </p>
       </th>
     </tr>
@@ -543,13 +544,13 @@ Extra Attack
       <td>
         <ul>
           <li>
-            +1 <img src="images/ActionResources_c/Icons/Resources/BloodRune.png" height="25" align="top" alt="BloodRune" /> Blood Rune
+            +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune</a>
           </li>
           <li>
             New Rune Spells:
             <ul>
               <li>
-                <a href="Death Knight Spells#sanlayn-touch"> <img src="https://bg3.wiki/w/images/8/85/Vampiric_Touch_Icon.webp" height="25" align="top" /> San'layn Touch</a>
+                <a href='Death-Knight-Spells#sanlayn-touch'><img src='Game/ControllerUIIcons/skills_png/Spell_Necromancy_VampiricTouch.png' height='25' align='top' alt='San&#39;layn Touch' />San&#39;layn Touch</a>
               </li>
             </ul>
           </li>
@@ -558,13 +559,13 @@ Extra Attack
       <td>
         <ul>
           <li>
-            +1 <img src="images/ActionResources_c/Icons/Resources/FrostRune.png" height="25" align="top" alt="FrostRune" /> Frost Rune
+            +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune</a>
           </li>
           <li>
             New Rune Spells:
             <ul>
               <li>
-                <a href="Death Knight Spells#absolute-zero"> <img src="https://bg3.wiki/w/images/4/44/Hunger_of_Hadar_Icon.webp" height="25" align="top" /> Absolute Zero</a>
+                <a href='Death-Knight-Spells#absolute-zero'><img src='Game/ControllerUIIcons/skills_png/Spell_Conjuration_HungerOfHadar.png' height='25' align='top' alt='Absolute Zero' />Absolute Zero</a>
               </li>
             </ul>
           </li>
@@ -573,19 +574,19 @@ Extra Attack
       <td>
         <ul>
           <li>
-            +1 <img src="images/ActionResources_c/Icons/Resources/UnholyRune.png" height="25" align="top" alt="UnholyRune" /> Unholy Rune
+            +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune</a>
           </li>
           <li>
             New Rune Spells:
             <ul>
               <li>
-                <a href="Death Knight Spells#raise-ally"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_RaiseAlly.png" height="25" align="top" alt="Action_DeathKnight_RaiseAlly.png" /> Raise Ally</a>
+                <a href='Death-Knight-Spells#raise-ally'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_RaiseAlly.png' height='25' align='top' alt='Raise Ally' />Raise Ally</a>
               </li>
               <li>
-                <a href="Death Knight Spells#unholy-aura"> <img src="images/ControllerIcons/skills_png/Spell_Conjuration_SpiritGuardians_Necrotic.png" height="25" align="top" alt="Spell_Conjuration_SpiritGuardians_Necrotic.png" /> Unholy Aura</a>
+                <a href='Death-Knight-Spells#unholy-aura'><img src='images/ControllerIcons/skills_png/Spell_Conjuration_SpiritGuardians_Necrotic.png' height='25' align='top' alt='Unholy Aura' />Unholy Aura</a>
               </li>
               <li>
-                <a href="Death Knight Spells#raise-Dead"> <img src="https://bg3.wiki/w/images/9/91/Animate_Dead_Skeleton_Icon.webp" height="25" align="top" /> Raise Dead</a>
+                <a href='Death-Knight-Spells#raise-dead'><img src='Game/ControllerUIIcons/skills_png/Spell_Necromancy_AnimateDead_Skeleton.png' height='25' align='top' alt='Raise Dead' />Raise Dead</a>
               </li>
             </ul>
           </li>
@@ -595,31 +596,31 @@ Extra Attack
   </tbody>
 </table>
 
-## Level 6
+### Level 6
 
-### Rune Spells Known: 6
+#### Rune Spells Known: 6
 
-- Choose 1 additional Rune Spell from the <a href ="Death Knight Spells">Death Knight Spell List</a>.
-- Optionally, choose 1 known Rune Spell and replace it with another in the <a href ="Death Knight Spells">Death Knight Spell List</a>.
+- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
 
-### Subclass feature
+#### Subclass feature
 
 <table>
   <tbody>
     <tr>
       <th>
         <div align="center">
-          <a href="Death Knight - Blood">Blood</a>
+          <a href='Death-Knight---Blood'>Blood</a>
         </p>
       </th>
       <th>
         <div align="center">
-          <a href="Death Knight - Frost">Frost</a>
+          <a href='Death-Knight---Frost'>Frost</a>
         </p>
       </th>
       <th>
         <div align="center">
-          <a href="Death Knight - Unholy">Unholy</a>
+          <a href='Death-Knight---Unholy'>Unholy</a>
         </p>
       </th>
     </tr>
@@ -627,21 +628,21 @@ Extra Attack
       <td>
         <ul>
           <li>
-            <a href="Death Knight - Blood#dark-succor"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_DeathStrike.png" height="25" align="top" alt="Action_DeathKnight_DeathStrike.png" /> Dark Succor</a>
+            <a href='Death-Knight---Blood#dark-succor'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathStrike.png' height='25' align='top' alt='Dark Succor' />Dark Succor</a>
           </li>
         </ul>
       </td>
       <td>
         <ul>
           <li>
-            <a href="Death Knight - Frost#rime"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_HowlingBlast.png" height="25" align="top" alt="Action_DeathKnight_HowlingBlast.png" /> Rime</a>
+            <a href='Death-Knight---Frost#rime'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_HowlingBlast.png' height='25' align='top' alt='Rime' />Rime</a>
           </li>
         </ul>
       </td>
       <td>
         <ul>
           <li>
-            <a href="Death Knight - Unholy#sudden-doom"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_DeathCoil.png" height="25" align="top" alt="Action_DeathKnight_DeathCoil.png" /> Sudden Doom</a>
+            <a href='Death-Knight---Unholy#sudden-doom'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathCoil.png' height='25' align='top' alt='Sudden Doom' />Sudden Doom</a>
           </li>
         </ul>
       </td>
@@ -649,43 +650,43 @@ Extra Attack
   </tbody>
 </table>
 
-## Level 7
+### Level 7
 
-<img align="left"  height="40" src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_RuneDie.png" alt="PassiveFeature_DeathKnight_RuneDie.png" />
+<img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_RuneDie.png" height="40" align="left" alt="" />
 
-### Rune Die: 1d8
+#### Rune Die: 1d8
 
-### Rune Spells Known: 7
+#### Rune Spells Known: 7
 
-- Choose 1 additional Rune Spell from the <a href ="Death Knight Spells">Death Knight Spell List</a>.
-- Optionally, choose 1 known Rune Spell and replace it with another in the <a href ="Death Knight Spells">Death Knight Spell List</a>.
+- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
 
-### Additional Runes: +1 <img align="top"  height="25" src="images/ActionResources_c/Icons/Resources/BloodRune.png" alt="" /> Blood, +1 <img src="images/ActionResources_c/Icons/Resources/FrostRune.png" height="25" align="top" alt="Icon_DK_FrostRune.png" /> Frost, +1 <img src="images/ActionResources_c/Icons/Resources/UnholyRune.png" height="25" align="top" alt="Icon_DK_UnholyRune.png" /> Unholy
+#### Additional Runes: +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune</a>, +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune</a>, +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune</a>
 
-### New Rune Spells
+#### New Rune Spells
 
-<a href="Death Knight Spells#anti-magic-zone"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_AntiMagicZone.png" height="25" align="top" alt="Action_DeathKnight_AntiMagicZone.png" /> Anti-Magic Zone</a>,
-<a href="Death Knight Spells#dark-transformation"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_DarkTransformation.png" height="25" align="top" alt="Action_DeathKnight_DarkTransformation.png" /> Dark Transformation</a>,
-<a href="Death Knight Spells#taise-ally"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_RaiseAlly.png" height="25" align="top" alt="Action_DeathKnight_RaiseAlly.png" /> Raise Ally</a>,
-<a href="Death Knight Spells#sanlayn-touch"> <img src="https://bg3.wiki/w/images/8/85/Vampiric_Touch_Icon.webp" height="25" align="top" /> San'layn Touch</a>,
-<a href="Death Knight Spells#absolute-zero"> <img src="https://bg3.wiki/w/images/4/44/Hunger_of_Hadar_Icon.webp" height="25" align="top" /> Absolute Zero</a>
+<a href='Death-Knight-Spells#anti-magic-zone'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_AntiMagicZone.png' height='25' align='top' alt='Anti-Magic Zone' />Anti-Magic Zone</a>,
+<a href='Death-Knight-Spells#dark-transformation'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_DarkTransformation.png' height='25' align='top' alt='Dark Transformation' />Dark Transformation</a>,
+<a href='Death-Knight-Spells#raise-ally'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_RaiseAlly.png' height='25' align='top' alt='Raise Ally' />Raise Ally</a>,
+<a href='Death-Knight-Spells#sanlayn-touch'><img src='Game/ControllerUIIcons/skills_png/Spell_Necromancy_VampiricTouch.png' height='25' align='top' alt='San&#39;layn Touch' />San&#39;layn Touch</a>,
+<a href='Death-Knight-Spells#absolute-zero'><img src='Game/ControllerUIIcons/skills_png/Spell_Conjuration_HungerOfHadar.png' height='25' align='top' alt='Absolute Zero' />Absolute Zero</a>
 
 <table>
   <tbody>
     <tr>
       <th>
         <div align="center">
-          <a href="Death Knight - Blood">Blood</a>
+          <a href='Death-Knight---Blood'>Blood</a>
         </p>
       </th>
       <th>
         <div align="center">
-          <a href="Death Knight - Frost">Frost</a>
+          <a href='Death-Knight---Frost'>Frost</a>
         </p>
       </th>
       <th>
         <div align="center">
-          <a href="Death Knight - Unholy">Unholy</a>
+          <a href='Death-Knight---Unholy'>Unholy</a>
         </p>
       </th>
     </tr>
@@ -697,7 +698,7 @@ Extra Attack
         New Rune Spells:
         <ul>
           <li>
-            <a href="Death Knight Spellsavalanche"> <img src="https://bg3.wiki/w/images/9/9b/Ice_Storm_Icon.webp" height="25" align="top" /> Avalanche</a>
+            <a href='Death-Knight-Spells#avalanche'><img src='Game/ControllerUIIcons/skills_png/Spell_Evocation_IceStorm.png' height='25' align='top' alt='Avalanche' />Avalanche</a>
           </li>
         </ul>
       </td>
@@ -705,13 +706,13 @@ Extra Attack
         New Rune Spells:
         <ul>
           <li>
-            <a href="Death Knight Spellsdark-transformation"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_DarkTransformation.png" height="25" align="top" alt="Action_DeathKnight_DarkTransformation.png" /> Dark Transformation</a>
+            <a href='Death-Knight-Spells#dark-transformation'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_DarkTransformation.png' height='25' align='top' alt='Dark Transformation' />Dark Transformation</a>
           </li>
           <li>
-            <a href="Death Knight Spells#raise-gargoyle"> <img src="https://bg3.wiki/w/images/4/4f/Animate_Dead_Ghoul_Icon.webp" height="25" align="top" /> Raise Gargoyle</a>
+            <a href='Death-Knight-Spells#raise-gargoyle'><img src='Game/ControllerUIIcons/skills_png/Spell_Necromancy_AnimateDead.png' height='25' align='top' alt='Raise Gargoyle' />Raise Gargoyle</a>
           </li>
           <li>
-            <a href="Death Knight Spells#defile"> <img src="https://bg3.wiki/w/images/e/e0/Blight_Icon.webp" height="25" align="top" /> Defile</a>
+            <a href='Death-Knight-Spells#defile'><img src='Game/ControllerUIIcons/skills_png/Spell_Necromancy_Blight.png' height='25' align='top' alt='Defile' />Defile</a>
           </li>
         </ul>
       </td>
@@ -719,47 +720,47 @@ Extra Attack
   </tbody>
 </table>
 
-<img align="left"  height="40" src="images/ControllerIcons/skills_png/Action_DeathKnight_RuneTap.png" alt="Action_DeathKnight_RuneTap.png"  />
+<img src="images/ControllerIcons/skills_png/Action_DeathKnight_RuneTap.png" height="40" align="left" alt="" />
 
-### Rune Tap
+#### Rune Tap
 
 Convert 2 of one Rune into 1 of another Rune.
 
-## Level 8
+### Level 8
 
-### Choose a [Feat](https://bg3.wiki/wiki/Feat).
+#### Choose a <a href='https://bg3.wiki/wiki/Feat'><img src='Game/ControllerUIIcons/skills_png/PassiveFeature_Generic.png' height='25' align='top' alt='Feat' />Feat</a>.
 
-### Rune Spells Known: 8
+#### Rune Spells Known: 8
 
-- Choose 1 additional Rune Spell from the <a href ="Death Knight Spells">Death Knight Spell List</a>.
-- Optionally, choose 1 known Rune Spell and replace it with another in the <a href ="Death Knight Spells">Death Knight Spell List</a>.
+- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
 
 
-## Level 9
+### Level 9
 
-### Rune Spells Known: 9
+#### Rune Spells Known: 9
 
-- Choose 1 additional Rune Spell from the <a href ="Death Knight Spells">Death Knight Spell List</a>.
-- Optionally, choose 1 known Rune Spell and replace it with another in the <a href ="Death Knight Spells">Death Knight Spell List</a>.
+- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
 
-### Subclass feature
+#### Subclass feature
 
 <table>
   <tbody>
     <tr>
       <th>
         <div align="center">
-          <a href="Death Knight - Blood">Blood</a>
+          <a href='Death-Knight---Blood'>Blood</a>
         </p>
       </th>
       <th>
         <div align="center">
-          <a href="Death Knight - Frost">Frost</a>
+          <a href='Death-Knight---Frost'>Frost</a>
         </p>
       </th>
       <th>
         <div align="center">
-          <a href="Death Knight - Unholy">Unholy</a>
+          <a href='Death-Knight---Unholy'>Unholy</a>
         </p>
       </th>
     </tr>
@@ -767,13 +768,13 @@ Convert 2 of one Rune into 1 of another Rune.
       <td>
         <ul>
           <li>
-            +1 <img src="images/ActionResources_c/Icons/Resources/BloodRune.png" height="25" align="top" alt="BloodRune" /> Blood Rune
+            +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune</a>
           </li>
           <li>
             New Rune Spells:
             <ul>
               <li>
-                <a href="Death Knight Spells#subduing-grasp-monster"> <img src="https://bg3.wiki/w/images/c/cf/Hold_Monster_Icon.webp" height="25" align="top" /> Subduing Grasp: Monster</a>
+                <a href='Death-Knight-Spells#subduing-grasp-monster'><img src='Game/ControllerUIIcons/skills_png/Spell_Enchantment_HoldMonster.png' height='25' align='top' alt='Subduing Grasp: Monster' />Subduing Grasp: Monster</a>
               </li>
             </ul>
           </li>
@@ -782,13 +783,13 @@ Convert 2 of one Rune into 1 of another Rune.
       <td>
         <ul>
           <li>
-            +1 <img src="images/ActionResources_c/Icons/Resources/FrostRune.png" height="25" align="top" alt="FrostRune" /> Frost Rune
+            +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune</a>
           </li>
           <li>
             New Rune Spells:
             <ul>
               <li>
-                <a href="Death Knight Spells#breath-of-sindragosa"> <img src="https://bg3.wiki/w/images/e/ef/Cone_of_Cold_Icon.webp" height="25" align="top" /> Breath of Sindragosa</a>
+                <a href='Death-Knight-Spells#breath-of-sindragosa'><img src='Game/ControllerUIIcons/skills_png/Spell_Evocation_ConeOfCold.png' height='25' align='top' alt='Breath of Sindragosa' />Breath of Sindragosa</a>
               </li>
             </ul>
           </li>
@@ -797,13 +798,13 @@ Convert 2 of one Rune into 1 of another Rune.
       <td>
         <ul>
           <li>
-            +1 <img src="images/ActionResources_c/Icons/Resources/UnholyRune.png" height="25" align="top" alt="UnholyRune" /> Unholy Rune
+            +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune</a>
           </li>
           <li>
             New Rune Spells:
             <ul>
               <li>
-                <a href="Death Knight Spells#army-of-the-dead"> <img src="https://bg3.wiki/w/images/9/92/Danse_Macabre_Icon.webp" height="25" align="top" /> Army of the Dead</a>
+                <a href='Death-Knight-Spells#army-of-the-dead'><img src='Game/ControllerUIIcons/skills_png/Spell_WakeTheDead.png' height='25' align='top' alt='Army of the Dead' />Army of the Dead</a>
               </li>
             </ul>
           </li>
@@ -813,41 +814,41 @@ Convert 2 of one Rune into 1 of another Rune.
   </tbody>
 </table>
 
-<img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_WillOfTheNecropolis.png" height="40" align="left" alt="PassiveFeature_DeathKnight_WillOfTheNecropolis.png" />
+<img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_WillOfTheNecropolis.png" height="40" align="left" alt="" />
 
-### Will of the Necropolis
+#### Will of the Necropolis
 
 You have **Advantage** on **Concentration** and Death **Saving Throws**.
 
-## Level 10
+### Level 10
 
-<img align="left"  height="40" src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_RuneDie.png" alt="PassiveFeature_DeathKnight_RuneDie.png" />
+<img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_RuneDie.png" height="40" align="left" alt="" />
 
-### Rune Die: 1d10
+#### Rune Die: 1d10
 
-### Rune Spells Known: 10
+#### Rune Spells Known: 10
 
-- Choose 1 additional Rune Spell from the <a href ="Death Knight Spells">Death Knight Spell List</a>.
-- Optionally, choose 1 known Rune Spell and replace it with another in the <a href ="Death Knight Spells">Death Knight Spell List</a>.
+- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
 
-### Subclass feature
+#### Subclass feature
 
 <table>
   <tbody>
     <tr>
       <th>
         <div align="center">
-          <a href="Death Knight - Blood">Blood</a>
+          <a href='Death-Knight---Blood'>Blood</a>
         </p>
       </th>
       <th>
         <div align="center">
-          <a href="Death Knight - Frost">Frost</a>
+          <a href='Death-Knight---Frost'>Frost</a>
         </p>
       </th>
       <th>
         <div align="center">
-          <a href="Death Knight - Unholy">Unholy</a>
+          <a href='Death-Knight---Unholy'>Unholy</a>
         </p>
       </th>
     </tr>
@@ -855,21 +856,21 @@ You have **Advantage** on **Concentration** and Death **Saving Throws**.
       <td>
         <ul>
           <li>
-            <a href="Death Knight - Blood#crimson-scourge"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_DeathAndDecay.png" height="25" align="top" alt="Action_DeathKnight_DeathAndDecay.png" /> Crimson Scourge</a>
+            <a href='Death-Knight---Blood#crimson-scourge'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathAndDecay.png' height='25' align='top' alt='Crimson Scourge' />Crimson Scourge</a>
           </li>
         </ul>
       </td>
       <td>
         <ul>
           <li>
-            <a href="Death Knight - Frost#killing-machine"> <img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_KillingMachine.png" height="25" align="top" alt="PassiveFeature_DeathKnight_KillingMachine.png" /> Killing Machine</a>
+            <a href='Death-Knight---Frost#killing-machine'><img src='images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_KillingMachine.png' height='25' align='top' alt='Killing Machine' />Killing Machine</a>
           </li>
         </ul>
       </td>
       <td>
         <ul>
           <li>
-            <a href="Death Knight - Unholy#improved-death-coil"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_DeathCoil.png" height="25" align="top" alt="Action_DeathKnight_DeathCoil.png" /> Improved Death Coil</a>
+            <a href='Death-Knight---Unholy#improved-death-coil'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathCoil.png' height='25' align='top' alt='Improved Death Coil' />Improved Death Coil</a>
           </li>
         </ul>
       </td>
@@ -877,16 +878,16 @@ You have **Advantage** on **Concentration** and Death **Saving Throws**.
   </tbody>
 </table>
 
-## Level 11
+### Level 11
 
-### Rune Spells Known: 11
+#### Rune Spells Known: 11
 
-- Choose 1 additional Rune Spell from the <a href ="Death Knight Spells">Death Knight Spell List</a>.
-- Optionally, choose 1 known Rune Spell and replace it with another in the <a href ="Death Knight Spells">Death Knight Spell List</a>.
+- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
 
-<img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_EmpowerRuneWeapon2.png" height="40" align="left" alt="PassiveFeature_DeathKnight_EmpowerRuneWeapon2.png" />
+<img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_EmpowerRuneWeapon2.png" height="40" align="left" alt="" />
 
-### Rune Mastery
+#### Rune Mastery
 
 Each subclass chooses one of it options for a new passive feature.
 
@@ -895,17 +896,17 @@ Each subclass chooses one of it options for a new passive feature.
     <tr>
       <th>
         <div align="center">
-          <a href="Death Knight - Blood">Blood</a>
+          <a href='Death-Knight---Blood'>Blood</a>
         </p>
       </th>
       <th>
         <div align="center">
-          <a href="Death Knight - Frost">Frost</a>
+          <a href='Death-Knight---Frost'>Frost</a>
         </p>
       </th>
       <th>
         <div align="center">
-          <a href="Death Knight - Unholy">Unholy</a>
+          <a href='Death-Knight---Unholy'>Unholy</a>
         </p>
       </th>
     </tr>
@@ -913,30 +914,30 @@ Each subclass chooses one of it options for a new passive feature.
       <td>
         <ul>
           <li>
-            <a href="Death Knight - Blood#empower-rune-weapon"> <img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_EmpowerRuneWeapon_Blood.png" height="25" align="top" alt="PassiveFeature_DeathKnight_EmpowerRuneWeapon_Blood.png" /> Empower Rune Weapon</a>
+            <a href='Death-Knight---Blood#empower-rune-weapon'><img src='images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_EmpowerRuneWeapon_Blood.png' height='25' align='top' alt='Empower Rune Weapon' />Empower Rune Weapon</a>
           </li>
           <li>
-            <a href="Death Knight - Blood#carnage"> <img src="images/ControllerIcons/skills_png/Status_DeathKnight_BoneShield.png" height="25" align="top" alt="Status_DeathKnight_BoneShield.png" /> Carnage </a>
-          </li>
-        </ul>
-      </td>
-      <td>
-        <ul>
-          <li>
-            <a href="Death Knight - Frost#empower-rune-weapon"> <img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_EmpowerRuneWeapon_Frost.png" height="25" align="top" alt="PassiveFeature_DeathKnight_EmpowerRuneWeapon_Frost.png" /> Empower Rune Weapon </a>
-          </li>
-          <li>
-            <a href="Death Knight - Frost#obliteration"> <img src="images/ControllerIcons/skills_png/Action_DeathKnight_Obliterate.png" height="25" align="top" alt="Action_DeathKnight_Obliterate.png" /> Obliteration</a>
+            <a href='Death-Knight---Blood#carnage'><img src='images/ControllerIcons/skills_png/Status_DeathKnight_BoneShield.png' height='25' align='top' alt='Carnage' />Carnage</a>
           </li>
         </ul>
       </td>
       <td>
         <ul>
           <li>
-            <a href="Death Knight - Unholy#empowe-rune-weapon"> <img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_EmpowerRuneWeapon_Unholy.png" height="25" align="top" alt="PassiveFeature_DeathKnight_EmpowerRuneWeapon_Unholy.png" /> Empower Rune Weapon</a>
+            <a href='Death-Knight---Frost#empower-rune-weapon'><img src='images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_EmpowerRuneWeapon_Frost.png' height='25' align='top' alt='Empower Rune Weapon' />Empower Rune Weapon</a>
           </li>
           <li>
-            <a href="Death Knight - Unholy#superstrain"> <img src="images/ControllerIcons/skills_png/Status_DeathKnight_VirulentPlague.png" height="25" align="top" alt="Status_DeathKnight_VirulentPlague.png" /> Superstrain </a>
+            <a href='Death-Knight---Frost#obliteration'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_Obliterate.png' height='25' align='top' alt='Obliteration' />Obliteration</a>
+          </li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <a href='Death-Knight---Unholy#empower-rune-weapon'><img src='images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_EmpowerRuneWeapon_Unholy.png' height='25' align='top' alt='Empower Rune Weapon' />Empower Rune Weapon</a>
+          </li>
+          <li>
+            <a href='Death-Knight---Unholy#superstrain'><img src='images/ControllerIcons/skills_png/Status_DeathKnight_VirulentPlague.png' height='25' align='top' alt='Superstrain' />Superstrain</a>
           </li>
         </ul>
       </td>
@@ -945,24 +946,24 @@ Each subclass chooses one of it options for a new passive feature.
 </table>
 
 
-### Subclass feature
+#### Subclass feature
 
 <table>
   <tbody>
     <tr>
       <th>
         <div align="center">
-          <a href="Death Knight - Blood">Blood</a>
+          <a href='Death-Knight---Blood'>Blood</a>
         </p>
       </th>
       <th>
         <div align="center">
-          <a href="Death Knight - Frost">Frost</a>
+          <a href='Death-Knight---Frost'>Frost</a>
         </p>
       </th>
       <th>
         <div align="center">
-          <a href="Death Knight - Unholy">Unholy</a>
+          <a href='Death-Knight---Unholy'>Unholy</a>
         </p>
       </th>
     </tr>
@@ -970,13 +971,13 @@ Each subclass chooses one of it options for a new passive feature.
       <td>
         <ul>
           <li>
-            +1 <img src="images/ActionResources_c/Icons/Resources/BloodRune.png" height="25" align="top" alt="BloodRune" /> Blood Rune
+            +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune</a>
           </li>
           <li>
             New Rune Spells:
             <ul>
               <li>
-                <a href="Death Knight Spells#bloodshot"> <img src="https://bg3.wiki/w/images/f/f7/Eyebite_Panicked_Icon.webp" height="25" align="top" /> Bloodshot</a>
+                <a href='Death-Knight-Spells#bloodshot'><img src='Game/ControllerUIIcons/skills_png/Spell_Eyebite_Panicked.png' height='25' align='top' alt='Bloodshot' />Bloodshot</a>
               </li>
             </ul>
           </li>
@@ -985,13 +986,13 @@ Each subclass chooses one of it options for a new passive feature.
       <td>
         <ul>
           <li>
-            +1 <img src="images/ActionResources_c/Icons/Resources/FrostRune.png" height="25" align="top" alt="FrostRune" /> Frost Rune
+            +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune</a>
           </li>
           <li>
             New Rune Spells:
             <ul>
               <li>
-                <a href="Death Knight Spells#glacial-advance"> <img src="https://bg3.wiki/w/images/d/d2/Wall_of_Ice_Icon.webp" height="25" align="top" /> Glacial Advance</a>
+                <a href='Death-Knight-Spells#glacial-advance'><img src='Game/ControllerUIIcons/skills_png/Spell_Evocation_WallOfIce.png' height='25' align='top' alt='Glacial Advance' />Glacial Advance</a>
               </li>
             </ul>
           </li>
@@ -1000,16 +1001,16 @@ Each subclass chooses one of it options for a new passive feature.
       <td>
         <ul>
           <li>
-            +1 <img src="images/ActionResources_c/Icons/Resources/UnholyRune.png" height="25" align="top" alt="UnholyRune" /> Unholy Rune
+            +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune</a>
           </li>
           <li>
             New Rune Spells:
             <ul>
               <li>
-                <a href="Death Knight Spells#apocalypse"> <img src="https://bg3.wiki/w/images/f/f2/Circle_of_Death_Icon.webp" height="25" align="top" /> Apocalypse</a>
+                <a href='Death-Knight-Spells#apocalypse'><img src='Game/ControllerUIIcons/skills_png/Spell_CircleOfDeath.png' height='25' align='top' alt='Apocalypse' />Apocalypse</a>
               </li>
               <li>
-                <a href="Death Knight Spells#commander-of-the-dead"> <img src="https://bg3.wiki/w/images/d/da/Create_Undead_Icon.webp" height="25" align="top" /> Commander of the Dead</a>
+                <a href='Death-Knight-Spells#commander-of-the-dead'><img src='Game/ControllerUIIcons/skills_png/Spell_Necromancy_CreateUndead.png' height='25' align='top' alt='Commander of the Dead' />Commander of the Dead</a>
               </li>
             </ul>
           </li>
@@ -1019,11 +1020,11 @@ Each subclass chooses one of it options for a new passive feature.
   </tbody>
 </table>
 
-## Level 12
+### Level 12
 
-### Choose a [Feat](https://bg3.wiki/wiki/Feat).
+#### Choose a <a href='https://bg3.wiki/wiki/Feat'><img src='Game/ControllerUIIcons/skills_png/PassiveFeature_Generic.png' height='25' align='top' alt='Feat' />Feat</a>.
 
-### Rune Spells Known: 12
+#### Rune Spells Known: 12
 
-- Choose 1 additional Rune Spell from the <a href ="Death Knight Spells">Death Knight Spell List</a>.
-- Optionally, choose 1 known Rune Spell and replace it with another in the <a href ="Death Knight Spells">Death Knight Spell List</a>.
+- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].

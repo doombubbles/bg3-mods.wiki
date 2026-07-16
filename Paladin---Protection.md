@@ -2,15 +2,13 @@
 
 <img align="right" alt="Protection Class Icon" height="150" src="images/ClassIcons/Protection.png" />
 
-**Oath of Protection** is a modded Subclass of [Paladin](https://bg3.wiki/wiki/Paladin) that focuses on using its <img src='https://bg3.wiki/w/images/thumb/4/4a/Channel_Oath_Icon.png/25px-Channel_Oath_Icon.png' height='25' align='top' alt='Channel Oath' />Channel Oath Charges on new shield-related abilities, with defensive oriented Oath Spells.
+**Oath of Protection** is a modded Subclass of [Paladin](https://bg3.wiki/wiki/Paladin) that focuses on using its <a href='https://bg3.wiki/wiki/Channel_Oath_Charge'><img src='Game/ActionResources_c/Icons/c_ico_classRes_channelOath.png' height='25' align='top' alt='Channel Oath Charge' />Channel Oath Charges</a> on new shield-related abilities, with defensive oriented Oath Spells.
 
 > "You are an ardent defender of the Light, using holy magic to shield yourself and defend allies from attackers."
 
-</h3>
-
 ## Level 1
 
-- [ <img src="images/ControllerIcons/skills_png/Action_Paladin_AvengersShield.png" height="25" align="top" alt="Action_Paladin_AvengersShield.png" /> Avenger's Shield ](Paladin---Abilities#avengers-shield)
+- <a href='Paladin---Abilities#avengers-shield'><img src='images/ControllerIcons/skills_png/Action_Paladin_AvengersShield.png' height='25' align='top' alt='Avenger&#39;s Shield' />Avenger&#39;s Shield</a>
 
 ## Level 2
 
@@ -18,43 +16,43 @@
 
 > Choose how you will unleash divine might upon your foes.
 
-Choose to either get [ <img src='https://bg3.wiki/w/images/4/4b/Divine_Smite_Icon.webp' height='25' align='top' alt='Divine_Smite_Icon.webp' /> Divine Smite](https://bg3.wiki/wiki/Divine_Smite) like base subclasses, or get the **Holy Power** passive.
+Choose to either get <a href='https://bg3.wiki/wiki/Divine_Smite'><img src='Game/ControllerUIIcons/skills_png/Action_Paladin_DivineSmite.png' height='25' align='top' alt='Divine Smite' />Divine Smite</a> like base subclasses, or get the **Holy Power** passive.
 
 
-<img src="https://bg3.wiki/w/images/9/91/GenericIcon_DamageType_Radiant.png" height="40" align="left" alt="GenericIcon_DamageType_Radiant.png" />
+<img src="Game/ControllerUIIcons/skills_png/GenericIcon_DamageType_Radiant.png" height="40" align="left" alt="" />
 
 ### Holy Power
 
-Your maximum number of **<img src='https://bg3.wiki/w/images/thumb/4/4a/Channel_Oath_Icon.png/25px-Channel_Oath_Icon.png' height='25' align='top' alt='Channel Oath' />Channel Oath Charges** becomes equal to your maximum number of **<img src='https://bg3.wiki/w/images/thumb/0/08/Lay_on_Hands_Resource_Icon.png/30px-Lay_on_Hands_Resource_Icon.png' height='25' align='top' alt='Lay on Hands' />Lay on Hands Charges**.
+Your maximum number of **<a href='https://bg3.wiki/wiki/Channel_Oath_Charge'><img src='Game/ActionResources_c/Icons/c_ico_classRes_channelOath.png' height='25' align='top' alt='Channel Oath Charge' />Channel Oath</a> Charges** becomes equal to your maximum number of **<a href='https://bg3.wiki/wiki/Lay_on_Hands_Charge'><img src='Game/ActionResources_c/Icons/c_ico_classRes_LayOnHands.png' height='25' align='top' alt='Lay on Hands Charge' />Lay on Hands</a> Charges**.
   
 ## Level 3
 
 ### Level 1 Oath Spells
 
-You learn 4 new Oath Spells that are always prepared. They can come from the list of [Paladin Channel Oath Abilities](Paladin---Abilities) or the two traditional spells below
-- [<img src="https://bg3.wiki/w/images/3/35/Protection_from_Evil_and_Good_Icon.webp" height="25" align="top" alt="Protection_from_Evil_and_Good_Icon.webp" /> Protection from Evil and Good ](https://bg3.wiki/wiki/Protection_from_Evil_and_Good)
-- [ <img src="https://bg3.wiki/w/images/8/83/Shield_of_Faith_Icon.webp" height="25" align="top" alt="Shield_of_Faith_Icon.webp" /> Shield of Faith ](https://bg3.wiki/wiki/Shield_of_Faith)
+You learn 4 new Oath Spells that are always prepared. They can come from the list of [[Paladin---Abilities | Paladin Channel Oath Abilities]] or the two traditional spells below
+- <a href='https://bg3.wiki/wiki/Protection_from_Evil_and_Good'><img src='Game/ControllerUIIcons/skills_png/Spell_Abjuration_ProtectionFromEvilAndGood_2.png' height='25' align='top' alt='Protection from Evil and Good' />Protection from Evil and Good</a>
+- <a href='https://bg3.wiki/wiki/Shield_of_Faith'><img src='Game/ControllerUIIcons/skills_png/Spell_Abjuration_ShieldOfFaith.png' height='25' align='top' alt='Shield of Faith' />Shield of Faith</a>
 
 ## Level 5
 
 ### Level 2 Oath Spells
-- [ <img src="https://bg3.wiki/w/images/3/3b/Protection_from_Poison_Icon.webp" height="25" align="top" alt="Protection_from_Poison_Icon.webp" /> Protection from Poison ](https://bg3.wiki/wiki/Protection_from_Poison)
-- [ <img src="https://bg3.wiki/w/images/e/ea/Warding_Bond_Icon.webp" height="25" align="top" alt="Warding_Bond_Icon.webp" /> Warding Bond ](https://bg3.wiki/wiki/Warding_Bond)
+- <a href='https://bg3.wiki/wiki/Protection_from_Poison'><img src='Game/ControllerUIIcons/skills_png/Spell_Abjuration_ProtectionFromPoison.png' height='25' align='top' alt='Protection from Poison' />Protection from Poison</a>
+- <a href='https://bg3.wiki/wiki/Warding_Bond'><img src='Game/ControllerUIIcons/skills_png/Spell_Abjuration_WardingBond.png' height='25' align='top' alt='Warding Bond' />Warding Bond</a>
 
 ## Level 7
 
-<img src="https://bg3.wiki/w/images/a/a0/PassiveFeature_ShieldMaster_Dodge.png" height="40" align="left" alt="PassiveFeature_ShieldMaster_Dodge.png" />
+<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_ShieldMaster_Dodge.png" height="40" align="left" alt="" />
 
 ### Grand Crusader
 
-You restore 1 **<img src='https://bg3.wiki/w/images/thumb/4/4a/Channel_Oath_Icon.png/25px-Channel_Oath_Icon.png' height='25' align='top' alt='Channel Oath' />Channel Oath Charge** whenever an enemy critically misses you in combat.
+You restore 1 **<a href='https://bg3.wiki/wiki/Channel_Oath_Charge'><img src='Game/ActionResources_c/Icons/c_ico_classRes_channelOath.png' height='25' align='top' alt='Channel Oath Charge' />Channel Oath</a> Charge** whenever an enemy critically misses you in combat.
 
 
 ## Level 9
 
 ### Level 3 Oath Spells
-- [ <img src="https://bg3.wiki/w/images/1/15/Protection_from_Energy_Icon.webp" height="25" align="top" alt="Protection_from_Energy_Icon.webp" /> Protection from Energy ](https://bg3.wiki/wiki/Protection_from_Energy)
-- [ <img src="https://bg3.wiki/w/images/0/0b/Warden_of_Vitality_Icon.webp" height="25" align="top" alt="Warden_of_Vitality_Icon.webp" /> Beacon of Hope ](https://bg3.wiki/wiki/Warden_of_Vitality)
+- <a href='https://bg3.wiki/wiki/Protection_from_Energy'><img src='Game/ControllerUIIcons/skills_png/Spell_Abjuration_ProtectionFromEnergy.png' height='25' align='top' alt='Protection from Energy' />Protection from Energy</a>
+- <a href='https://bg3.wiki/wiki/Beacon_of_Hope'><img src='Game/ControllerUIIcons/skills_png/Spell_Abjuration_BeaconOfHope.png' height='25' align='top' alt='Beacon of Hope' />Beacon of Hope</a>
 
 
 ## Level 11
@@ -63,11 +61,11 @@ You restore 1 **<img src='https://bg3.wiki/w/images/thumb/4/4a/Channel_Oath_Icon
 
 > Choose how you will further unleash divine might upon your foes.
 
-Choose to either get [ <img src="https://bg3.wiki/w/images/f/fb/Improved_Divine_Smite_Icon.webp" height="25" align="top" alt="Improved_Divine_Smite_Icon.webp" /> Improved Divine Smite](https://bg3.wiki/wiki/Improved_Divine_Smite) like base subclasses, or get the **Divine Purpose** passive
+Choose to either get <a href='https://bg3.wiki/wiki/Improved_Divine_Smite'><img src='Game/ControllerUIIcons/skills_png/PassiveFeature_ImprovedDivineSmite.png' height='25' align='top' alt='Improved Divine Smite' />Improved Divine Smite</a> like base subclasses, or get the **Divine Purpose** passive
 
 
-<img src="https://bg3.wiki/w/images/4/44/Divine_Favour_Icon.webp" height="40" align="left" alt="Divine_Favour_Icon.webp" />
+<img src="Game/ControllerUIIcons/skills_png/Spell_Evocation_DivineFavor.png" height="40" align="left" alt="" />
 
 ### Divine Purpose
 
-Your attacks and spells in combat have a 20% chance to make your next **<img src='https://bg3.wiki/w/images/thumb/4/4a/Channel_Oath_Icon.png/25px-Channel_Oath_Icon.png' height='25' align='top' alt='Channel Oath' />Channel Oath** ability not expend any **<img src='https://bg3.wiki/w/images/thumb/4/4a/Channel_Oath_Icon.png/25px-Channel_Oath_Icon.png' height='25' align='top' alt='Channel Oath' />Channel Oath** charges.
+Your attacks and spells in combat have a 20% chance to make your next **<a href='https://bg3.wiki/wiki/Channel_Oath_Charge'><img src='Game/ActionResources_c/Icons/c_ico_classRes_channelOath.png' height='25' align='top' alt='Channel Oath Charge' />Channel Oath</a>** ability not expend any **<a href='https://bg3.wiki/wiki/Channel_Oath_Charge'><img src='Game/ActionResources_c/Icons/c_ico_classRes_channelOath.png' height='25' align='top' alt='Channel Oath Charge' />Channel Oath</a>** charges.
