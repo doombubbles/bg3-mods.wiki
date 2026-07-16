@@ -16,7 +16,7 @@ This can trigger once per **[[Short Rest]]**.
 
 ### Deep Wounds
 
-When you hit a creature with [[Fighter---Arms#Mortal Strike | Mortal Strike]], [[Execute]], or [[Barbarian---Fury#Bloodthirst | Bloodthirst]], inflict **Bleeding** for 3 turns.
+When you hit a creature with [[Mortal Strike | Fighter---Arms#Mortal Strike]], [[Execute]], or [[Bloodthirst | Barbarian---Fury#Bloodthirst]], inflict **Bleeding** for 3 turns.
 
 ![[Game/ControllerUIIcons/skills_png/PassiveFeature_MindlessRage.png]]
 

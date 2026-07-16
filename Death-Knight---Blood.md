@@ -2,7 +2,7 @@
 
 <img align="right" alt="Blood Death Knight Class Icon" height="150" src="images/ClassIcons/BloodDK.png" />
 
-**Blood** is one of the Subclasses of [[Death Knight]] that focuses on spending <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune</a> to sustain itself with healing and shielding while dealing <a href='https://bg3.wiki/wiki/Force'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_force.png' height='25' align='top' alt='Force Damage' />Force</a> to enemies.
+**Blood** is one of the Subclasses of [[Death Knight | Death-Knight]] that focuses on spending <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune</a> to sustain itself with healing and shielding while dealing <a href='https://bg3.wiki/wiki/Force'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_force.png' height='25' align='top' alt='Force Damage' />Force</a> to enemies.
 <h3>
 
 > "You are a dark guardian who manipulates and corrupts life energy to sustain yourself in the face of an enemy onslaught."
@@ -11,7 +11,7 @@
 
 ## Subclass Features
 
-*This subclass obtains all the features from its base class, [[Death Knight]], in addition to its unique features outlined below.*
+*This subclass obtains all the features from its base class, [[Death Knight | Death-Knight]], in addition to its unique features outlined below.*
 
 ### Level 3
 

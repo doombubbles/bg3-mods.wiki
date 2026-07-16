@@ -2,7 +2,7 @@
 
 <img align="right" alt="Unholy Death Knight Class Icon" height="150" src="images/ClassIcons/UnholyDK.png" />
 
-**Blood** is one of the Subclasses of [[Death Knight]] that focuses on spending <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune</a> to summon and empower undead minions and deal <a href='https://bg3.wiki/wiki/Necrotic'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_necrotic.png' height='25' align='top' alt='Necrotic Damage' />Necrotic</a> to enemies.
+**Blood** is one of the Subclasses of [[Death Knight | Death-Knight]] that focuses on spending <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune</a> to summon and empower undead minions and deal <a href='https://bg3.wiki/wiki/Necrotic'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_necrotic.png' height='25' align='top' alt='Necrotic Damage' />Necrotic</a> to enemies.
 <h3>
 
 > "You are a master of death and decay, spreading infection and controlling undead minions to do your bidding."
@@ -11,7 +11,7 @@
 
 ## Subclass Features
 
-*This subclass obtains all the features from its base class, [[Death Knight]], in addition to its unique features outlined below.*
+*This subclass obtains all the features from its base class, [[Death Knight | Death-Knight]], in addition to its unique features outlined below.*
 
 ### Level 3
 

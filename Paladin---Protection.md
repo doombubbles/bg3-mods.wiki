@@ -29,7 +29,7 @@ Your maximum number of **<a href='https://bg3.wiki/wiki/Channel_Oath_Charge'><im
 
 ### Level 1 Oath Spells
 
-You learn 4 new Oath Spells that are always prepared. They can come from the list of [[Paladin---Abilities | Paladin Channel Oath Abilities]] or the two traditional spells below
+You learn 4 new Oath Spells that are always prepared. They can come from the list of [[Paladin Channel Oath Abilities | Paladin---Abilities]] or the two traditional spells below
 - <a href='https://bg3.wiki/wiki/Protection_from_Evil_and_Good'><img src='Game/ControllerUIIcons/skills_png/Spell_Abjuration_ProtectionFromEvilAndGood_2.png' height='25' align='top' alt='Protection from Evil and Good' />Protection from Evil and Good</a>
 - <a href='https://bg3.wiki/wiki/Shield_of_Faith'><img src='Game/ControllerUIIcons/skills_png/Spell_Abjuration_ShieldOfFaith.png' height='25' align='top' alt='Shield of Faith' />Shield of Faith</a>
 

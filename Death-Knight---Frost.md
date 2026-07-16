@@ -2,7 +2,7 @@
 
 <img align="right" alt="Frost Death Knight Class Icon" height="150" src="images/ClassIcons/FrostDK.png" />
 
-**Frost** is one of the Subclasses of [[Death Knight]] that focuses on spending <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune</a> to become a killing machine of <a href='https://bg3.wiki/wiki/Cold'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_cold.png' height='25' align='top' alt='Cold Damage' />Cold</a>.
+**Frost** is one of the Subclasses of [[Death Knight | Death-Knight]] that focuses on spending <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune</a> to become a killing machine of <a href='https://bg3.wiki/wiki/Cold'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_cold.png' height='25' align='top' alt='Cold Damage' />Cold</a>.
 
 <h3>
 
@@ -12,7 +12,7 @@
 
 ## Subclass Features
 
-*This subclass obtains all the features from its base class, [[Death Knight]], in addition to its unique features outlined below.*
+*This subclass obtains all the features from its base class, [[Death Knight | Death-Knight]], in addition to its unique features outlined below.*
 
 ### Level 3
 

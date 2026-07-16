@@ -33,7 +33,7 @@ Your maximum number of **<a href='https://bg3.wiki/wiki/Channel_Oath_Charge'><im
 
 ### Level 1 Oath Spells
 
-You learn 4 new Oath Spells that are always prepared. They can come from the list of [[Paladin---Abilities | Paladin Channel Oath Abilities]] or the two traditional spells below
+You learn 4 new Oath Spells that are always prepared. They can come from the list of [[Paladin Channel Oath Abilities | Paladin---Abilities]] or the two traditional spells below
 - <a href='https://bg3.wiki/wiki/Divine_Favour'><img src='Game/ControllerUIIcons/skills_png/Spell_Evocation_DivineFavor.png' height='25' align='top' alt='Divine Favour' />Divine Favour</a>
 - <a href='https://bg3.wiki/wiki/Shield_(spell)'><img src='Game/ControllerUIIcons/skills_png/Spell_Shield.png' height='25' align='top' alt='Shield' />Shield</a>
 
@@ -41,7 +41,7 @@ You learn 4 new Oath Spells that are always prepared. They can come from the lis
 
 ### Level 2 Oath Spells
 
-You learn 2 new Oath Spells that are always prepared. They can come from the list of [[Paladin---Abilities | Paladin Channel Oath Abilities]] or the two traditional spells below
+You learn 2 new Oath Spells that are always prepared. They can come from the list of [[Paladin Channel Oath Abilities | Paladin---Abilities]] or the two traditional spells below
 - <a href='https://bg3.wiki/wiki/Hold_Person'><img src='Game/ControllerUIIcons/skills_png/Spell_Enchantment_HoldPerson.png' height='25' align='top' alt='Hold Person' />Hold Person</a>
 - <a href='https://bg3.wiki/wiki/Spiritual_Weapon'><img src='Game/ControllerUIIcons/skills_png/Spell_Evocation_SpiritualWeapon.png' height='25' align='top' alt='Spiritual Weapon' />Spiritual Weapon</a>
 
@@ -69,7 +69,7 @@ After you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_hit)** against 
 
 ### Level 3 Oath Spells
 
-You learn 2 new Oath Spells that are always prepared. They can come from the list of [[Paladin---Abilities | Paladin Channel Oath Abilities]] or the two traditional spells below
+You learn 2 new Oath Spells that are always prepared. They can come from the list of [[Paladin Channel Oath Abilities | Paladin---Abilities]] or the two traditional spells below
 - <a href='https://bg3.wiki/wiki/Haste'><img src='Game/ControllerUIIcons/skills_png/Spell_Transmutation_Haste.png' height='25' align='top' alt='Haste' />Haste</a>
 - <a href='https://bg3.wiki/wiki/Spirit_Guardians'><img src='Game/ControllerUIIcons/skills_png/Spell_Conjuration_SpiritGuardians.png' height='25' align='top' alt='Spirit Guardians' />Spirit Guardians (Radiant)</a>
 

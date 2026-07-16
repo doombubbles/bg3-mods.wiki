@@ -12,11 +12,11 @@
 ### Level 3
 
 #### Fury Attacks: 2 Known
-- Choose 2 [[#fury-attacks | Fury Attacks]] to know
+- Choose 2 [[Fury Attacks | #fury-attacks]] to know
 
 #### Talent: 1 Known
 
-Choose 1 [[#warrior-talents | Warrior Talent]] from Meat Cleaver, Double Time, Sudden Death, Fresh Meat, or Deep Wounds.
+Choose 1 [[Warrior Talent | #warrior-talents]] from Meat Cleaver, Double Time, Sudden Death, Fresh Meat, or Deep Wounds.
 
 <img src="Game/ControllerUIIcons/skills_png/Action_Barbarian_Frenzy.png" height="40" align="left" alt="" />
 
@@ -37,11 +37,11 @@ When you make an offhand attack, you can add your Ability Score Modifier to the 
 ### Level 6
 
 #### Fury Attacks: 4 Known
-- Choose 2 additional [[#fury-attacks | Fury Attacks]] to know
+- Choose 2 additional [[Fury Attacks | #fury-attacks]] to know
 
 #### Talents: 2 Known
 
-Choose 1 additional [[#warrior-talents | Warrior Talent]]. Anger Management becomes available.
+Choose 1 additional [[Warrior Talent | #warrior-talents]]. Anger Management becomes available.
 
 
 <img src="Game/ControllerUIIcons/skills_png/PassiveFeature_MindlessRage.png" height="40" align="left" alt="" />
@@ -62,11 +62,11 @@ You can use Two-Weapon Fighting even if your weapons aren't <a href='https://bg3
 ### Level 10
 
 #### Fury Attacks: 6 Known
-- Choose 2 additional [[#fury-attacks | Fury Attacks]] to know
+- Choose 2 additional [[Fury Attacks | #fury-attacks]] to know
 
 #### Talents: 3 Known
 
-Choose 1 additional [[#warrior-talents | Warrior Talent]].
+Choose 1 additional [[Warrior Talent | #warrior-talents]].
 
 <img src="Game/ControllerUIIcons/skills_png/Action_Mag_WrecklessWarCry.png" height="40" align="left" alt="" />
 

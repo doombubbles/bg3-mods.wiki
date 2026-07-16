@@ -29,7 +29,7 @@ Your maximum number of **<a href='https://bg3.wiki/wiki/Channel_Oath_Charge'><im
 
 ### Level 1 Oath Spells
 
-You learn 4 new Oath Spells that are always prepared. They can come from the list of [[Paladin---Abilities | Paladin Channel Oath Abilities]] or the two traditional spells below
+You learn 4 new Oath Spells that are always prepared. They can come from the list of [[Paladin Channel Oath Abilities | Paladin---Abilities]] or the two traditional spells below
 - <a href='https://bg3.wiki/wiki/Heroism'><img src='Game/ControllerUIIcons/skills_png/Spell_Enchantment_Heroism.png' height='25' align='top' alt='Heroism' />Heroism</a>
 - <a href='https://bg3.wiki/wiki/Healing_Word'><img src='Game/ControllerUIIcons/skills_png/Spell_Evocation_HealingWord.png' height='25' align='top' alt='Healing Word' />Healing Word</a>
 

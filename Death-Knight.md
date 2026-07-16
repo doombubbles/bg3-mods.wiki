@@ -208,7 +208,7 @@ The Death Knight subclasses are:
 
 ### Rune Casting
 
-*For a list of rune spells available to the Death Knight, see [[Death-Knight-Spells | List of Death Knight Spells]]*
+*For a list of rune spells available to the Death Knight, see [[List of Death Knight Spells | Death-Knight-Spells]]*
 
 **Spellcasting Ability**
 
@@ -301,7 +301,7 @@ These enchantments also increase the power of applied Runes.
 
 #### Rune Spells Known: 2
 
-- Choose 2 Rune Spells from the [[Death-Knight-Spells | Death Knight Spell List]].
+- Choose 2 Rune Spells from the [[Death Knight Spell List | Death-Knight-Spells]].
 
 #### New Rune Spells
 
@@ -322,8 +322,8 @@ These enchantments also increase the power of applied Runes.
 
 #### Rune Spells Known: 3
 
-- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
-- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
+- Choose 1 additional Rune Spell from the [[Death Knight Spell List | Death-Knight-Spells]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death Knight Spell List | Death-Knight-Spells]].
 
 #### New Rune Spells
 
@@ -454,8 +454,8 @@ These enchantments also increase the power of applied Runes.
 
 #### Rune Spells Known: 4
 
-- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
-- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
+- Choose 1 additional Rune Spell from the [[Death Knight Spell List | Death-Knight-Spells]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death Knight Spell List | Death-Knight-Spells]].
 
 
 #### Subclass feature
@@ -516,8 +516,8 @@ These enchantments also increase the power of applied Runes.
 
 #### Rune Spells Known: 5
 
-- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
-- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
+- Choose 1 additional Rune Spell from the [[Death Knight Spell List | Death-Knight-Spells]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death Knight Spell List | Death-Knight-Spells]].
 
 #### Subclass feature
 
@@ -600,8 +600,8 @@ These enchantments also increase the power of applied Runes.
 
 #### Rune Spells Known: 6
 
-- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
-- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
+- Choose 1 additional Rune Spell from the [[Death Knight Spell List | Death-Knight-Spells]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death Knight Spell List | Death-Knight-Spells]].
 
 #### Subclass feature
 
@@ -658,8 +658,8 @@ These enchantments also increase the power of applied Runes.
 
 #### Rune Spells Known: 7
 
-- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
-- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
+- Choose 1 additional Rune Spell from the [[Death Knight Spell List | Death-Knight-Spells]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death Knight Spell List | Death-Knight-Spells]].
 
 #### Additional Runes: +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune</a>, +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune</a>, +1 <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune</a>
 
@@ -732,16 +732,16 @@ Convert 2 of one Rune into 1 of another Rune.
 
 #### Rune Spells Known: 8
 
-- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
-- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
+- Choose 1 additional Rune Spell from the [[Death Knight Spell List | Death-Knight-Spells]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death Knight Spell List | Death-Knight-Spells]].
 
 
 ### Level 9
 
 #### Rune Spells Known: 9
 
-- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
-- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
+- Choose 1 additional Rune Spell from the [[Death Knight Spell List | Death-Knight-Spells]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death Knight Spell List | Death-Knight-Spells]].
 
 #### Subclass feature
 
@@ -828,8 +828,8 @@ You have **Advantage** on **Concentration** and Death **Saving Throws**.
 
 #### Rune Spells Known: 10
 
-- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
-- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
+- Choose 1 additional Rune Spell from the [[Death Knight Spell List | Death-Knight-Spells]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death Knight Spell List | Death-Knight-Spells]].
 
 #### Subclass feature
 
@@ -882,8 +882,8 @@ You have **Advantage** on **Concentration** and Death **Saving Throws**.
 
 #### Rune Spells Known: 11
 
-- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
-- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
+- Choose 1 additional Rune Spell from the [[Death Knight Spell List | Death-Knight-Spells]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death Knight Spell List | Death-Knight-Spells]].
 
 <img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_EmpowerRuneWeapon2.png" height="40" align="left" alt="" />
 
@@ -1026,5 +1026,5 @@ Each subclass chooses one of it options for a new passive feature.
 
 #### Rune Spells Known: 12
 
-- Choose 1 additional Rune Spell from the [[Death-Knight-Spells | Death Knight Spell List]].
-- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death-Knight-Spells | Death Knight Spell List]].
+- Choose 1 additional Rune Spell from the [[Death Knight Spell List | Death-Knight-Spells]].
+- Optionally, choose 1 known Rune Spell and replace it with another in the [[Death Knight Spell List | Death-Knight-Spells]].
