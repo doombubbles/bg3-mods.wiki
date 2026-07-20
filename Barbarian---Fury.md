@@ -11,12 +11,12 @@
 
 ### Level 3
 
-#### Fury Attacks: 2 Known
-- Choose 2 [[Fury Attacks | Barbarian---Fury#fury-attacks]] to know
+#### Warrior Abilities: 2 Known
+- Choose 2 [[Warrior Abilities | Barbarian---Fury#warrior-abilities]] to know
 
 #### Talent: 1 Known
 
-Choose 1 [[Warrior Talent | Barbarian---Fury#warrior-talents]] from Meat Cleaver, Double Time, Sudden Death, Fresh Meat, or Deep Wounds.
+Choose 1 [[Warrior Talent | Barbarian---Fury#warrior-talents]] from <a href='#meat-cleaver'><img src='Game/ControllerUIIcons/skills_png/Action_Multiattack_WhirlwindAttack.png' height='25' align='top' alt='Meat Cleaver' />Meat Cleaver</a>, <a href='#double-time'><img src='images/ControllerIcons/skills_png/Action_Rush.png' height='25' align='top' alt='Double Time' />Double Time</a>, <a href='#sudden-death'><img src='Game/ControllerUIIcons/skills_png/Action_DivineStrike_Physical_Melee.png' height='25' align='top' alt='Sudden Death' />Sudden Death</a>, <a href='#fresh-meat'><img src='Game/ControllerUIIcons/skills_png/Action_SacrificeToLoviatar.png' height='25' align='top' alt='Fresh Meat' />Fresh Meat</a>, or <a href='#deep-wounds'><img src='Icons/Textures/Icons/Icons_Skills.DDS/Status_Bleeding.png' height='25' align='top' alt='Deep Wounds' />Deep Wounds</a>.
 
 <img src="Game/ControllerUIIcons/skills_png/Action_Barbarian_Frenzy.png" height="40" align="left" alt="" />
 
@@ -36,19 +36,19 @@ When you make an offhand attack, you can add your Ability Score Modifier to the 
 
 ### Level 6
 
-#### Fury Attacks: 4 Known
-- Choose 2 additional [[Fury Attacks | Barbarian---Fury#fury-attacks]] to know
+#### Warrior Abilities: 4 Known
+- Choose 2 additional [[Warrior Abilities | Barbarian---Fury#warrior-abilities]] to know
 
 #### Talents: 2 Known
 
-Choose 1 additional [[Warrior Talent | Barbarian---Fury#warrior-talents]]. Anger Management becomes available.
+Choose 1 additional [[Warrior Talent | Barbarian---Fury#warrior-talents]]. <a href='#anger-management-1'><img src='Game/ControllerUIIcons/skills_png/PassiveFeature_MindlessRage.png' height='25' align='top' alt='Anger Management' />Anger Management</a>, <a href='#avatar'><img src='Game/ControllerUIIcons/skills_png/Action_Monster_Duergar_DuergarEnlarge.png' height='25' align='top' alt='Avatar' />Avatar</a>, <a href='#bladestorm'><img src='Game/ControllerUIIcons/skills_png/Action_Flurry.png' height='25' align='top' alt='Bladestorm' />Bladestorm</a>, and <a href='#recklessness'><img src='Game/ControllerUIIcons/skills_png/Action_Mag_WrecklessWarCry.png' height='25' align='top' alt='Recklessness' />Recklessness</a> become available.
 
 
 <img src="Game/ControllerUIIcons/skills_png/PassiveFeature_MindlessRage.png" height="40" align="left" alt="" />
 
 #### Anger Management
 
-Whenever you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_hit)** on a target, refund any spent **<a href='https://bg3.wiki/wiki/Rage_Charge'><img src='Game/ActionResources_c/Icons/c_ico_classRes_rage.png' height='25' align='top' alt='Rage Charge' />Rage Charges</a>** if it was a Fury Attack, or ignore its cooldown if it was an Arms Strike.
+Whenever you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_hit)** on a target using a Warrior Ability, refund its cooldown / class resource cost.
 
 
 <img src="Game/ControllerUIIcons/skills_png/PassiveFeature_DualWielder_PassiveBonuses.png" height="40" align="left" alt="" />
@@ -61,23 +61,18 @@ You can use Two-Weapon Fighting even if your weapons aren't <a href='https://bg3
 
 ### Level 10
 
-#### Fury Attacks: 6 Known
-- Choose 2 additional [[Fury Attacks | Barbarian---Fury#fury-attacks]] to know
+#### Warrior Abilities: 6 Known
+- Choose 2 additional [[Warrior Abilities | Barbarian---Fury#warrior-abilities]] to know
 
 #### Talents: 3 Known
 
 Choose 1 additional [[Warrior Talent | Barbarian---Fury#warrior-talents]].
 
-<img src="Game/ControllerUIIcons/skills_png/Action_Mag_WrecklessWarCry.png" height="40" align="left" alt="" />
+## Warrior Abilities
 
-#### Recklessness
+You pick new Warrior Abilities to know at Levels 3, 6 and 10.
 
-- Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest)
-- Go berserk, immediately activating **<a href='https://bg3.wiki/wiki/Reckless_Attack'><img src='Game/ControllerUIIcons/skills_png/Action_Barbarian_RecklessAttack.png' height='25' align='top' alt='Reckless Attack' />Reckless Attack</a>** and making all your **attacks** refund any **<a href='https://bg3.wiki/wiki/Rage_Charge'><img src='Game/ActionResources_c/Icons/c_ico_classRes_rage.png' height='25' align='top' alt='Rage Charge' />Rage Charges</a>** spent until the end of your turn.
-
-## Fury Attacks
-
-You pick new Fury attacks to know at Levels 3, 6 and 10.
+As a Fury Barbarian, your Warrior Abilities cost <a href='https://bg3.wiki/wiki/Rage_Charge'><img src='Game/ActionResources_c/Icons/c_ico_classRes_rage.png' height='25' align='top' alt='Rage Charge' />Rage Charges</a>.
 
 <img src="Game/ControllerUIIcons/skills_png/Action_SacrificeToLoviatar.png" height="40" align="left" alt="" />
 
@@ -145,7 +140,7 @@ You pick new Fury attacks to know at Levels 3, 6 and 10.
 
 ## Warrior Talents
 
-Choose Talents at levels 3, 6, and 10. Anger Management is added to the available choices at level 6.
+Choose Talents at levels 3, 6, and 10. <a href='#anger-management-1'><img src='Game/ControllerUIIcons/skills_png/PassiveFeature_MindlessRage.png' height='25' align='top' alt='Anger Management' />Anger Management</a>, <a href='#avatar'><img src='Game/ControllerUIIcons/skills_png/Action_Monster_Duergar_DuergarEnlarge.png' height='25' align='top' alt='Avatar' />Avatar</a>, <a href='#bladestorm'><img src='Game/ControllerUIIcons/skills_png/Action_Flurry.png' height='25' align='top' alt='Bladestorm' />Bladestorm</a>, and <a href='#recklessness'><img src='Game/ControllerUIIcons/skills_png/Action_Mag_WrecklessWarCry.png' height='25' align='top' alt='Recklessness' />Recklessness</a> are added to the available choices at level 6.
 
 <img src="images/ControllerIcons/skills_png/Action_Rush.png" height="40" align="left" alt="" />
 
@@ -157,7 +152,7 @@ After using <a href='#charge'><img src='images/ControllerIcons/skills_png/Action
 
 ### Sudden Death
 
-When you kill an enemy using a Fury Attack or Arms Strike, your next <a href='#execute'><img src='Game/ControllerUIIcons/skills_png/Action_DivineStrike_Physical_Melee.png' height='25' align='top' alt='Execute' />Execute</a> is usable on any target regardless of <a href='https://bg3.wiki/wiki/Hit_points'><img src='Game/Shared/ico_healing.png' height='25' align='top' alt='Hit Points' />hit points</a> and has no class resource cost / cooldown.
+When you kill an enemy using a Warrior Ability, your next <a href='#execute'><img src='Game/ControllerUIIcons/skills_png/Action_DivineStrike_Physical_Melee.png' height='25' align='top' alt='Execute' />Execute</a> is usable on any target regardless of <a href='https://bg3.wiki/wiki/Hit_points'><img src='Game/Shared/ico_healing.png' height='25' align='top' alt='Hit Points' />hit points</a> and has no class resource cost / cooldown.
 
 This can trigger once per **[Short Rest](https://bg3.wiki/wiki/Short_Rest)**.
 
@@ -171,19 +166,41 @@ When you hit a creature with <a href='Fighter---Arms#mortal-strike'><img src='Ga
 
 ### Anger Management
 
-Whenever you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_hit)** on a target, refund any spent **<a href='https://bg3.wiki/wiki/Rage_Charge'><img src='Game/ActionResources_c/Icons/c_ico_classRes_rage.png' height='25' align='top' alt='Rage Charge' />Rage Charges</a>** if it was a Fury Attack, or ignore its cooldown if it was an Arms Strike.
+Whenever you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_hit)** on a target using a Warrior Ability, refund its cooldown / class resource cost.
 
 Does not apply when multiple targets are attacked at once.
+
+<img src="Game/ControllerUIIcons/skills_png/Action_Monster_Duergar_DuergarEnlarge.png" height="40" align="left" alt="" />
+
+### Avatar
+
+- Costs 1 <a href='https://bg3.wiki/wiki/Bonus_action'><img src='Game/ActionResources_c/Icons/c_ico_bonusAction.png' height='25' align='top' alt='Bonus Action' />Bonus Action</a>
+- Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest)
+- Become an Avatar of Storm and Earth. For 10 turns you gain **Resistance** to Bludeoning, <a href='https://bg3.wiki/wiki/Piercing'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_piercing.png' height='25' align='top' alt='Piercing Damage' />Piercing</a>, <a href='https://bg3.wiki/wiki/Slashing'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_slashing.png' height='25' align='top' alt='Slashing Damage' />Slashing</a>, <a href='https://bg3.wiki/wiki/Thunder'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_thunder.png' height='25' align='top' alt='Thunder Damage' />Thunder</a>, and <a href='https://bg3.wiki/wiki/Lightning'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_lightning.png' height='25' align='top' alt='Lightning Damage' />Lightning</a> damage, and you add your **Proficiency Bonus** to damage you deal of those types.
+
+<img src="Game/ControllerUIIcons/skills_png/Action_Flurry.png" height="40" align="left" alt="" />
+
+### Bladestorm
+
+Become an unstoppable storm of destructive force. Until the end of your next turn, you are immune to movement-impairing and loss-of-control effects. You immediately <a href='#whirlwind'><img src='Game/ControllerUIIcons/skills_png/Action_Multiattack_WhirlwindAttack.png' height='25' align='top' alt='Whirlwind' />Whirlwind</a> once, and can repeatedly cast it again by spending **Actions**, **<a href='https://bg3.wiki/wiki/Bonus_action'><img src='Game/ActionResources_c/Icons/c_ico_bonusAction.png' height='25' align='top' alt='Bonus Action' />Bonus Action</a>s** or **Reactions**. Bladestorm ends early if you take any other action.
 
 
 <img src="Game/ControllerUIIcons/skills_png/Action_Multiattack_WhirlwindAttack.png" height="40" align="left" alt="" />
 
 ### Meat Cleaver
 
-After using <a href='#whirlwind'><img src='Game/ControllerUIIcons/skills_png/Action_Multiattack_WhirlwindAttack.png' height='25' align='top' alt='Whirlwind' />Whirlwind</a> or <a href='#thunder-clap'><img src='Game/ControllerUIIcons/skills_png/Action_Mag_GrandSlam.png' height='25' align='top' alt='Thunder Clap' />Thunder Clap</a>, your next 2 Fury Attacks can target two additional creatures within range.
+After using <a href='#whirlwind'><img src='Game/ControllerUIIcons/skills_png/Action_Multiattack_WhirlwindAttack.png' height='25' align='top' alt='Whirlwind' />Whirlwind</a> or <a href='#thunder-clap'><img src='Game/ControllerUIIcons/skills_png/Action_Mag_GrandSlam.png' height='25' align='top' alt='Thunder Clap' />Thunder Clap</a>, your next 2 Warrior Abilities can target two additional creatures within range.
 
 <img src="Game/ControllerUIIcons/skills_png/Action_SacrificeToLoviatar.png" height="40" align="left" alt="" />
 
 ### Fresh Meat
 
 When you use <a href='#bloodthirst'><img src='Game/ControllerUIIcons/skills_png/Action_SacrificeToLoviatar.png' height='25' align='top' alt='Bloodthirst' />Bloodthirst</a> on a target with maximum <a href='https://bg3.wiki/wiki/Hit_points'><img src='Game/Shared/ico_healing.png' height='25' align='top' alt='Hit Points' />hit points</a>, you go into a [Rage](https://bg3.wiki/wiki/Rage).
+
+<img src="Game/ControllerUIIcons/skills_png/Action_Mag_WrecklessWarCry.png" height="40" align="left" alt="" />
+
+### Recklessness
+
+- Costs 1 <a href='https://bg3.wiki/wiki/Bonus_action'><img src='Game/ActionResources_c/Icons/c_ico_bonusAction.png' height='25' align='top' alt='Bonus Action' />Bonus Action</a>
+- Once per [Long Rest](https://bg3.wiki/wiki/Long_Rest)
+- Go berserk, activating **<a href='https://bg3.wiki/wiki/Reckless_Attack'><img src='Game/ControllerUIIcons/skills_png/Action_Barbarian_RecklessAttack.png' height='25' align='top' alt='Reckless Attack' />Reckless Attack</a>** for 10 turns. For that duration, your first Warrior Ability each turn costs no **<a href='https://bg3.wiki/wiki/Rage_Charge'><img src='Game/ActionResources_c/Icons/c_ico_classRes_rage.png' height='25' align='top' alt='Rage Charge' />Rage Charges</a>**.
