@@ -114,13 +114,16 @@
 - Snap an ally out of any **Stun**. **[Difficult Terrain](https://bg3.wiki/wiki/Difficult_Terrain)** can't slow them down, and they can't be magically **Paralysed** or **<a href='https://bg3.wiki/wiki/Restrained_(Condition)'><img src='Icons/Textures/Icons/Icons_Skills.DDS/Status_Restrained.png' height='25' align='top' alt='Restrained' />restrained</a>** for 5 turns.
 
 
+## 2 Cost
+
+
 <img src="images/ControllerIcons/skills_png/Action_Paladin_BlessingOfProtection.png" height="40" align="left" alt="" />
 
 ### Blessing of Protection
 - Available for Retribution/Holy/Protection Level 5+
-- Costs 1 <a href='https://bg3.wiki/wiki/Action'><img src='Game/ActionResources_c/Icons/c_ico_AP.png' height='25' align='top' alt='Action Point' />Action</a>, 1 <a href='https://bg3.wiki/wiki/Channel_Oath_Charge'><img src='Game/ActionResources_c/Icons/c_ico_classRes_channelOath.png' height='25' align='top' alt='Channel Oath Charge' />Channel Oath Charge</a>
+- Costs 1 <a href='https://bg3.wiki/wiki/Action'><img src='Game/ActionResources_c/Icons/c_ico_AP.png' height='25' align='top' alt='Action Point' />Action</a>, 2 <a href='https://bg3.wiki/wiki/Channel_Oath_Charge'><img src='Game/ActionResources_c/Icons/c_ico_classRes_channelOath.png' height='25' align='top' alt='Channel Oath Charge' />Channel Oath Charges</a>
 - Spell, 18m range
-- Make a creature **Immune** to all <a href='https://bg3.wiki/wiki/Bludgeoning'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_blunt.png' height='25' align='top' alt='Bludgeoning Damage' />Bludgeoning</a>, <a href='https://bg3.wiki/wiki/Piercing'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_piercing.png' height='25' align='top' alt='Piercing Damage' />Piercing</a>, and <a href='https://bg3.wiki/wiki/Slashing'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_slashing.png' height='25' align='top' alt='Slashing Damage' />Slashing</a> damage for 5 turns.
+- Make a creature **Immune** to all <a href='https://bg3.wiki/wiki/Bludgeoning'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_blunt.png' height='25' align='top' alt='Bludgeoning Damage' />Bludgeoning</a>, <a href='https://bg3.wiki/wiki/Piercing'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_piercing.png' height='25' align='top' alt='Piercing Damage' />Piercing</a>, and <a href='https://bg3.wiki/wiki/Slashing'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_slashing.png' height='25' align='top' alt='Slashing Damage' />Slashing</a> damage for 3 turns.
 - Applies **Forbearance** for 10 turns, preventing any Paladin ability that applies **Forbearance** from happening again on the target.
 
 
@@ -128,13 +131,10 @@
 
 ### Blessing of Spellwarding
 - Available for Retribution/Holy/Protection Level 5+
-- Costs 1 <a href='https://bg3.wiki/wiki/Action'><img src='Game/ActionResources_c/Icons/c_ico_AP.png' height='25' align='top' alt='Action Point' />Action</a>, 1 <a href='https://bg3.wiki/wiki/Channel_Oath_Charge'><img src='Game/ActionResources_c/Icons/c_ico_classRes_channelOath.png' height='25' align='top' alt='Channel Oath Charge' />Channel Oath Charge</a>
+- Costs 1 <a href='https://bg3.wiki/wiki/Action'><img src='Game/ActionResources_c/Icons/c_ico_AP.png' height='25' align='top' alt='Action Point' />Action</a>, 2 <a href='https://bg3.wiki/wiki/Channel_Oath_Charge'><img src='Game/ActionResources_c/Icons/c_ico_classRes_channelOath.png' height='25' align='top' alt='Channel Oath Charge' />Channel Oath Charges</a>
 - Spell, 18m range
-- Make a creature **Immune** to all damage that is not <a href='https://bg3.wiki/wiki/Bludgeoning'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_blunt.png' height='25' align='top' alt='Bludgeoning Damage' />Bludgeoning</a>, <a href='https://bg3.wiki/wiki/Piercing'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_piercing.png' height='25' align='top' alt='Piercing Damage' />Piercing</a>, or <a href='https://bg3.wiki/wiki/Slashing'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_slashing.png' height='25' align='top' alt='Slashing Damage' />Slashing</a> for 5 turns.
+- Make a creature **Immune** to all damage that is not <a href='https://bg3.wiki/wiki/Bludgeoning'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_blunt.png' height='25' align='top' alt='Bludgeoning Damage' />Bludgeoning</a>, <a href='https://bg3.wiki/wiki/Piercing'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_piercing.png' height='25' align='top' alt='Piercing Damage' />Piercing</a>, or <a href='https://bg3.wiki/wiki/Slashing'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_slashing.png' height='25' align='top' alt='Slashing Damage' />Slashing</a> for 3 turns.
 - Applies **Forbearance** for 10 turns, preventing any Paladin ability that applies **Forbearance** from happening again on the target.
-
-
-## 2 Cost
 
 
 <img src="images/ControllerIcons/skills_png/Action_Paladin_TemplarsVerdict.png" height="40" align="left" alt="" />
