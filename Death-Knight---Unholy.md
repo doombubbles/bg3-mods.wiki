@@ -2,7 +2,7 @@
 
 <img align="right" alt="Unholy Death Knight Class Icon" height="150" src="images/ClassIcons/UnholyDK.png" />
 
-**Blood** is one of the Subclasses of [[Death Knight | Death-Knight]] that focuses on spending <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune</a> to summon and empower undead minions and deal <a href='https://bg3.wiki/wiki/Necrotic'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_necrotic.png' height='25' align='top' alt='Necrotic Damage' />Necrotic</a> to enemies.
+**Blood** is one of the Subclasses of [Death Knight](<Death-Knight>) that focuses on spending [<img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune](<Death-Knight#rune-casting>) to summon and empower undead minions and deal [<img src='Game/Shared_c/c_damage_icons/c_ico_dmg_necrotic.png' height='25' align='top' alt='Necrotic Damage' />Necrotic](<https://bg3.wiki/wiki/Necrotic>) to enemies.
 <h3>
 
 > "You are a master of death and decay, spreading infection and controlling undead minions to do your bidding."
@@ -11,7 +11,7 @@
 
 ## Subclass Features
 
-*This subclass obtains all the features from its base class, [[Death Knight | Death-Knight]], in addition to its unique features outlined below.*
+*This subclass obtains all the features from its base class, [Death Knight](<Death-Knight>), in addition to its unique features outlined below.*
 
 ### Level 3
 
@@ -50,9 +50,9 @@ Runes:
 
 #### Dreadblade
 
-Your summons deal additional <a href='https://bg3.wiki/wiki/Necrotic'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_necrotic.png' height='25' align='top' alt='Necrotic Damage' />Necrotic</a> damage equal to your **Proficiency Bonus**.
+Your summons deal additional [<img src='Game/Shared_c/c_damage_icons/c_ico_dmg_necrotic.png' height='25' align='top' alt='Necrotic Damage' />Necrotic](<https://bg3.wiki/wiki/Necrotic>) damage equal to your [Proficiency Bonus](<https://bg3.wiki/wiki/Proficiency>).
 
-If you have no summons near you, this bonus instead increases the <a href='https://bg3.wiki/wiki/Necrotic'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_necrotic.png' height='25' align='top' alt='Necrotic Damage' />Necrotic</a> damage of your spells and Rune abilities.
+If you have no summons near you, this bonus instead increases the [<img src='Game/Shared_c/c_damage_icons/c_ico_dmg_necrotic.png' height='25' align='top' alt='Necrotic Damage' />Necrotic](<https://bg3.wiki/wiki/Necrotic>) damage of your spells and Rune abilities.
 
 ### Level 5
 
@@ -80,7 +80,7 @@ Runes:
 
 #### Sudden Doom
 
-When an enemy dies while infected with **<a href='Death-Knight-Spells#virulent-plague'><img src='images/ControllerIcons/skills_png/Status_DeathKnight_VirulentPlague.png' height='25' align='top' alt='Virulent Plague' />Virulent Plague</a>**, your next **<a href='Death-Knight-Spells#death-coil'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathCoil.png' height='25' align='top' alt='Death Coil' />Death Coil</a>** costs a **<a href='https://bg3.wiki/wiki/Bonus_action'><img src='Game/ActionResources_c/Icons/c_ico_bonusAction.png' height='25' align='top' alt='Bonus Action' />Bonus Action</a>** and no Runes.
+When an enemy dies while infected with **[<img src='images/ControllerIcons/skills_png/Status_DeathKnight_VirulentPlague.png' height='25' align='top' alt='Virulent Plague' />Virulent Plague](<Death-Knight-Spells#virulent-plague>)**, your next **[<img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathCoil.png' height='25' align='top' alt='Death Coil' />Death Coil](<Death-Knight-Spells#death-coil>)** costs a [<img src='Game/ActionResources_c/Icons/BonusActionPoint.png' height='25' align='top' alt='Bonus Action' />Bonus Action](<https://bg3.wiki/wiki/Bonus_action>) and no Runes.
 
 ### Level 7
 
@@ -128,7 +128,7 @@ Runes:
 
 #### Improved Death Coil
 
-**<a href='Death-Knight-Spells#death-coil'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathCoil.png' height='25' align='top' alt='Death Coil' />Death Coil</a>** can target an additional creature.
+**[<img src='images/ControllerIcons/skills_png/Action_DeathKnight_DeathCoil.png' height='25' align='top' alt='Death Coil' />Death Coil](<Death-Knight-Spells#death-coil>)** can target an additional creature.
 
 ### Level 11
 
@@ -160,10 +160,10 @@ You gain power that rivals even that of the Lich that turned you. Choose one of 
 
 ##### Empower Rune Weapon
 
-When attacking with a <a href='Death-Knight#runeforging'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_Runeforging.png' height='25' align='top' alt='Runeforging' />Runeforged</a> weapon, you deal an additional 1d8 <a href='https://bg3.wiki/wiki/Necrotic'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_necrotic.png' height='25' align='top' alt='Necrotic Damage' />Necrotic</a> damage.
+When attacking with a [<img src='images/ControllerIcons/skills_png/Action_DeathKnight_Runeforging.png' height='25' align='top' alt='Runeforging' />Runeforged](<Death-Knight#runeforging>) weapon, you deal an additional 1d8 [<img src='Game/Shared_c/c_damage_icons/c_ico_dmg_necrotic.png' height='25' align='top' alt='Necrotic Damage' />Necrotic](<https://bg3.wiki/wiki/Necrotic>) damage.
 
 <img src="images/ControllerIcons/skills_png/Status_DeathKnight_VirulentPlague.png" height="40" align="left" alt="" />
 
 ##### Superstrain
 
-When you apply **<a href='Death-Knight-Spells#virulent-plague'><img src='images/ControllerIcons/skills_png/Status_DeathKnight_VirulentPlague.png' height='25' align='top' alt='Virulent Plague' />Virulent Plague</a>**, also apply **<a href='Death-Knight-Spells#frost-fever'><img src='images/ControllerIcons/skills_png/Status_DeathKnight_FrostFever.png' height='25' align='top' alt='Frost Fever' />Frost Fever</a>** and **<a href='Death-Knight-Spells#blood-plague'><img src='images/ControllerIcons/skills_png/Status_DeathKnight_BloodPlague.png' height='25' align='top' alt='Blood Plague' />Blood Plague</a>** for 2 turns.
+When you apply **[<img src='images/ControllerIcons/skills_png/Status_DeathKnight_VirulentPlague.png' height='25' align='top' alt='Virulent Plague' />Virulent Plague](<Death-Knight-Spells#virulent-plague>)**, also apply **[<img src='images/ControllerIcons/skills_png/Status_DeathKnight_FrostFever.png' height='25' align='top' alt='Frost Fever' />Frost Fever](<Death-Knight-Spells#frost-fever>)** and **[<img src='images/ControllerIcons/skills_png/Status_DeathKnight_BloodPlague.png' height='25' align='top' alt='Blood Plague' />Blood Plague](<Death-Knight-Spells#blood-plague>)** for 2 turns.

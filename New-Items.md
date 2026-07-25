@@ -43,17 +43,17 @@
 
 **Gloves of Crossbowmanship** - You gain Proficiency with heavy and hand crossbows. In addition, your ranged weapon attacks deal an additional 2 damage. Sold by Grat the Trader.
 
-**Ironheart Bow, Mindweave Bow, Owlfeather Bow, Silvertongue Bow** - Variants of the Titanstring Bow that use CON/INT/WIS/CHA. Also sold by Brem in the Zhentarim Hideout or Lann Tarv in Moonrise Towers.
+**Ironheart Bow, Mindweave Bow, Owlfeather Bow, Silvertongue Bow** - Variants of the Titanstring Bow that use [<img src='Game/AbilityIcons/constitution.png' height='25' align='top' alt='Constitution' />CON](<https://bg3.wiki/wiki/Constitution>)/[<img src='Game/AbilityIcons/intelligence.png' height='25' align='top' alt='Intelligence' />INT](<https://bg3.wiki/wiki/Intelligence>)/[<img src='Game/AbilityIcons/wisdom.png' height='25' align='top' alt='Wisdom' />WIS](<https://bg3.wiki/wiki/Wisdom>)/[<img src='Game/AbilityIcons/charisma.png' height='25' align='top' alt='Charisma' />CHA](<https://bg3.wiki/wiki/Charisma>). Also sold by Brem in the Zhentarim Hideout or Lann Tarv in Moonrise Towers.
 
 <!-- **Ring of Arcane Ferocity** - Your Arcane Acuity also applies its bonus to weapon attack rolls. -->
 
 **Obsidian Laced Sparkswall of Summer** - Combined from Obsidian Laced Robe, The Protecty Sparkswall, and Robe of Summer using Elminster's Tailoring Notes.
 
-**Hitched Pointer's Ring** - You ignore any **hit point** threshold requirements for the beneficial effects of your abilities, items, and features.. Found in Dror Ragzlin's treasure room
+**Hitched Pointer's Ring** - You ignore any [<img src='Game/Shared/ico_healing.png' height='25' align='top' alt='Hit Points' />hit point](<https://bg3.wiki/wiki/Hit_points>) threshold requirements for the beneficial effects of your abilities, items, and features.. Found in Dror Ragzlin's treasure room
 
 ## Item Upgrades
 
-**Headband of Intellect** - Unobtainable 19 INT version can now be created by combining the normal Warped Headband of Intellect with Enriched Infernal Iron
+**Headband of Intellect** - Unobtainable 19 [<img src='Game/AbilityIcons/intelligence.png' height='25' align='top' alt='Intelligence' />INT](<https://bg3.wiki/wiki/Intelligence>) version can now be created by combining the normal Warped Headband of Intellect with Enriched Infernal Iron
 
 **Shar's Spear of Darkness** - Can be created by combining Seluûne's Spear of Evening with a Stone of Shadows purchased from Nocturne
 

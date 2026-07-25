@@ -4,7 +4,7 @@
 
 ## Draconic Bloodline
 
-- Implemented the 2024 PHB change to Draconic Resilience: Unarmoured AC is now 10+DEX+CHA
+- Implemented the 2024 PHB change to Draconic Resilience: Unarmoured AC is now 10+[<img src='Game/AbilityIcons/dexterity.png' height='25' align='top' alt='Dexterity' />DEX](<https://bg3.wiki/wiki/Dexterity>)+[<img src='Game/AbilityIcons/charisma.png' height='25' align='top' alt='Charisma' />CHA](<https://bg3.wiki/wiki/Charisma>)
 - Implemented the 2024 PHB change removing the requirement to spend a Sorcery Point to gain resistance to your Damage type
 
 ### New Bloodlines
@@ -26,10 +26,10 @@ Additionally, the level 6 damage increase also applies to damage done via Attack
 
 #### From the Shadows
 
-You deal an extra 1d6 <a href='https://bg3.wiki/wiki/Psychic'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_psychic.png' height='25' align='top' alt='Psychic Damage' />Psychic</a> Damage with <a href='https://bg3.wiki/wiki/Psychic'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_psychic.png' height='25' align='top' alt='Psychic Damage' />Psychic</a> spells, or any spell cast while you're within **Darkness**. You deal an extra 1d6 <a href='https://bg3.wiki/wiki/Necrotic'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_necrotic.png' height='25' align='top' alt='Necrotic Damage' />Necrotic</a> Damage with <a href='https://bg3.wiki/wiki/Necrotic'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_necrotic.png' height='25' align='top' alt='Necrotic Damage' />Necrotic</a> spells, or any spell cast on targets within **Darkness**.
+You deal an extra 1d6 [<img src='Game/Shared_c/c_damage_icons/c_ico_dmg_psychic.png' height='25' align='top' alt='Psychic Damage' />Psychic](<https://bg3.wiki/wiki/Psychic>) Damage with Psychic spells, or any spell cast while you're within [Darkness](<https://bg3.wiki/wiki/Darkness>). You deal an extra 1d6 [<img src='Game/Shared_c/c_damage_icons/c_ico_dmg_necrotic.png' height='25' align='top' alt='Necrotic Damage' />Necrotic](<https://bg3.wiki/wiki/Necrotic>) Damage with Necrotic spells, or any spell cast on targets within [Darkness](<https://bg3.wiki/wiki/Darkness>).
 
 ### Level 11
 
 #### The Shadow Within
 
-Both damage bonuses of **From The Shadows** are always applied to your <a href='https://bg3.wiki/wiki/Psychic'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_psychic.png' height='25' align='top' alt='Psychic Damage' />Psychic</a> and <a href='https://bg3.wiki/wiki/Necrotic'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_necrotic.png' height='25' align='top' alt='Necrotic Damage' />Necrotic</a> spells.
+Both damage bonuses of [From The Shadows](<#from-the-shadows>) are always applied to your Psychic and Necrotic spells.

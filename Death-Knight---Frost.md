@@ -2,7 +2,7 @@
 
 <img align="right" alt="Frost Death Knight Class Icon" height="150" src="images/ClassIcons/FrostDK.png" />
 
-**Frost** is one of the Subclasses of [[Death Knight | Death-Knight]] that focuses on spending <a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune</a> to become a killing machine of <a href='https://bg3.wiki/wiki/Cold'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_cold.png' height='25' align='top' alt='Cold Damage' />Cold</a>.
+**Frost** is one of the Subclasses of [Death Knight](<Death-Knight>) that focuses on spending [<img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune](<Death-Knight#rune-casting>) to become a killing machine of [<img src='Game/Shared_c/c_damage_icons/c_ico_dmg_cold.png' height='25' align='top' alt='Cold Damage' />Cold](<https://bg3.wiki/wiki/Cold>).
 
 <h3>
 
@@ -12,7 +12,7 @@
 
 ## Subclass Features
 
-*This subclass obtains all the features from its base class, [[Death Knight | Death-Knight]], in addition to its unique features outlined below.*
+*This subclass obtains all the features from its base class, [Death Knight](<Death-Knight>), in addition to its unique features outlined below.*
 
 ### Level 3
 
@@ -43,7 +43,7 @@ Runes:
 
 #### Frozen Heart
 
-You add your **Proficiency Bonus** to the <a href='https://bg3.wiki/wiki/Cold'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_cold.png' height='25' align='top' alt='Cold Damage' />Cold</a> damage of your spells and Rune abilities.
+You add your [Proficiency Bonus](<https://bg3.wiki/wiki/Proficiency>) to the [<img src='Game/Shared_c/c_damage_icons/c_ico_dmg_cold.png' height='25' align='top' alt='Cold Damage' />Cold](<https://bg3.wiki/wiki/Cold>) damage of your spells and Rune abilities.
 
 ### Level 5
 
@@ -68,7 +68,7 @@ Runes:
 
 #### Rime
 
-Once per turn, when you land a **[Critical Hit](https://bg3.wiki/wiki/Critical_hit)** on a creature, your next **<a href='Death-Knight-Spells#howling-blast'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_HowlingBlast.png' height='25' align='top' alt='Howling Blast' />Howling Blast</a>** has no resource cost.
+Once per turn, when you land a **[Critical Hit](<https://bg3.wiki/wiki/Critical_hit>)** on a creature, your next **[<img src='images/ControllerIcons/skills_png/Action_DeathKnight_HowlingBlast.png' height='25' align='top' alt='Howling Blast' />Howling Blast](<Death-Knight-Spells#howling-blast>)** has no resource cost.
 
 ### Level 7
 
@@ -110,9 +110,9 @@ Runes:
 
 #### Killing Machine
 
-Your next **<a href='Death-Knight-Spells#obliterate'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_Obliterate.png' height='25' align='top' alt='Obliterate' />Obliterate</a>** or **<a href='Death-Knight-Spells#frostscythe'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_Frostscythe.png' height='25' align='top' alt='Frostscythe' />Frostscythe</a>** will be a guaranteed **[Critical Hit](https://bg3.wiki/wiki/Critical_hit)**.
+Your next **[<img src='images/ControllerIcons/skills_png/Action_DeathKnight_Obliterate.png' height='25' align='top' alt='Obliterate' />Obliterate](<Death-Knight-Spells#obliterate>)** or **[<img src='images/ControllerIcons/skills_png/Action_DeathKnight_Frostscythe.png' height='25' align='top' alt='Frostscythe' />Frostscythe](<Death-Knight-Spells#frostscythe>)** will be a guaranteed **[Critical Hit](<https://bg3.wiki/wiki/Critical_hit>)**.
 
-Usable Once per [Short Rest](https://bg3.wiki/wiki/Short_Rest).
+Usable Once per [Short Rest](<https://bg3.wiki/wiki/Short_Rest>).
 
 ### Level 11
 
@@ -141,10 +141,10 @@ You gain power that rivals even that of the Lich that turned you. Choose one of 
 
 ##### Empower Rune Weapon
 
-When attacking with a <a href='Death-Knight#runeforging'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_Runeforging.png' height='25' align='top' alt='Runeforging' />Runeforged</a> weapon, you deal an additional 1d8 <a href='https://bg3.wiki/wiki/Cold'><img src='Game/Shared_c/c_damage_icons/c_ico_dmg_cold.png' height='25' align='top' alt='Cold Damage' />Cold</a> damage.
+When attacking with a [<img src='images/ControllerIcons/skills_png/Action_DeathKnight_Runeforging.png' height='25' align='top' alt='Runeforging' />Runeforged](<Death-Knight#runeforging>) weapon, you deal an additional 1d8 [<img src='Game/Shared_c/c_damage_icons/c_ico_dmg_cold.png' height='25' align='top' alt='Cold Damage' />Cold](<https://bg3.wiki/wiki/Cold>) damage.
 
 <img src="images/ControllerIcons/skills_png/Action_DeathKnight_Obliterate.png" height="40" align="left" alt="" />
 
 ##### Obliteration
 
-Once per turn, when you hit a creature with **<a href='Death-Knight-Spells#obliterate'><img src='images/ControllerIcons/skills_png/Action_DeathKnight_Obliterate.png' height='25' align='top' alt='Obliterate' />Obliterate</a>**, refund 1 **<a href='Death-Knight#rune-casting'><img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune</a>**. If it's a **[Critical Hit](https://bg3.wiki/wiki/Critical_hit)**, refund 2.
+Once per turn, when you hit a creature with **[<img src='images/ControllerIcons/skills_png/Action_DeathKnight_Obliterate.png' height='25' align='top' alt='Obliterate' />Obliterate](<Death-Knight-Spells#obliterate>)**, refund 1 **[<img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune](<Death-Knight#rune-casting>)**. If it's a **[Critical Hit](<https://bg3.wiki/wiki/Critical_hit>)**, refund 2.
