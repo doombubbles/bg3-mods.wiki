@@ -4,7 +4,7 @@
 
 ## Draconic Bloodline
 
-- Implemented the 2024 PHB change to Draconic Resilience: Unarmoured AC is now 10+[<img src='Game/AbilityIcons/dexterity.png' height='25' align='top' alt='Dexterity' />DEX](<https://bg3.wiki/wiki/Dexterity>)+[<img src='Game/AbilityIcons/charisma.png' height='25' align='top' alt='Charisma' />CHA](<https://bg3.wiki/wiki/Charisma>)
+- Implemented the 2024 PHB change to Draconic Resilience: Unarmoured AC is now 10+[<img src='Game/AbilityIcons/dexterity.png' height='25' align='top' alt='Dexterity Modifier' />DEX](<https://bg3.wiki/wiki/Dexterity> 'Dexterity Modifier')+[<img src='Game/AbilityIcons/charisma.png' height='25' align='top' alt='Charisma Modifier' />CHA](<https://bg3.wiki/wiki/Charisma> 'Charisma Modifier')
 - Implemented the 2024 PHB change removing the requirement to spend a Sorcery Point to gain resistance to your Damage type
 
 ### New Bloodlines

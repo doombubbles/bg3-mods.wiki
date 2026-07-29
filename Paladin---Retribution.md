@@ -8,7 +8,7 @@
 
 ## Level 1
 
-- [<img src='images/ControllerIcons/skills_png/Action_Paladin_Crusader_Strike.png' height='25' align='top' alt='Crusader Strike' />Crusader Strike](<Paladin---Abilities#crusader-strike>)
+- [<img src='images/ControllerIcons/skills_png/Action_Paladin_CrusaderStrike.png' height='25' align='top' alt='Crusader Strike' />Crusader Strike](<Paladin---Abilities#crusader-strike>)
 
 ## Level 2
 
@@ -23,7 +23,9 @@ Choose to either get [<img src='Game/ControllerUIIcons/skills_png/Action_Paladin
 
 ### Holy Power
 
-Your maximum number of **[<img src='Game/ActionResources_c/Icons/ChannelOath.png' height='25' align='top' alt='Channel Oath Charge' />Channel Oath](<https://bg3.wiki/wiki/Channel_Oath_Charge>) Charges** becomes equal to your maximum number of **[<img src='Game/ActionResources_c/Icons/LayOnHandsCharge.png' height='25' align='top' alt='Lay on Hands Charge' />Lay on Hands](<https://bg3.wiki/wiki/Lay_on_Hands_Charge>) Charges**.
+Your maximum number of **[<img src='Game/ActionResources_c/Icons/ChannelOath.png' height='25' align='top' alt='Channel Oath Charge' />Channel Oath](<https://bg3.wiki/wiki/Channel_Oath_Charge>) Charges** becomes equal to your maximum number of **[<img src='Game/ActionResources_c/Icons/LayOnHandsCharge.png' height='25' align='top' alt='Lay on Hands Charge' />Lay on Hands](<https://bg3.wiki/wiki/Lay_on_Hands_Charge>) Charges**. This will be 3, then 4 at Paladin level 4, then 5 at Paladin level 10.
+
+However, you will gain one fewer [<img src='Game/Tooltips/ico_spellSlotTT.png' height='25' align='top' alt='Spell Slot' />spell slot](<https://bg3.wiki/wiki/Spell_slot>) of each level.
 
 - 3 at Levels 1 - 3
 - 4 at Levels 4 - 9

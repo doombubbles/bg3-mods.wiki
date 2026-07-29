@@ -93,6 +93,9 @@ Available to: Fury Barbarians at Level 6; Arms Fighters at Level 7.
 - Once per [Long Rest](<https://bg3.wiki/wiki/Long_Rest>)
 - Become an unstoppable storm of destructive force. Until the end of your next turn, you are immune to movement-impairing and loss-of-control effects. You immediately [<img src='Game/ControllerUIIcons/skills_png/Action_Multiattack_WhirlwindAttack.png' height='25' align='top' alt='Whirlwind' />Whirlwind](<Warrior---Abilities#whirlwind>) once, and can repeatedly cast it again by spending [<img src='Game/ActionResources_c/Icons/ActionPoint.png' height='25' align='top' alt='Action Point' />Actions](<https://bg3.wiki/wiki/Action>), [<img src='Game/ActionResources_c/Icons/BonusActionPoint.png' height='25' align='top' alt='Bonus Action' />Bonus Actions](<https://bg3.wiki/wiki/Bonus_action>) or [<img src='Game/ActionResources_c/Icons/ReactionActionPoint.png' height='25' align='top' alt='Reaction' />Reactions](<https://bg3.wiki/wiki/Reaction_(resource)>). Bladestorm ends early if you take any other action.
 
+
+<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_HeartOfTheStorm_Lightning.png" height="40" align="left" alt="" />
+
 ### Storm Surge
 
 Available to: Mountain Thane Barbarians at Level 6.

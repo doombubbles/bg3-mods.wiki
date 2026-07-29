@@ -26,11 +26,25 @@ When you make an offhand attack, you can add your Ability Score Modifier to the 
 
 #### Warrior Abilities: 2 Known
 
-Choose 2 Warrior Abilities. Available options: [<img src='Game/ControllerUIIcons/skills_png/Action_SacrificeToLoviatar.png' height='25' align='top' alt='Bloodthirst' />Bloodthirst](<Warrior---Abilities#bloodthirst>), [<img src='Game/ControllerUIIcons/skills_png/Action_Barbarian_FrenziedStrike.png' height='25' align='top' alt='Raging Blow' />Raging Blow](<Warrior---Abilities#raging-blow>), [<img src='Game/ControllerUIIcons/skills_png/Action_Slash.png' height='25' align='top' alt='Wild Strike' />Wild Strike](<Warrior---Abilities#wild-strike>), [<img src='Game/ControllerUIIcons/skills_png/Action_DivineStrike_Physical_Melee.png' height='25' align='top' alt='Execute' />Execute](<Warrior---Abilities#execute>), [<img src='Game/ControllerUIIcons/skills_png/Action_Multiattack_WhirlwindAttack.png' height='25' align='top' alt='Whirlwind' />Whirlwind](<Warrior---Abilities#whirlwind>), [<img src='Game/ControllerUIIcons/skills_png/Action_Rush.png' height='25' align='top' alt='Charge' />Charge](<Warrior---Abilities#charge>), and [<img src='Game/ControllerUIIcons/skills_png/Action_Mag_GrandSlam.png' height='25' align='top' alt='Thunder Clap' />Thunder Clap](<Warrior---Abilities#thunder-clap>).
+Choose 2 Warrior Abilities from the options below.
+
+- [<img src='Game/ControllerUIIcons/skills_png/Action_SacrificeToLoviatar.png' height='25' align='top' alt='Bloodthirst' />Bloodthirst](<Warrior---Abilities#bloodthirst>)
+- [<img src='Game/ControllerUIIcons/skills_png/Action_Barbarian_FrenziedStrike.png' height='25' align='top' alt='Raging Blow' />Raging Blow](<Warrior---Abilities#raging-blow>)
+- [<img src='Game/ControllerUIIcons/skills_png/Action_Slash.png' height='25' align='top' alt='Wild Strike' />Wild Strike](<Warrior---Abilities#wild-strike>)
+- [<img src='Game/ControllerUIIcons/skills_png/Action_DivineStrike_Physical_Melee.png' height='25' align='top' alt='Execute' />Execute](<Warrior---Abilities#execute>)
+- [<img src='Game/ControllerUIIcons/skills_png/Action_Multiattack_WhirlwindAttack.png' height='25' align='top' alt='Whirlwind' />Whirlwind](<Warrior---Abilities#whirlwind>)
+- [<img src='Game/ControllerUIIcons/skills_png/Action_Rush.png' height='25' align='top' alt='Charge' />Charge](<Warrior---Abilities#charge>)
+- [<img src='Game/ControllerUIIcons/skills_png/Action_Mag_GrandSlam.png' height='25' align='top' alt='Thunder Clap' />Thunder Clap](<Warrior---Abilities#thunder-clap>)
 
 #### Talent: 1 Known
 
-Choose 1 Warrior Talent. Available options: [<img src='Game/ControllerUIIcons/skills_png/Action_Multiattack_WhirlwindAttack.png' height='25' align='top' alt='Meat Cleaver' />Meat Cleaver](<Warrior---Talents#meat-cleaver>), [<img src='Game/ControllerUIIcons/skills_png/Action_Rush.png' height='25' align='top' alt='Double Time' />Double Time](<Warrior---Talents#double-time>), [<img src='Game/ControllerUIIcons/skills_png/Action_DivineStrike_Physical_Melee.png' height='25' align='top' alt='Sudden Death' />Sudden Death](<Warrior---Talents#sudden-death>), [<img src='Game/ControllerUIIcons/skills_png/Action_SacrificeToLoviatar.png' height='25' align='top' alt='Fresh Meat' />Fresh Meat](<Warrior---Talents#fresh-meat>), and [<img src='Icons/Textures/Icons/Icons_Skills.DDS/Status_Bleeding.png' height='25' align='top' alt='Deep Wounds' />Deep Wounds](<Warrior---Talents#deep-wounds>).
+Choose 1 Warrior Talent from the options below.
+
+- [<img src='Game/ControllerUIIcons/skills_png/Action_Multiattack_WhirlwindAttack.png' height='25' align='top' alt='Meat Cleaver' />Meat Cleaver](<Warrior---Talents#meat-cleaver>)
+- [<img src='Game/ControllerUIIcons/skills_png/Action_Rush.png' height='25' align='top' alt='Double Time' />Double Time](<Warrior---Talents#double-time>)
+- [<img src='Game/ControllerUIIcons/skills_png/Action_DivineStrike_Physical_Melee.png' height='25' align='top' alt='Sudden Death' />Sudden Death](<Warrior---Talents#sudden-death>)
+- [<img src='Game/ControllerUIIcons/skills_png/Action_SacrificeToLoviatar.png' height='25' align='top' alt='Fresh Meat' />Fresh Meat](<Warrior---Talents#fresh-meat>)
+- [<img src='Icons/Textures/Icons/Icons_Skills.DDS/Status_Bleeding.png' height='25' align='top' alt='Deep Wounds' />Deep Wounds](<Warrior---Talents#deep-wounds>)
 
 ### Level 6
 
@@ -42,11 +56,18 @@ You can use Two-Weapon Fighting even if your weapons aren't <a href='https://bg3
 
 #### Warrior Abilities: 4 Known
 
-Choose 2 additional Warrior Abilities. [<img src='Game/ControllerUIIcons/skills_png/Action_AbsolutePower.png' height='25' align='top' alt='Storm Bolt' />Storm Bolt](<Warrior---Abilities#storm-bolt>) is added to the available options.
+Choose 2 additional Warrior Abilities. The following option is added to the available options:
+
+- [<img src='Game/ControllerUIIcons/skills_png/Action_AbsolutePower.png' height='25' align='top' alt='Storm Bolt' />Storm Bolt](<Warrior---Abilities#storm-bolt>)
 
 #### Talents: 2 Known
 
-Choose 1 additional Warrior Talent. Available options now also include [<img src='Game/ControllerUIIcons/skills_png/PassiveFeature_MindlessRage.png' height='25' align='top' alt='Anger Management' />Anger Management](<Warrior---Talents#anger-management>), [<img src='Game/ControllerUIIcons/skills_png/Action_Monster_Duergar_DuergarEnlarge.png' height='25' align='top' alt='Avatar' />Avatar](<Warrior---Talents#avatar>), [<img src='Game/ControllerUIIcons/skills_png/Action_Flurry.png' height='25' align='top' alt='Bladestorm' />Bladestorm](<Warrior---Talents#bladestorm>), and [<img src='Game/ControllerUIIcons/skills_png/Action_Mag_WrecklessWarCry.png' height='25' align='top' alt='Recklessness' />Recklessness](<Warrior---Talents#recklessness>).
+Choose 1 additional Warrior Talent. The following options are added to the available options:
+
+- [<img src='Game/ControllerUIIcons/skills_png/PassiveFeature_MindlessRage.png' height='25' align='top' alt='Anger Management' />Anger Management](<Warrior---Talents#anger-management>)
+- [<img src='Game/ControllerUIIcons/skills_png/Action_Monster_Duergar_DuergarEnlarge.png' height='25' align='top' alt='Avatar' />Avatar](<Warrior---Talents#avatar>)
+- [<img src='Game/ControllerUIIcons/skills_png/Action_Flurry.png' height='25' align='top' alt='Bladestorm' />Bladestorm](<Warrior---Talents#bladestorm>)
+- [<img src='Game/ControllerUIIcons/skills_png/Action_Mag_WrecklessWarCry.png' height='25' align='top' alt='Recklessness' />Recklessness](<Warrior---Talents#recklessness>)
 
 ### Level 10
 

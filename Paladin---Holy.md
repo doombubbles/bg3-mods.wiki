@@ -23,7 +23,9 @@ Choose to either get [<img src='Game/ControllerUIIcons/skills_png/Action_Paladin
 
 ### Holy Power
 
-Your maximum number of **[<img src='Game/ActionResources_c/Icons/ChannelOath.png' height='25' align='top' alt='Channel Oath Charge' />Channel Oath](<https://bg3.wiki/wiki/Channel_Oath_Charge>) Charges** becomes equal to your maximum number of **[<img src='Game/ActionResources_c/Icons/LayOnHandsCharge.png' height='25' align='top' alt='Lay on Hands Charge' />Lay on Hands](<https://bg3.wiki/wiki/Lay_on_Hands_Charge>) Charges**.
+Your maximum number of **[<img src='Game/ActionResources_c/Icons/ChannelOath.png' height='25' align='top' alt='Channel Oath Charge' />Channel Oath](<https://bg3.wiki/wiki/Channel_Oath_Charge>) Charges** becomes equal to your maximum number of **[<img src='Game/ActionResources_c/Icons/LayOnHandsCharge.png' height='25' align='top' alt='Lay on Hands Charge' />Lay on Hands](<https://bg3.wiki/wiki/Lay_on_Hands_Charge>) Charges**. This will be 3, then 4 at Paladin level 4, then 5 at Paladin level 10.
+
+However, you will gain one fewer [<img src='Game/Tooltips/ico_spellSlotTT.png' height='25' align='top' alt='Spell Slot' />spell slot](<https://bg3.wiki/wiki/Spell_slot>) of each level.
   
 ## Level 3
 
@@ -45,7 +47,7 @@ You learn 4 new Oath Spells that are always prepared. They can come from the lis
 
 ### Infusion of Light
 
-Spend 1 **[<img src='Game/ActionResources_c/Icons/LayOnHandsCharge.png' height='25' align='top' alt='Lay on Hands Charge' />Lay on Hands](<https://bg3.wiki/wiki/Lay_on_Hands_Charge>) Charge** to make your next **[<img src='Game/ActionResources_c/Icons/ChannelOath.png' height='25' align='top' alt='Channel Oath Charge' />Channel Oath](<https://bg3.wiki/wiki/Channel_Oath_Charge>)** ability that can restore hit points have maximized healing and damage.
+Spend **[<img src='Game/ActionResources_c/Icons/LayOnHandsCharge.png' height='25' align='top' alt='Lay on Hands Charge' />Lay on Hands](<https://bg3.wiki/wiki/Lay_on_Hands_Charge>) Charges** to make your next spell that can restore hit points have maximized dice results.
 
 
 ## Level 9

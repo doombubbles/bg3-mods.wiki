@@ -181,8 +181,8 @@ The Death Knight subclasses are:
 
 **Hit pints**
 
-- At level 1: 10 + [<img src='Game/AbilityIcons/constitution.png' height='25' align='top' alt='Constitution' />CON](<https://bg3.wiki/wiki/Constitution>) Modifier
-- On level up: 6 + [<img src='Game/AbilityIcons/constitution.png' height='25' align='top' alt='Constitution' />CON](<https://bg3.wiki/wiki/Constitution>) Modifier
+- At level 1: 10 + [<img src='Game/AbilityIcons/constitution.png' height='25' align='top' alt='Constitution Modifier' />CON](<https://bg3.wiki/wiki/Constitution>) Modifier
+- On level up: 6 + [<img src='Game/AbilityIcons/constitution.png' height='25' align='top' alt='Constitution Modifier' />CON](<https://bg3.wiki/wiki/Constitution>) Modifier
 
 **Key abilities**
 
@@ -222,6 +222,12 @@ The Death Knight subclasses are:
 - Instead of spell slots, Death Knights use [<img src='images/ActionResources_c/Icons/Resources/BloodRune.png' height='25' align='top' alt='Blood Rune' />Blood Rune](<Death-Knight#rune-casting>), [<img src='images/ActionResources_c/Icons/Resources/FrostRune.png' height='25' align='top' alt='Frost Rune' />Frost Rune](<Death-Knight#rune-casting>), and [<img src='images/ActionResources_c/Icons/Resources/UnholyRune.png' height='25' align='top' alt='Unholy Rune' />Unholy Rune](<Death-Knight#rune-casting>) to cast rune "spells"[*](# "Like Way of the Four Elements 'spells', these do not have the `IsSpell` tag and are instead considered Class Actions.").
 - Death Knights have a limited number of Runes, but regain them by taking a [Short Rest](<https://bg3.wiki/wiki/Short_Rest>) or [Long Rest](<https://bg3.wiki/wiki/Long_Rest>).
 - Death Knights learn higher level spells than other Martial/Caster hybrids, but they can't use them as often.
+
+<img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_RuneDie.png" height="40" align="left" alt="" />
+
+#### Rune Die
+
+Many Rune Spells will scale the die they use. Starts out as a d4, increasing to a d6 at Death Knight Level 4, then to a d8 at Death Knight Level 7, then a d10 at Death Knight Level 10.
 
 ## Level Information
 
