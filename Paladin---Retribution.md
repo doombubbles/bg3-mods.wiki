@@ -35,7 +35,7 @@ However, you will gain one fewer [<img src='Game/Tooltips/ico_spellSlotTT.png' h
 
 ### Level 1 Oath Spells
 
-You learn 4 new Oath Spells that are always prepared. They can come from the list of [Paladin Channel Oath Abilities](<Paladin---Abilities>) or the two traditional spells below
+You learn 4 new Oath Spells that are always prepared. They can come from the list of [Paladin Channel Oath Abilities](<Paladin---Abilities>) or the two traditional spells below. From Level 4 onward, you can also replace one of your Oath Spells each level.
 - [<img src='Game/ControllerUIIcons/skills_png/Spell_Evocation_DivineFavor.png' height='25' align='top' alt='Divine Favour' />Divine Favour](<https://bg3.wiki/wiki/Divine_Favour>)
 - [<img src='Game/ControllerUIIcons/skills_png/Spell_Shield.png' height='25' align='top' alt='Shield' />Shield](<https://bg3.wiki/wiki/Shield_(spell)>)
 
@@ -57,7 +57,7 @@ You learn 2 new Oath Spells that are always prepared. They can come from the lis
 
 ### Aura of Retribution
 
-If one of your allies within 9m dies or falls unconscious, you gain 5 turns of **[<img src='images/ControllerIcons/skills_png/Action_Paladin_AvengingWrath.png' height='25' align='top' alt='Avenging Wrath' />Avenging Wrath](<Paladin---Abilities#avenging-wrath>)**.
+Unlocks an aura that you activate. While it's active: If one of your allies within 9m dies or falls unconscious, you gain 5 turns of **[<img src='images/ControllerIcons/skills_png/Action_Paladin_AvengingWrath.png' height='25' align='top' alt='Avenging Wrath' />Avenging Wrath](<Paladin---Abilities#avenging-wrath>)**.
 
 
 <img src="Game/ControllerUIIcons/skills_png/Action_DivineIntervention_Attack.png" height="40" align="left" alt="" />

@@ -3,7 +3,7 @@
 
 ## New Subraces
 
-[<img align="right" alt="Holy Class Icon" height="150" src="images/CC/icons_races/Elf_BloodElf.png" />](Blood-Elf)
+[<img align="right" alt="Blood Elf Race Icon" height="150" src="images/CC/icons_races/Elf_BloodElf.png" />](Blood-Elf)
 
 ### [Blood Elf](<Blood-Elf>)
 
@@ -13,6 +13,16 @@ Blood Elf is a new a subrace for Elves and Half Elves.
 
 
 
+## New Favoured Enemies
+
+<img align="right" alt="Demon Hunter Icon" height="100" src="images/ControllerIcons/skills_png/PassiveFeature_FavoredEnemy_DemonHunter.png" />
+
+### Demon Hunter
+
+A new <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Favoured+Enemy'>Favoured Enemy</a> option for [Ranger](<https://bg3.wiki/wiki/Ranger>).
+
+> You have sacrificed everything in your war against legions of demons for what feels like 10,000 years. You gain [Proficiency](<https://bg3.wiki/wiki/Proficiency>) in Perception and you can see through darkness, both magical and non-magical.
+
 ## New Subclasses
 
 
@@ -20,7 +30,7 @@ Blood Elf is a new a subrace for Elves and Half Elves.
 
 ### [Fury Barbarian](<Barbarian---Fury>)
 
-**Fury** is a modded Subclass of [Barbarian](<https://bg3.wiki/wiki/Barbarian>) that foregoes the defensive bonuses of [Rage](<https://bg3.wiki/wiki/Rage>) to instead gain more [<img src='Game/ActionResources_c/Icons/Rage.png' height='25' align='top' alt='Rage Charge' />Rage Charges](<https://bg3.wiki/wiki/Rage_Charge>) and new attacks to spend them on. Synergizes heavily with dual wielding.
+**Fury** is a modded Subclass of [Barbarian](<https://bg3.wiki/wiki/Barbarian>) that learns Warrior Abilities and enters its [Rage](<https://bg3.wiki/wiki/Rage>) with a Rampage attack. Synergizes heavily with dual wielding.
 
 > "You are a furious berserker wielding a weapon in each hand, unleashing a flurry of attacks to carve your opponents to pieces."
 
@@ -42,9 +52,16 @@ Blood Elf is a new a subrace for Elves and Half Elves.
 
 ### [Arms Fighter](<Fighter---Arms>)
 
-**Arms** is a modded Subclass of [Fighter](<https://bg3.wiki/wiki/Fighter>) that learns a broad selection of powerful weapon techniques, each with its own Short Rest cooldown.
+**Arms** is a modded Subclass of [Fighter](<https://bg3.wiki/wiki/Fighter>) that learns a broad selection of powerful weapon techniques, most with their own Short Rest cooldown.
 
 > "You are a seasoned veteran, using your might and a variety of overpowering attacks to strike your opponents down."
+
+
+### [Protection Fighter](<Fighter---Protection>)
+
+**Protection** is a modded Subclass of [Fighter](<https://bg3.wiki/wiki/Fighter>) that learns Warrior Abilities shared with the other Warrior subclasses.
+
+> "You are an unyielding bulwark, holding the line against any foe so that your allies can fight on."
 
 
 ---

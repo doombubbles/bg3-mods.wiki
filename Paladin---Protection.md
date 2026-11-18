@@ -31,13 +31,15 @@ However, you will gain one fewer [<img src='Game/Tooltips/ico_spellSlotTT.png' h
 
 ### Level 1 Oath Spells
 
-You learn 4 new Oath Spells that are always prepared. They can come from the list of [Paladin Channel Oath Abilities](<Paladin---Abilities>) or the two traditional spells below
+You learn 4 new Oath Spells that are always prepared. They can come from the list of [Paladin Channel Oath Abilities](<Paladin---Abilities>) or the two traditional spells below. From Level 4 onward, you can also replace one of your Oath Spells each level.
 - [<img src='Game/ControllerUIIcons/skills_png/Spell_Abjuration_ProtectionFromEvilAndGood_2.png' height='25' align='top' alt='Protection from Evil and Good' />Protection from Evil and Good](<https://bg3.wiki/wiki/Protection_from_Evil_and_Good>)
 - [<img src='Game/ControllerUIIcons/skills_png/Spell_Abjuration_ShieldOfFaith.png' height='25' align='top' alt='Shield of Faith' />Shield of Faith](<https://bg3.wiki/wiki/Shield_of_Faith>)
 
 ## Level 5
 
 ### Level 2 Oath Spells
+
+You learn 2 new Oath Spells that are always prepared. They can come from the list of [Paladin Channel Oath Abilities](<Paladin---Abilities>) or the two traditional spells below
 - [<img src='Game/ControllerUIIcons/skills_png/Spell_Abjuration_ProtectionFromPoison.png' height='25' align='top' alt='Protection from Poison' />Protection from Poison](<https://bg3.wiki/wiki/Protection_from_Poison>)
 - [<img src='Game/ControllerUIIcons/skills_png/Spell_Abjuration_WardingBond.png' height='25' align='top' alt='Warding Bond' />Warding Bond](<https://bg3.wiki/wiki/Warding_Bond>)
 
@@ -53,8 +55,10 @@ You restore 1 **[<img src='Game/ActionResources_c/Icons/ChannelOath.png' height=
 ## Level 9
 
 ### Level 3 Oath Spells
+
+You learn 2 new Oath Spells that are always prepared. They can come from the list of [Paladin Channel Oath Abilities](<Paladin---Abilities>) or the two traditional spells below
 - [<img src='Game/ControllerUIIcons/skills_png/Spell_Abjuration_ProtectionFromEnergy.png' height='25' align='top' alt='Protection from Energy' />Protection from Energy](<https://bg3.wiki/wiki/Protection_from_Energy>)
-- [<img src='Game/ControllerUIIcons/skills_png/Spell_Abjuration_BeaconOfHope.png' height='25' align='top' alt='Beacon of Hope' />Beacon of Hope](<https://bg3.wiki/wiki/Beacon_of_Hope>)
+- <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Aura+of+Vitality'>Aura of Vitality</a>
 
 
 ## Level 11

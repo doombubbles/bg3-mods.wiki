@@ -31,13 +31,15 @@ However, you will gain one fewer [<img src='Game/Tooltips/ico_spellSlotTT.png' h
 
 ### Level 1 Oath Spells
 
-You learn 4 new Oath Spells that are always prepared. They can come from the list of [Paladin Channel Oath Abilities](<Paladin---Abilities>) or the two traditional spells below
+You learn 4 new Oath Spells that are always prepared. They can come from the list of [Paladin Channel Oath Abilities](<Paladin---Abilities>) or the two traditional spells below. From Level 4 onward, you can also replace one of your Oath Spells each level.
 - [<img src='Game/ControllerUIIcons/skills_png/Spell_Enchantment_Heroism.png' height='25' align='top' alt='Heroism' />Heroism](<https://bg3.wiki/wiki/Heroism>)
 - [<img src='Game/ControllerUIIcons/skills_png/Spell_Evocation_HealingWord.png' height='25' align='top' alt='Healing Word' />Healing Word](<https://bg3.wiki/wiki/Healing_Word>)
 
 ## Level 5
 
 ### Level 2 Oath Spells
+
+You learn 2 new Oath Spells that are always prepared. They can come from the list of [Paladin Channel Oath Abilities](<Paladin---Abilities>) or the two traditional spells below
 - [<img src='Game/ControllerUIIcons/skills_png/Spell_Evocation_PrayerOfHealing.png' height='25' align='top' alt='Prayer of Healing' />Prayer of Healing](<https://bg3.wiki/wiki/Prayer_of_Healing>)
 - [<img src='Game/ControllerUIIcons/skills_png/Spell_Transmutation_EnhanceAbility.png' height='25' align='top' alt='Enhance Ability' />Enhance Ability](<https://bg3.wiki/wiki/Enhance_Ability>)
 
@@ -53,6 +55,8 @@ Spend **[<img src='Game/ActionResources_c/Icons/LayOnHandsCharge.png' height='25
 ## Level 9
 
 ### Level 3 Oath Spells
+
+You learn 2 new Oath Spells that are always prepared. They can come from the list of [Paladin Channel Oath Abilities](<Paladin---Abilities>) or the two traditional spells below
 - [<img src='Game/ControllerUIIcons/skills_png/Spell_Evocation_MassHealingWord.png' height='25' align='top' alt='Mass Healing Word' />Mass Healing Word](<https://bg3.wiki/wiki/Mass_Healing_Word>)
 - [<img src='Game/ControllerUIIcons/skills_png/Spell_Abjuration_BeaconOfHope.png' height='25' align='top' alt='Beacon of Hope' />Beacon of Hope](<https://bg3.wiki/wiki/Beacon_of_Hope>)
 

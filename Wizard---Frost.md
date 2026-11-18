@@ -15,6 +15,10 @@
 
 When using a Cold spell against a creatue that is [<img src='Icons/Textures/Icons/Icons_Skills.DDS/Status_Frozen.png' height='25' align='top' alt='Frozen' />Frozen](<https://bg3.wiki/wiki/Frozen_(Condition)>) or [<img src='Icons/Textures/Icons/Icons_Skills.DDS/Status_Prone.png' height='25' align='top' alt='Prone' />Prone](<https://bg3.wiki/wiki/Prone_(Condition)>) from an Ice Surface, your [attack](<https://bg3.wiki/wiki/Attack_roll>) has **[<img src='Game/Shared/ico_advantage.png' height='25' align='top' alt='Advantage' />Advantage](<https://bg3.wiki/wiki/Advantage>)** and the number you need to [roll](<https://bg3.wiki/wiki/Attack_roll>) a **[Critical Hit](<https://bg3.wiki/wiki/Critical_hit>)** is reduced by 5. This effect can stack.
 
+#### Armor of Agathys
+
+You learn [<img src='Game/ControllerUIIcons/skills_png/Spell_Abjuration_ArmorOfAgathys.png' height='25' align='top' alt='Armour of Agathys' />Armour of Agathys](<https://bg3.wiki/wiki/Armour_of_Agathys>).
+
 ### Level 6
 
 <img src="Game/ControllerUIIcons/skills_png/PassiveFeature_DraconicAncestry_White.png" height="40" align="left" alt="" />

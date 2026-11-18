@@ -50,7 +50,7 @@ Dealing [<img src='Game/Shared_c/c_damage_icons/c_ico_dmg_fire.png' height='25' 
 
 ### Level 10
 
-You learn [<img src='Game/ControllerUIIcons/skills_png/Spell_Evocation_FlameStrike.png' height='25' align='top' alt='Flame Strike' />Flame Strike](<https://bg3.wiki/wiki/Flamestrike>) as an Always Prepared spell
+You learn [<img src='Game/ControllerUIIcons/skills_png/Spell_Evocation_FlameStrike.png' height='25' align='top' alt='Flame Strike' />Flame Strike](<https://bg3.wiki/wiki/Flamestrike>)
 
 
 <img src="Game/ControllerUIIcons/skills_png/Action_Monster_ElementalFire_SmoulderingTouch.png" height="40" align="left" alt="" />
@@ -64,7 +64,7 @@ Once per **[Short Rest](<https://bg3.wiki/wiki/Short_Rest>)**, attacking a creat
 
 #### Cauterize
 
-Once per [Long Rest](<https://bg3.wiki/wiki/Long_Rest>), if you drop to 0 [<img src='Game/Shared/ico_healing.png' height='25' align='top' alt='Hit Points' />hit point](<https://bg3.wiki/wiki/Hit_points>), you regain 1 hit point instead of being [<img src='Icons/Textures/Icons/Icons_Skills.DDS/Status_Downed.png' height='25' align='top' alt='Downed' />Downed](<https://bg3.wiki/wiki/Downed_(Condition)>) and gain [Dash](<https://bg3.wiki/wiki/Dash>).
+Once per [Long Rest](<https://bg3.wiki/wiki/Long_Rest>), if you drop to 0 [<img src='Game/Shared/ico_healing.png' height='25' align='top' alt='Hit Points' />hit point](<https://bg3.wiki/wiki/Hit_points>), you regain hit points equal to your Wizard level instead of being [<img src='Icons/Textures/Icons/Icons_Skills.DDS/Status_Downed.png' height='25' align='top' alt='Downed' />Downed](<https://bg3.wiki/wiki/Downed_(Condition)>) and gain [Dash](<https://bg3.wiki/wiki/Dash>).
 
 
 ### Level 11

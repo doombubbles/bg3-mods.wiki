@@ -9,6 +9,8 @@
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Gold+Wyrmling+Staff'>Gold Wyrmling Staff</a>** - Provided <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Firebolt'>Firebolt</a> is now a once per combat bonus action
 
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Rain+Dancer'>Rain Dancer</a>** - 
+
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Incandescent+Staff'>Incandescent Staff</a>** - Provided Firebolt is now a once per combat bonus action
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Quickspell+Gloves'>Quickspell Gloves</a>** - Effect now usable once per combat instead of Short Rest
@@ -18,6 +20,8 @@
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Club+of+Hill+Giant+Strength'>Club of Hill Giant Strength</a>** - Now properly sets Strength to 21 instead of 19
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Ring+of+Self+Immolation'>Ring of Self Immolation</a>** - Deals 1 damage instead of 1d4 and usable per combat instead of per short rest
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Blooded+Greataxe'>Blooded Greataxe</a>** - Damage bonus is now 1d6
 
 <!-- **Blooded Greataxe, Helmet of Grit, Cap of Wrath** - Trigger based on being less than full health, not less than 50% -->
 
@@ -47,7 +51,7 @@
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Obsidian+Laced+Robe'>Obsidian Laced Robe</a>** - Now has the additional effect Obsidian Armour: You have +1 to Armour Class and Saving Throws as long as you've had <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Heat'>Heat</a> within the past turn
 
-**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Thermodynamo+Axe'>Thermodynamaxe</a>** - Is now permanently dipped in Fire, and passive changed slightly to "Whenever you deal damage with a melee weapon attack, you gain 2 turns of Heat."
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Thermodynamo+Axe'>Thermodynamaxe</a>** - Is now permanently dipped in Fire and +2 enchanted
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Shar%27s+Aegis'>Shar&#39;s Aegis</a>** - Usable per Short Rest
 
@@ -73,7 +77,7 @@
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Speedy+Lightfeet'>The Speedy Lightfeet</a>** - No longer Medium armor, and now work for any movement speed buffing status being applied and not just Dash
 
-**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Spellthief'>Spellthief</a>** - No longer limited to once per short rest
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Spellthief'>Spellthief</a>** - Now +1 enchanted, and Arcane Vehemence no longer limited to once per short rest
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Blast+Pendant'>The Blast Pendant</a>** - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Lightning+Blast'>Lightning Blast</a> cooldown is now once per combat, and deals damage for 2x the duration
 
@@ -97,7 +101,25 @@
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Duke+Ravengard%27s+Longsword'>Duke Ravenguard&#39;s Longsword</a>** - Temporary hit point passive now correctly uses your own Charisma Modifier
 
-**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Tenacity'>Tenacity</a>** - Now actually counts as the weapon itself doing damage for purposes of other synergies
+<!-- **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Tenacity'>Tenacity</a>** - Now actually counts as the weapon itself doing damage for purposes of other synergies -->
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Dragon%27s+Grasp'>Dragon&#39;s Grasp</a> and <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Firestoker'>Firestoker</a>** - Now +1 enchanted, bonus damage to [<img src='Icons/Textures/Icons/Icons_Skills.DDS/Status_Burning.png' height='25' align='top' alt='Burning' />Burning](<https://bg3.wiki/wiki/Burning_(Condition)>) targets is 1d6 instead of 1d4
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Correlon%27s+Grace'>Correlon&#39;s Grace</a>** - You can now still use <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Unarmed+Strike'>Unarmed Strike</a> while the weapon is equipped
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Katana'>Katana</a>** - If you have the [Martial Arts](<https://bg3.wiki/wiki/Martial_Arts>) passive, you are also [Proficient](<https://bg3.wiki/wiki/Proficiency>) with this weapon. It can also be used in place of [Unarmed Strikes](<https://bg3.wiki/wiki/Unarmed_Strike>) for your [Flurry of Blows](<https://bg3.wiki/wiki/Flurry_of_Blows>) abilities.
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Rain+Dancer'>Rain Dancer</a>** - Now +1 enchanted, the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Create+Water'>Create Water</a> spell it grants is a [<img src='Game/ActionResources_c/Icons/BonusActionPoint.png' height='25' align='top' alt='Bonus Action' />Bonus Action](<https://bg3.wiki/wiki/Bonus_action>), and also gives the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Watery+Guidance'>Watery Guidance</a> passive.
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Slippery+Chain+Shirt'>Slippery Chain Shirt</a>** - Base Armour Class increased to 14 and now grants [Superior Material](<https://bg3.wiki/wiki/Superior_Material>). Both the caster and recipient benefit from [Disengage](<https://bg3.wiki/wiki/Disengage>).
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Oak+Father%27s+Embrace'>The Oak Father&#39;s Embrace</a>** - Base Armour Class increased to 14 and now grants [Balance](<https://bg3.wiki/wiki/Balance>). Deal an extra 1d6 [<img src='Game/Shared_c/c_damage_icons/c_ico_dmg_radiant.png' height='25' align='top' alt='Radiant Damage' />Radiant](<https://bg3.wiki/wiki/Radiant>) damage against Undead.
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Hunter%27s+Dagger'>Hunter&#39;s Dagger</a>** - The duration of <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Ruptured'>Ruptured</a> can now be stacked past 3. Rupture changed to deal damage equal to its remaining duration rather than 1d4
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Monster+Slayer%27s+Glaive'>Monster Slayer&#39;s Glaive</a>** - Bonus increased from 1d4 to 1d6, and description clarified to explain it affects both attack and damage rolls.
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Sword+of+Lifestealing'>Sword of Lifestealing</a>** - Damage and temp hp on crit increased from 10 to 15
 
 ## <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Phalar+Aluve'>Phalar Aluve</a>
 

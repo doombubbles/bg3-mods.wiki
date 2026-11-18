@@ -78,6 +78,16 @@ You gain additional spells from your domain. They are Always Prepared.
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Phantasmal+Killer'>Phantasmal Killer</a>
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Evard%27s+Black+Tentacles'>Evard&#39;s Black Tentacles</a>
 
+### Level 8
+
+#### Potent Spellcasting
+
+You gain <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Potent+Spellcasting'>Potent Spellcasting</a>.
+
+#### Divine Strike
+
+You gain the Death Domain's <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Divine+Strike'>Divine Strike</a> as an Always Prepared action.
+
 ### Level 9
 
 #### Domain Spells
