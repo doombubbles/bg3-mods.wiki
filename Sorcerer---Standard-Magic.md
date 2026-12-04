@@ -86,6 +86,16 @@ Choose from the following spells as you gain Sorcerer levels. Saving Throws agai
 - Lasts until the start of your next turn
 - When you are about to be hit by an enemy, increase your [<img src='Game/Tooltips/ico_AC.png' height='25' align='top' alt='Armour Class' />Armour Class](<https://bg3.wiki/wiki/Armour_Class>) by 5. You take no damage from [Magic Missile](<https://bg3.wiki/wiki/Magic_Missile>).
 
+<img src="Game/ControllerUIIcons/skills_png/Action_WildMagic_Heal.png" height="40" align="left" alt="" />
+
+### Standard Magic: Heal
+
+- Available at Level 3
+- Costs 1 [<img src='Game/ActionResources_c/Icons/BonusActionPoint.png' height='25' align='top' alt='Bonus Action' />Bonus Action](<https://bg3.wiki/wiki/Bonus_action>) and 2 [<img src='Game/ActionResources_c/Icons/SorceryPoint.png' height='25' align='top' alt='Sorcery Point' />Sorcery Points](<https://bg3.wiki/wiki/Sorcery_Point>)
+- Self, 5-turn duration
+- Gain a healing aura. When you cast a non-cantrip spell, heal all non-hostile creatures within 3m for 1d4 hit points per [<img src='Game/Tooltips/ico_spellSlotTT.png' height='25' align='top' alt='Spell Slot' />spell level](<https://bg3.wiki/wiki/Spell_slot>).
+- Nearby living, non-hostile creatures gain an In Range indicator that disappears when they leave the aura or the spell ends.
+
 <img src="Game/ControllerUIIcons/skills_png/Action_WildMagic_Burning.png" height="40" align="left" alt="" />
 
 ### Standard Magic: Burning
@@ -150,15 +160,6 @@ Enlarge a creature. Its weapon and unarmed attacks deal an additional 1d4 damage
 #### Reduce
 
 Make a creature smaller. Its weapons deal 1d4 less damage. It has **[<img src='Game/Shared/ico_disadvantage.png' height='25' align='top' alt='Disadvantage' />Disadvantage](<https://bg3.wiki/wiki/Disadvantage>)** on **[<img src='Game/AbilityIcons/strength.png' height='25' align='top' alt='Strength' />Strength](<https://bg3.wiki/wiki/Strength>)** [Checks](<https://bg3.wiki/wiki/Ability_Check>) and [Saving Throws](<https://bg3.wiki/wiki/Saving_throw>).
-
-<img src="Game/ControllerUIIcons/skills_png/Action_WildMagic_Heal.png" height="40" align="left" alt="" />
-
-### Standard Magic: Heal
-
-- Available at Level 5
-- Costs 1 [<img src='Game/ActionResources_c/Icons/BonusActionPoint.png' height='25' align='top' alt='Bonus Action' />Bonus Action](<https://bg3.wiki/wiki/Bonus_action>) and 3 [<img src='Game/ActionResources_c/Icons/SorceryPoint.png' height='25' align='top' alt='Sorcery Point' />Sorcery Points](<https://bg3.wiki/wiki/Sorcery_Point>)
-- Self, 5-turn duration
-- Gain a healing aura. When you cast a non-cantrip spell, heal all non-hostile creatures within 3m for 1d4 hit points per [<img src='Game/Tooltips/ico_spellSlotTT.png' height='25' align='top' alt='Spell Slot' />spell level](<https://bg3.wiki/wiki/Spell_slot>).
 
 <img src="Game/ControllerUIIcons/skills_png/Action_WildMagic_Enchant.png" height="40" align="left" alt="" />
 

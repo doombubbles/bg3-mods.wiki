@@ -121,6 +121,30 @@
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Sword+of+Lifestealing'>Sword of Lifestealing</a>** - Damage and temp hp on crit increased from 10 to 15
 
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Amulet+of+Lost+Voices'>The Amulet of Lost Voices</a>** - Also grants the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Toll+the+Dead'>Toll the Dead</a> cantrip.
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Nature%27s+Snare'>Nature&#39;s Snare</a>** - Fly Trap passive now applies to spell damage too, and properly synergizes with effects like <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Sharpened+Snare+Cuirass'>Sharpened Snare Cuirass</a>
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Poisoner%27s+Robe'>Poisoner&#39;s Robe</a>** - Now applies to all Poison damage dealt, not just from spells
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Derivation+Cloak'>Derivation Cloak</a>** - Healing increased from 1d4 to 1d6, and also now correctly applies to the Poisoned condition from <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Basic+Poison'>Basic Poison</a>
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Poisoner%27s+Ring'>Poisoner&#39;s Ring</a>** - Added a new toggled passive to replace it's default <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Virulent+Venom'>Virulent Venom</a> with an alternate passive effect: ""
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Staff+of+Crones'>Staff of Crones</a>** - Now grants <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Arcane+Enchantment+%2B1'>Arcane Enchantment +1</a>, and has a new toggled passive to replace its default <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Ray+of+Sickness'>Ray of Sickness</a> with a "Rays of Sickness" cantrip (1d8 damage, 1/2/3 targets)
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Gloves+of+Hail+of+Thorns'>Gloves of Hail of Thorns</a>** - Also makes <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Hail+of+Thorns'>Hail of Thorns</a> no longer cost a Bonus Action, and enemies have Disadvantage on its Saving Throw
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Ever-Seeing+Eye'>The Ever-Seeing Eye</a>** - Creatures you protect with <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Protection+from+Evil+and+Good'>Protection from Evil and Good</a> are also Immune to Blinded, Surprised, and Sleeping for its duration
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Circlet+of+Blasting'>Circlet of Blasting</a>** - Also makes <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Scorching+Ray'>Scorching Ray</a> shoot an additional ray
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Melf%27s+First+Staff'>Melf&#39;s First Staff</a>** - Also makes <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Melf%27s+Acid+Arrow'>Melf&#39;s Acid Arrow</a> apply its delayed damage for 2 turns on a hit, or 1 on a miss
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Ring+of+Colour+Spray'>Ring of Colour Spray</a>** - Also casts <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=False+Life'>False Life</a> of the same spell level whenever you cast <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Colour+Spray'>Colour Spray</a>
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Komira%27s+Locket'>Komira&#39;s Locket</a>** - Its <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Dancing+Lights'>Dancing Lights</a> now makes creatures nearby take 1d4/2d4/3d4 Radiant damage (CON save) each turn like <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Moonbeam'>Moonbeam</a>
+
 ## <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Phalar+Aluve'>Phalar Aluve</a>
 
 - Added new "Screech" option
