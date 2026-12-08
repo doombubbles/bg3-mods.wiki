@@ -72,6 +72,8 @@
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Blooded+Greataxe'>Blooded Greataxe</a>** - Damage bonus is now 1d6
 
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Xyanyde'>Xyanyde</a>** - Faerie Fire on miss is no longer once per Short Rest, and the wielder can now cast <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Soul+Branding'>Soul Branding</a>
+
 <!-- **Blooded Greataxe, Helmet of Grit, Cap of Wrath** - Trigger based on being less than full health, not less than 50% -->
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Hunter%27s+Dagger'>Hunter&#39;s Dagger</a>** - The duration of <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Ruptured'>Ruptured</a> can now be stacked past 3. Rupture changed to deal damage equal to its remaining duration rather than 1d4
@@ -79,6 +81,10 @@
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Monster+Slayer%27s+Glaive'>Monster Slayer&#39;s Glaive</a>** - Bonus increased from 1d4 to 1d6, and description clarified to explain it affects both attack and damage rolls.
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Beastmaster%27s+Chain'>Beastmaster&#39;s Chain</a>** - Also gives you +1d4 to Attack Rolls while within 9m of a friendly beast, and beasts you control (summoned or Dominated) get the bonus too. Its <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Animal+Friendship'>Animal Friendship</a> is now also once per Short Rest
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Linebreaker+Boots'>Linebreaker Boots</a>** - Now work for any movement speed buffing status being applied and not just Dash
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Faithbreaker'>Faithbreaker</a>** - Deals +1d4 Force damage if the wielder bears the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Absolute%27s+Brand'>Absolute&#39;s Brand</a>
 
 ### Underdark
 
