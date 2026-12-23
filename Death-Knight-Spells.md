@@ -330,7 +330,7 @@
 - Cast <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Hunger+of+Hadar'>Hunger of Hadar</a> as a 3rd level "spell"
 
 
-<img src="images/ControllerIcons/skills_png/Spell_Conjuration_SpiritGuardians_Necrotic.png" height="40" align="left" alt="" />
+<img src="images/Tooltips/Icons/Spell_Conjuration_SpiritGuardians_Necrotic.png" height="40" align="left" alt="" />
 
 #### Unholy Aura
 - Costs 1 [<img src="Game/ActionResources_c/Icons/ActionPoint.png" height="25" align="top" alt="Action Point" />Action](<https://bg3.wiki/wiki/Action>), 3 [<img src="images/ActionResources_c/Icons/Resources/UnholyRune.png" height="25" align="top" alt="Unholy Rune" />Unholy Runes](<Death-Knight#rune-casting>)

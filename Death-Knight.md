@@ -30,11 +30,10 @@ The Death Knight subclasses are:
 <table>
   <tbody>
     <tr>
-      <th colspan="42"><div align="center">Death Knight Class Progression</div></th>
+      <th colspan="7"><div align="center">Death Knight Class Progression</div></th>
     </tr>
     <tr>
       <th><div align="center">Level</div></th>
-      <th><div align="center">Proficiency<br/>Bonus</div></th>
       <th><div align="center">Features</div></th>
       <th><div align="center">Spells<br/>Known</div></th>
       <th><div align="center">1st<br/>Rune</div></th>
@@ -44,7 +43,6 @@ The Death Knight subclasses are:
     </tr>
     <tr>
       <td><a href='#level-1'>1st</a></td>
-      <td rowspan="4"><div align="center">+2</div></td>
       <td>
         <a href='#rune-casting'>Rune Casting</a>,
         <a href='#level-1'>Lichborne</a>
@@ -90,7 +88,6 @@ The Death Knight subclasses are:
     </tr>
     <tr>
       <td><a href='#level-5'>5th</a></td>
-      <td rowspan="4"><div align="center">+3</div></td>
       <td>
         <a href='https://bg3.wiki/wiki/Extra_Attack'><img src="Game/ControllerUIIcons/skills_png/PassiveFeature_ExtraAttack.png" height="25" align="top" alt="Extra Attack" />Extra Attack</a>
       </td>
@@ -132,7 +129,6 @@ The Death Knight subclasses are:
     </tr>
     <tr>
       <td><a href='#level-9'>9th</a></td>
-      <td rowspan="4"><div align="center">+4</div></td>
       <td>
         <a href='#will-of-the-necropolis'><img src="images/ControllerIcons/skills_png/PassiveFeature_DeathKnight_WillOfTheNecropolis.png" height="25" align="top" alt="Will of the Necropolis" />Will of the Necropolis</a>
       </td>
@@ -174,8 +170,6 @@ The Death Knight subclasses are:
     </tr>
   </tbody>
 </table>
-
-**Note**: <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Proficiency+bonus'>Proficiency bonus</a> is based on <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=character+level'>character level</a>, not class level. It's included in the table for convenience.
 
 ## Class Information
 
@@ -589,7 +583,7 @@ These enchantments also increase the power of applied Runes.
                 <a href='Death-Knight-Spells#raise-ally'><img src="images/ControllerIcons/skills_png/Action_DeathKnight_RaiseAlly.png" height="25" align="top" alt="Raise Ally" />Raise Ally</a>
               </li>
               <li>
-                <a href='Death-Knight-Spells#unholy-aura'><img src="images/ControllerIcons/skills_png/Spell_Conjuration_SpiritGuardians_Necrotic.png" height="25" align="top" alt="Unholy Aura" />Unholy Aura</a>
+                <a href='Death-Knight-Spells#unholy-aura'><img src="images/Tooltips/Icons/Spell_Conjuration_SpiritGuardians_Necrotic.png" height="25" align="top" alt="Unholy Aura" />Unholy Aura</a>
               </li>
               <li>
                 <a href='Death-Knight-Spells#raise-dead'><img src="Game/ControllerUIIcons/skills_png/Spell_Necromancy_AnimateDead_Skeleton.png" height="25" align="top" alt="Raise Dead" />Raise Dead</a>

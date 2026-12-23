@@ -194,6 +194,8 @@ f
 
 ### Last Light Inn
 
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Defender+Greataxe'>Defender Greataxe</a>** - Now starts at +3. Each attack with the axe can trade 1 point of enchantment for +1 Armour Class and Saving Throws. At full enchantment, you can trade 2 points at once. The bonus stacks up to +3 until the start of your next turn.
+
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Incandescent+Staff'>Incandescent Staff</a>** - Provided Firebolt is now a once per combat bonus action
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Obsidian+Laced+Robe'>Obsidian Laced Robe</a>** - Now has the additional effect Obsidian Armour: You have +1 to Armour Class and Saving Throws as long as you've had <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Heat'>Heat</a> within the past turn

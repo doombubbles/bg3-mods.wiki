@@ -70,7 +70,7 @@ Runes:
     <a href='Death-Knight-Spells#raise-ally'><img src="images/ControllerIcons/skills_png/Action_DeathKnight_RaiseAlly.png" height="25" align="top" alt="Raise Ally" />Raise Ally</a>
   </li>
   <li>
-    <a href='Death-Knight-Spells#unholy-aura'><img src="images/ControllerIcons/skills_png/Spell_Conjuration_SpiritGuardians_Necrotic.png" height="25" align="top" alt="Unholy Aura" />Unholy Aura</a>
+    <a href='Death-Knight-Spells#unholy-aura'><img src="images/Tooltips/Icons/Spell_Conjuration_SpiritGuardians_Necrotic.png" height="25" align="top" alt="Unholy Aura" />Unholy Aura</a>
   </li>
 </ul>
 
