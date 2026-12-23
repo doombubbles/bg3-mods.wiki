@@ -24,7 +24,23 @@ At no extra [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" hei
 
 ### Spellcraft Effect: Blade Ward
 
-At no extra [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) cost, allies are protected by <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Blade+Ward'>Blade Ward</a> for 2 turns.
+At no extra [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) cost, allies are protected by <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Blade+Ward'>Blade Ward</a> for 2 turns (10 with [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Focus](<Spellcrafter#spellcraft-focus>)).
+
+Requires [<img src="images/ControllerIcons/skills_png/Action_Spellcrafter_Self_Utility.png" height="25" width="25" align="top" alt="Spellcraft Delivery: Self" />Spellcraft Delivery: Self](<Spellcraft-Deliveries#spellcraft-delivery-self>), unless you have [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_WardingBond.png" height="25" width="25" align="top" alt="Warding Spellcraft" />Warding Spellcraft](<Spellcrafter---Spellwarden#warding-spellcraft>).
+
+<img src="Game/ControllerUIIcons/skills_png/Spell_Transmutation_Longstrider.png" height="40" width="40" align="left" alt="" />
+
+### Spellcraft Effect: Longstrider
+
+At no extra [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) cost, allies are granted <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Longstrider'>Longstrider</a> until your next [Long Rest](<https://bg3.wiki/wiki/Long_Rest>).
+
+<img src="Game/ControllerUIIcons/skills_png/Spell_Evocation_DivineFavor.png" height="40" width="40" align="left" alt="" />
+
+### Spellcraft Effect: Divine Favour
+
+**Available to** [Spellblade](<Spellcrafter---Spellblade>), [Spellwarden](<Spellcrafter---Spellwarden>)
+
+At no extra [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) cost, allies are granted <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Divine+Favor'>Divine Favor</a> for 2 turns (10 with [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Focus](<Spellcrafter#spellcraft-focus>)).
 
 Requires [<img src="images/ControllerIcons/skills_png/Action_Spellcrafter_Self_Utility.png" height="25" width="25" align="top" alt="Spellcraft Delivery: Self" />Spellcraft Delivery: Self](<Spellcraft-Deliveries#spellcraft-delivery-self>), unless you have [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_WardingBond.png" height="25" width="25" align="top" alt="Warding Spellcraft" />Warding Spellcraft](<Spellcrafter---Spellwarden#warding-spellcraft>).
 
@@ -34,7 +50,7 @@ Requires [<img src="images/ControllerIcons/skills_png/Action_Spellcrafter_Self_U
 
 At no extra [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) cost, enemies are afflicted with <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Faerie+Fire'>Faerie Fire</a> for 2 turns (10 with [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Focus](<Spellcrafter#spellcraft-focus>)).
 
-<img src="Game/ControllerUIIcons/skills_png/Spell_Evocation_ChromaticOrb_Fire.png" height="40" width="40" align="left" alt="" />
+<img src="Icons/Textures/Icons/Icons_Skills.DDS/Status_Burning.png" height="40" width="40" align="left" alt="" />
 
 ### Spellcraft Effect: Burning
 
@@ -56,7 +72,7 @@ At no extra [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" hei
 
 ### Spellcraft Effect: Bone Chilled
 
-At no extra [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) cost, enemies are afflicted with <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Bone+Chilled'>Bone Chilled</a> for 2 turns.
+At no extra [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) cost, enemies are afflicted with <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Bone+Chilled'>Bone Chilled</a> for 2 turns (10 with [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Focus](<Spellcrafter#spellcraft-focus>)).
 
 <img src="Game/ControllerUIIcons/skills_png/Spell_Evocation_ShockingGrasp.png" height="40" width="40" align="left" alt="" />
 
@@ -64,11 +80,11 @@ At no extra [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" hei
 
 At no extra [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) cost, enemies are afflicted with <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Shocking+Grasp'>Shocking Grasp</a> for 2 turns.
 
-<img src="Game/ControllerUIIcons/skills_png/Spell_Transmutation_CreateWater.png" height="40" width="40" align="left" alt="" />
+<img src="Icons/Textures/Icons/Icons_Skills.DDS/Status_Wet.png" height="40" width="40" align="left" alt="" />
 
 ### Spellcraft Effect: Wet
 
-At no extra [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) cost, enemies are [Wet](<https://bg3.wiki/wiki/Wet_(Condition)>) for 2 turns (3 with [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Focus](<Spellcrafter#spellcraft-focus>)).
+At no extra [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) cost, enemies are [Wet](<https://bg3.wiki/wiki/Wet_(Condition)>) for 2 turns (10 with [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Focus](<Spellcrafter#spellcraft-focus>)).
 
 <img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_MageArmor.png" height="40" width="40" align="left" alt="" />
 
@@ -76,29 +92,31 @@ At no extra [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" hei
 
 For 1 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, allies not wearing armour are granted <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Mage+Armour'>Mage Armour</a> until your next [Long Rest](<https://bg3.wiki/wiki/Long_Rest>).
 
-<img src="Game/ControllerUIIcons/skills_png/Spell_Evocation_ChromaticOrb_Poison.png" height="40" width="40" align="left" alt="" />
+<img src="Icons/Textures/Icons/Icons_Skills.DDS/Status_Poisoned.png" height="40" width="40" align="left" alt="" />
 
 ### Spellcraft Effect: Poisoned
 
-For 1 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, enemies are <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Poisoned'>Poisoned</a> for 2 turns.
+For 1 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, enemies are <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Poisoned'>Poisoned</a> for 2 turns (10 with [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Focus](<Spellcrafter#spellcraft-focus>)).
 
-<img src="Game/ControllerUIIcons/skills_png/Spell_Enchantment_DissonantWhispers.png" height="40" width="40" align="left" alt="" />
+<img src="Icons/Textures/Icons/Icons_Skills.DDS/Status_Frightened.png" height="40" width="40" align="left" alt="" />
 
 ### Spellcraft Effect: Frightened
 
 For 1 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, enemies are [<img src="Icons/Textures/Icons/Icons_Skills.DDS/Status_Frightened.png" height="25" width="25" align="top" alt="Frightened" />Frightened](<https://bg3.wiki/wiki/Frightened_(Condition)>) for 2 turns.
 
-<img src="Game/ControllerUIIcons/skills_png/Spell_Evocation_ThunderousSmite.png" height="40" width="40" align="left" alt="" />
+<img src="Icons/Textures/Icons/Icons_Skills.DDS/Status_Prone.png" height="40" width="40" align="left" alt="" />
 
 ### Spellcraft Effect: Prone
 
 For 1 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, enemies are knocked [<img src="Icons/Textures/Icons/Icons_Skills.DDS/Status_Prone.png" height="25" width="25" align="top" alt="Prone" />Prone](<https://bg3.wiki/wiki/Prone_(Condition)>).
 
-<img src="Game/ControllerUIIcons/skills_png/Spell_Enchantment_Sleep.png" height="40" width="40" align="left" alt="" />
+<img src="Icons/Textures/Icons/Icons_Skills.DDS/Status_Sleep.png" height="40" width="40" align="left" alt="" />
 
 ### Spellcraft Effect: Sleeping
 
 For 1 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, enemies are put to <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Sleep'>Sleep</a> for 2 turns. Taking damage wakes them. Undead are immune.
+
+## Available at Level 2
 
 <img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_ShieldOfFaith.png" height="40" width="40" align="left" alt="" />
 
@@ -114,16 +132,6 @@ For 2 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" heig
 
 For 2 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, allies are given <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Sanctuary'>Sanctuary</a> for 2 turns (10 with [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Focus](<Spellcrafter#spellcraft-focus>)).
 
-<img src="Game/ControllerUIIcons/skills_png/Spell_Evocation_DivineFavor.png" height="40" width="40" align="left" alt="" />
-
-### Spellcraft Effect: Divine Favour
-
-**Available to** [Spellblade](<Spellcrafter---Spellblade>), [Spellwarden](<Spellcrafter---Spellwarden>)
-
-For 2 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, allies are granted <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Divine+Favor'>Divine Favor</a> for 2 turns (3 with [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Focus](<Spellcrafter#spellcraft-focus>)).
-
-Requires [<img src="images/ControllerIcons/skills_png/Action_Spellcrafter_Self_Utility.png" height="25" width="25" align="top" alt="Spellcraft Delivery: Self" />Spellcraft Delivery: Self](<Spellcraft-Deliveries#spellcraft-delivery-self>), unless you have [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_WardingBond.png" height="25" width="25" align="top" alt="Warding Spellcraft" />Warding Spellcraft](<Spellcrafter---Spellwarden#warding-spellcraft>).
-
 <img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_ProtectionFromEvilAndGood.png" height="40" width="40" align="left" alt="" />
 
 ### Spellcraft Effect: Protection from Evil and Good
@@ -136,7 +144,7 @@ For 2 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" heig
 
 **Available to** [Spellblade](<Spellcrafter---Spellblade>), [Spellwarden](<Spellcrafter---Spellwarden>)
 
-For 2 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, enemies are forced into a [<img src="Game/ControllerUIIcons/skills_png/Spell_Enchantment_CompelledDuel.png" height="25" width="25" align="top" alt="Compelled Duel" />Compelled Duel](<https://bg3.wiki/wiki/Compelled_Duel>) with you for 2 turns (3 with [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Focus](<Spellcrafter#spellcraft-focus>)). They can't attack creatures other than you.
+For 2 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, enemies are forced into a [<img src="Game/ControllerUIIcons/skills_png/Spell_Enchantment_CompelledDuel.png" height="25" width="25" align="top" alt="Compelled Duel" />Compelled Duel](<https://bg3.wiki/wiki/Compelled_Duel>) with you for 2 turns (10 with [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Focus](<Spellcrafter#spellcraft-focus>)). They can't attack creatures other than you.
 
 ## Available at Level 3
 
@@ -156,7 +164,7 @@ For 1 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" heig
 
 ### Spellcraft Effect: Aid
 
-For 1 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, allies are given <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Aid'>Aid</a> until their next [Long Rest](<https://bg3.wiki/wiki/Long_Rest>). With [<img src="images/ControllerIcons/skills_png/Passive_Spellcrafter_Willing.png" height="25" width="25" align="top" alt="Spellcraft Base: Willing" />Spellcraft Base: Willing](<Spellcraft-Bases#spellcraft-base-willing>), [<img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power](<Spellcrafter#spellcraft-power>) upcasts it by 1 level per tier.
+For 1 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, allies are given <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Aid'>Aid</a> until their next [Long Rest](<https://bg3.wiki/wiki/Long_Rest>). With [<img src="images/ControllerIcons/skills_png/Passive_Spellcrafter_Willing.png" height="25" width="25" align="top" alt="Spellcraft Base: Willing" />Spellcraft Base: Willing](<Spellcraft-Bases#spellcraft-base-willing>), [<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power](<Spellcrafter#spellcraft-power>) upcasts it by 1 level per tier.
 
 <img src="Game/ControllerUIIcons/skills_png/Spell_Conjuration_Web.png" height="40" width="40" align="left" alt="" />
 
@@ -174,7 +182,7 @@ For 2 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" heig
 
 ### Spellcraft Effect: False Life
 
-For 2 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, allies are granted [<img src="Game/ControllerUIIcons/skills_png/Spell_Necromancy_FalseLife.png" height="25" width="25" align="top" alt="False Life" />False Life](<https://bg3.wiki/wiki/False_Life>) until their next [Long Rest](<https://bg3.wiki/wiki/Long_Rest>). With [<img src="images/ControllerIcons/skills_png/Passive_Spellcrafter_Willing.png" height="25" width="25" align="top" alt="Spellcraft Base: Willing" />Spellcraft Base: Willing](<Spellcraft-Bases#spellcraft-base-willing>), [<img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power](<Spellcrafter#spellcraft-power>) upcasts it by 1 level per tier.
+For 2 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, allies are granted [<img src="Game/ControllerUIIcons/skills_png/Spell_Necromancy_FalseLife.png" height="25" width="25" align="top" alt="False Life" />False Life](<https://bg3.wiki/wiki/False_Life>) until their next [Long Rest](<https://bg3.wiki/wiki/Long_Rest>). With [<img src="images/ControllerIcons/skills_png/Passive_Spellcrafter_Willing.png" height="25" width="25" align="top" alt="Spellcraft Base: Willing" />Spellcraft Base: Willing](<Spellcraft-Bases#spellcraft-base-willing>), [<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power](<Spellcrafter#spellcraft-power>) upcasts it by 1 level per tier.
 
 Requires [<img src="images/ControllerIcons/skills_png/Action_Spellcrafter_Self_Utility.png" height="25" width="25" align="top" alt="Spellcraft Delivery: Self" />Spellcraft Delivery: Self](<Spellcraft-Deliveries#spellcraft-delivery-self>), unless you have [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_WardingBond.png" height="25" width="25" align="top" alt="Warding Spellcraft" />Warding Spellcraft](<Spellcrafter---Spellwarden#warding-spellcraft>).
 
@@ -182,7 +190,7 @@ Requires [<img src="images/ControllerIcons/skills_png/Action_Spellcrafter_Self_U
 
 ### Spellcraft Effect: Armour of Agathys
 
-For 2 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, allies are shielded by [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_ArmorOfAgathys.png" height="25" width="25" align="top" alt="Armour of Agathys" />Armour of Agathys](<https://bg3.wiki/wiki/Armour_of_Agathys>) until their next [Long Rest](<https://bg3.wiki/wiki/Long_Rest>). With [<img src="images/ControllerIcons/skills_png/Passive_Spellcrafter_Willing.png" height="25" width="25" align="top" alt="Spellcraft Base: Willing" />Spellcraft Base: Willing](<Spellcraft-Bases#spellcraft-base-willing>), [<img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power](<Spellcrafter#spellcraft-power>) upcasts it by 1 level per tier.
+For 2 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, allies are shielded by [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_ArmorOfAgathys.png" height="25" width="25" align="top" alt="Armour of Agathys" />Armour of Agathys](<https://bg3.wiki/wiki/Armour_of_Agathys>) until their next [Long Rest](<https://bg3.wiki/wiki/Long_Rest>). With [<img src="images/ControllerIcons/skills_png/Passive_Spellcrafter_Willing.png" height="25" width="25" align="top" alt="Spellcraft Base: Willing" />Spellcraft Base: Willing](<Spellcraft-Bases#spellcraft-base-willing>), [<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power](<Spellcrafter#spellcraft-power>) upcasts it by 1 level per tier.
 
 Requires [<img src="images/ControllerIcons/skills_png/Action_Spellcrafter_Self_Utility.png" height="25" width="25" align="top" alt="Spellcraft Delivery: Self" />Spellcraft Delivery: Self](<Spellcraft-Deliveries#spellcraft-delivery-self>), unless you have [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_WardingBond.png" height="25" width="25" align="top" alt="Warding Spellcraft" />Warding Spellcraft](<Spellcrafter---Spellwarden#warding-spellcraft>).
 
@@ -254,7 +262,7 @@ For 3 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" heig
 
 ### Spellcraft Effect: Crown of Madness
 
-For 3 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, humanoid enemies are afflicted with <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Crown+of+Madness'>Crown of Madness</a> for 2 turns (3 with [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Focus](<Spellcrafter#spellcraft-focus>)). They make a Wisdom [Saving Throw](<https://bg3.wiki/wiki/Saving_throw>) at the end of their turns, removing the condition on a success.
+For 3 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, humanoid enemies are afflicted with <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Crown+of+Madness'>Crown of Madness</a> for 2 turns (10 with [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Focus](<Spellcrafter#spellcraft-focus>)). They make a Wisdom [Saving Throw](<https://bg3.wiki/wiki/Saving_throw>) at the end of their turns, removing the condition on a success.
 
 <img src="Game/ControllerUIIcons/skills_png/Spell_Enchantment_HoldPerson.png" height="40" width="40" align="left" alt="" />
 
@@ -310,7 +318,7 @@ For 4 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" heig
 
 ### Spellcraft Effect: Confused
 
-For 3 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, enemies are <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Confused'>Confused</a> for 2 turns (3 with [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Focus](<Spellcrafter#spellcraft-focus>)). They make a Wisdom [Saving Throw](<https://bg3.wiki/wiki/Saving_throw>) at the end of their turns, removing the condition on a success.
+For 3 more [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) per spell, enemies are <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Confused'>Confused</a> for 2 turns (10 with [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Focus](<Spellcrafter#spellcraft-focus>)). They make a Wisdom [Saving Throw](<https://bg3.wiki/wiki/Saving_throw>) at the end of their turns, removing the condition on a success.
 
 <img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_FreedomOfMovement.png" height="40" width="40" align="left" alt="" />
 

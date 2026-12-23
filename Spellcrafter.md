@@ -43,7 +43,7 @@ The Spellcrafter subclasses are:
     </tr>
     <tr>
       <td><a href='#level-1'>1</a></td>
-      <td><a href='#spellcrafting'>Spellcrafting</a>, <a href='#spellcraft-power'><img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power I</a>, <a href='#spellcraft-focus'><img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Spellcraft Focus</a>, <a href='#level-1'>Choose a subclass</a></td>
+      <td><a href='#spellcrafting'>Spellcrafting</a>, <a href='#spellcraft-power-i'><img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_1.png" height="25" width="25" align="top" alt="Spellcraft Power I" />Spellcraft Power I</a>, <a href='#spellcraft-focus'><img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Spellcraft Focus</a>, <a href='#level-1'>Choose a subclass</a></td>
       <td><div align="center">3</div></td>
       <td><div align="center">2</div></td>
       <td><div align="center">2</div></td>
@@ -61,7 +61,7 @@ The Spellcrafter subclasses are:
     </tr>
     <tr>
       <td><a href='#level-3'>3</a></td>
-      <td><a href='#spellcraft-power'><img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power II</a></td>
+      <td><a href='#spellcraft-power-ii'><img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_2.png" height="25" width="25" align="top" alt="Spellcraft Power II" />Spellcraft Power II</a></td>
       <td><div align="center">5</div></td>
       <td><div align="center">3</div></td>
       <td><div align="center">4</div></td>
@@ -79,7 +79,7 @@ The Spellcrafter subclasses are:
     </tr>
     <tr>
       <td><a href='#level-5'>5</a></td>
-      <td><a href='#spellcraft-power'><img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power III</a>, <a href='#proficient-spellcrafting'><img src="images/ControllerIcons/skills_png/Action_Spellcrafter_Remote_Utility.png" height="25" width="25" align="top" alt="Proficient Spellcrafting" />Proficient Spellcrafting</a>, <a href='#level-5'>Subclass Feature</a></td>
+      <td><a href='#spellcraft-power-iii'><img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_3.png" height="25" width="25" align="top" alt="Spellcraft Power III" />Spellcraft Power III</a>, <a href='#proficient-spellcrafting'><img src="images/ControllerIcons/skills_png/Action_Spellcrafter_Remote_Utility.png" height="25" width="25" align="top" alt="Proficient Spellcrafting" />Proficient Spellcrafting</a>, <a href='#level-5'>Subclass Feature</a></td>
       <td><div align="center">7</div></td>
       <td><div align="center">4</div></td>
       <td><div align="center">6</div></td>
@@ -97,7 +97,7 @@ The Spellcrafter subclasses are:
     </tr>
     <tr>
       <td><a href='#level-7'>7</a></td>
-      <td><a href='#spellcraft-power'><img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power IV</a></td>
+      <td><a href='#spellcraft-power-iv'><img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_4.png" height="25" width="25" align="top" alt="Spellcraft Power IV" />Spellcraft Power IV</a></td>
       <td><div align="center">9</div></td>
       <td><div align="center">5</div></td>
       <td><div align="center">8</div></td>
@@ -115,7 +115,7 @@ The Spellcrafter subclasses are:
     </tr>
     <tr>
       <td><a href='#level-9'>9</a></td>
-      <td><a href='#spellcraft-power'><img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power V</a></td>
+      <td><a href='#spellcraft-power-v'><img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_5.png" height="25" width="25" align="top" alt="Spellcraft Power V" />Spellcraft Power V</a></td>
       <td><div align="center">11</div></td>
       <td><div align="center">6</div></td>
       <td><div align="center">10</div></td>
@@ -133,7 +133,7 @@ The Spellcrafter subclasses are:
     </tr>
     <tr>
       <td><a href='#level-11'>11</a></td>
-      <td><a href='#spellcraft-power'><img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power VI</a></td>
+      <td><a href='#spellcraft-power-vi'><img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_6.png" height="25" width="25" align="top" alt="Spellcraft Power VI" />Spellcraft Power VI</a></td>
       <td><div align="center">13</div></td>
       <td><div align="center">7</div></td>
       <td><div align="center">12</div></td>
@@ -192,10 +192,10 @@ Spellcrafters learn Spellcraft components and assemble individual spells when ca
 - **[Spellcraft Bases](<Spellcraft-Bases>)** are passive toggles for choosing whether your spells deal a type of damage, heal, or deal no damage, and which ability targets use if they make a saving throw.
 - **[Spellcraft Effects](<Spellcraft-Effects>)** are passive toggles that add a condition or buff. Harmful effects land on enemies that fail your chosen harmful base's saving throw. Beneficial effects apply to allies when you use a non-damaging base.
 - **[Spellcraft Deliveries](<Spellcraft-Deliveries>)** are the spells you cast from your hotbar. They determine how your spell reaches its targets, such as through a projectile, a melee attack, or an area of effect. Additional targets and larger areas cost more Mana.
-- **[<img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power](<#spellcraft-power>)** toggles spend extra Mana to increase damage or healing, or to apply a stronger version of an effect.
+- **[<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power](<#spellcraft-power>)** toggles spend extra Mana to increase damage or healing, or to apply a stronger version of an effect.
 - **[<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Spellcraft Focus](<#spellcraft-focus>)** is a passive toggle that makes your spell effects last much longer for 1 extra Mana. You can maintain only one focused effect at a time through a status similar to Concentration.
 
-Your crafted spells cost the delivery's Mana plus the extra Mana for every toggle that's on. Choosing to both deal damage and apply a harmful effect in the same spell costs 1 extra Mana.
+Your crafted spells cost the delivery's Mana plus the extra Mana for every toggle that's on. Crafted spells that deal damage or restore Hit Points cost 1 extra [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) when they also apply a Spellcraft Effect.
 
 <img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="40" width="40" align="left" alt="" />
 
@@ -225,7 +225,7 @@ The base power of your damaging Spellcraft Bases increases from 1d8 to 2d8. This
 
 The base power of your damaging Spellcraft Bases increases from 2d8 to 3d8. This doesn't apply when casting with [<img src="images/ControllerIcons/skills_png/Action_Spellcrafter_Strike_Utility.png" height="25" width="25" align="top" alt="Spellcraft Delivery: Strike" />Spellcraft Delivery: Strike](<Spellcraft-Deliveries#spellcraft-delivery-strike>) or [<img src="images/ControllerIcons/skills_png/Action_Spellcrafter_Shoot_Utility.png" height="25" width="25" align="top" alt="Spellcraft Delivery: Shoot" />Spellcraft Delivery: Shoot](<Spellcraft-Deliveries#spellcraft-delivery-shoot>).
 
-<img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="40" width="40" align="left" alt="" />
+<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration.png" height="40" width="40" align="left" alt="" />
 
 #### Spellcraft Power
 
@@ -233,12 +233,12 @@ Each Spellcraft Power tier is a separate toggle that adds damage or healing dice
 
 | Tier | Gained at Level | Extra Mana | Extra Damage or Healing |
 | ---- | --------------- | ---------- | ----------------------- |
-| I | 1 | 1 | 1d8 |
-| II | 3 | 2 | 2d8 |
-| III | 5 | 3 | 3d8 |
-| IV | 7 | 4 | 4d8 |
-| V | 9 | 5 | 5d8 |
-| VI | 11 | 6 | 6d8 |
+| [<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_1.png" height="25" width="25" align="top" alt="Spellcraft Power I" />I](<#spellcraft-power-i>) | 1 | 1 | 1d8 |
+| [<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_2.png" height="25" width="25" align="top" alt="Spellcraft Power II" />II](<#spellcraft-power-ii>) | 3 | 2 | 2d8 |
+| [<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_3.png" height="25" width="25" align="top" alt="Spellcraft Power III" />III](<#spellcraft-power-iii>) | 5 | 3 | 3d8 |
+| [<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_4.png" height="25" width="25" align="top" alt="Spellcraft Power IV" />IV](<#spellcraft-power-iv>) | 7 | 4 | 4d8 |
+| [<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_5.png" height="25" width="25" align="top" alt="Spellcraft Power V" />V](<#spellcraft-power-v>) | 9 | 5 | 5d8 |
+| [<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_6.png" height="25" width="25" align="top" alt="Spellcraft Power VI" />VI](<#spellcraft-power-vi>) | 11 | 6 | 6d8 |
 
 <img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="40" width="40" align="left" alt="" />
 
@@ -273,7 +273,11 @@ Stop Focusing, immediately ending the Spellcraft effect you were Focusing on.
 
 #### Toggles
 
-- Gain the [<img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power I](<#spellcraft-power>) and [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Spellcraft Focus](<#spellcraft-focus>) toggles.
+<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_1.png" height="40" width="40" align="left" alt="" />
+
+##### Spellcraft Power I
+
+- Gain the [Spellcraft Power I](#spellcraft-power) and [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Spellcraft Focus](<#spellcraft-focus>) toggles.
 
 #### Select a subclass
 
@@ -337,6 +341,7 @@ Stop Focusing, immediately ending the Spellcraft effect you were Focusing on.
 #### Spellcraft Effects
 
 - Choose 1 additional [Spellcraft Effect](<Spellcraft-Effects>) to learn.
+- Newly available: [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_ShieldOfFaith.png" height="25" width="25" align="top" alt="Spellcraft Effect: Shield of Faith" />Shield of Faith](<Spellcraft-Effects#spellcraft-effect-shield-of-faith>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_Sanctuary.png" height="25" width="25" align="top" alt="Spellcraft Effect: Sanctuary" />Sanctuary](<Spellcraft-Effects#spellcraft-effect-sanctuary>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_ProtectionFromEvilAndGood.png" height="25" width="25" align="top" alt="Spellcraft Effect: Protection from Evil and Good" />Protection from Evil and Good](<Spellcraft-Effects#spellcraft-effect-protection-from-evil-and-good>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Enchantment_CompelledDuel.png" height="25" width="25" align="top" alt="Spellcraft Effect: Compelled Duel" />Compelled Duel](<Spellcraft-Effects#spellcraft-effect-compelled-duel>)
 
 ### Level 3
 
@@ -355,9 +360,11 @@ Stop Focusing, immediately ending the Spellcraft effect you were Focusing on.
 - Choose 1 additional [Spellcraft Effect](<Spellcraft-Effects>) to learn.
 - Newly available: [<img src="Game/ControllerUIIcons/skills_png/Spell_Conjuration_Web.png" height="25" width="25" align="top" alt="Spellcraft Effect: Enwebbed" />Enwebbed](<Spellcraft-Effects#spellcraft-effect-enwebbed>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Illusion_Silence.png" height="25" width="25" align="top" alt="Spellcraft Effect: Silenced" />Silenced](<Spellcraft-Effects#spellcraft-effect-silenced>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Enchantment_CalmEmotions.png" height="25" width="25" align="top" alt="Spellcraft Effect: Calmed" />Calmed](<Spellcraft-Effects#spellcraft-effect-calmed>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Necromancy_Blindness.png" height="25" width="25" align="top" alt="Spellcraft Effect: Blindness" />Blindness](<Spellcraft-Effects#spellcraft-effect-blindness>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Enchantment_Tasha'sHideousLaughter.png" height="25" width="25" align="top" alt="Spellcraft Effect: Hideous Laughter" />Hideous Laughter](<Spellcraft-Effects#spellcraft-effect-hideous-laughter>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Enchantment_Heroism.png" height="25" width="25" align="top" alt="Spellcraft Effect: Heroism" />Heroism](<Spellcraft-Effects#spellcraft-effect-heroism>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Illusion_Blur.png" height="25" width="25" align="top" alt="Spellcraft Effect: Blurred" />Blurred](<Spellcraft-Effects#spellcraft-effect-blurred>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Transmutation_Enlarge.png" height="25" width="25" align="top" alt="Spellcraft Effect: Enlarged" />Enlarged](<Spellcraft-Effects#spellcraft-effect-enlarged>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Transmutation_Reduce.png" height="25" width="25" align="top" alt="Spellcraft Effect: Reduced" />Reduced](<Spellcraft-Effects#spellcraft-effect-reduced>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Enchantment_CrownOfMadness.png" height="25" width="25" align="top" alt="Spellcraft Effect: Crown of Madness" />Crown of Madness](<Spellcraft-Effects#spellcraft-effect-crown-of-madness>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Enchantment_HoldPerson.png" height="25" width="25" align="top" alt="Spellcraft Effect: Hold Person" />Hold Person](<Spellcraft-Effects#spellcraft-effect-hold-person>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Evocation_MelfsAcidArrow.png" height="25" width="25" align="top" alt="Spellcraft Effect: Melf's Acid Arrow" />Melf&#39;s Acid Arrow](<Spellcraft-Effects#spellcraft-effect-melfs-acid-arrow>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Necromancy_RayOfInfeeblement.png" height="25" width="25" align="top" alt="Spellcraft Effect: Feeble" />Feeble](<Spellcraft-Effects#spellcraft-effect-feeble>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Necromancy_FalseLife.png" height="25" width="25" align="top" alt="Spellcraft Effect: False Life" />False Life](<Spellcraft-Effects#spellcraft-effect-false-life>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_ProtectionFromPoison.png" height="25" width="25" align="top" alt="Spellcraft Effect: Protection from Poison" />Protection from Poison](<Spellcraft-Effects#spellcraft-effect-protection-from-poison>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_ArmorOfAgathys.png" height="25" width="25" align="top" alt="Spellcraft Effect: Armour of Agathys" />Armour of Agathys](<Spellcraft-Effects#spellcraft-effect-armour-of-agathys>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_Aid.png" height="25" width="25" align="top" alt="Spellcraft Effect: Aid" />Aid](<Spellcraft-Effects#spellcraft-effect-aid>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Transmutation_Barkskin.png" height="25" width="25" align="top" alt="Spellcraft Effect: Barkskin" />Barkskin](<Spellcraft-Effects#spellcraft-effect-barkskin>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Illusion_Invisibility.png" height="25" width="25" align="top" alt="Spellcraft Effect: Invisible" />Invisible](<Spellcraft-Effects#spellcraft-effect-invisible>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Illusion_MirrorImage.png" height="25" width="25" align="top" alt="Spellcraft Effect: Mirror Image" />Mirror Image](<Spellcraft-Effects#spellcraft-effect-mirror-image>)
 
+<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_2.png" height="40" width="40" align="left" alt="" />
+
 #### Spellcraft Power II
 
-- Gain the [<img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power II](<#spellcraft-power>) toggle, adding 2d8 damage or healing for 2 extra Mana.
+- Gain the [Spellcraft Power II](#spellcraft-power) toggle, adding 2d8 damage or healing for 2 extra Mana.
 
 ### Level 4
 
@@ -392,9 +399,11 @@ Stop Focusing, immediately ending the Spellcraft effect you were Focusing on.
 - Choose 1 additional [Spellcraft Effect](<Spellcraft-Effects>) to learn.
 - Newly available: [<img src="Game/ControllerUIIcons/skills_png/Spell_Transmutation_Slow.png" height="25" width="25" align="top" alt="Spellcraft Effect: Slowed" />Slowed](<Spellcraft-Effects#spellcraft-effect-slowed>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_BeaconOfHope.png" height="25" width="25" align="top" alt="Spellcraft Effect: Beacon of Hope" />Beacon of Hope](<Spellcraft-Effects#spellcraft-effect-beacon-of-hope>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Illusion_Fear.png" height="25" width="25" align="top" alt="Spellcraft Effect: Fearful" />Fearful](<Spellcraft-Effects#spellcraft-effect-fearful>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Transmutation_Fly.png" height="25" width="25" align="top" alt="Spellcraft Effect: Flight" />Flight](<Spellcraft-Effects#spellcraft-effect-flight>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Transmutation_Haste.png" height="25" width="25" align="top" alt="Spellcraft Effect: Hastened" />Hastened](<Spellcraft-Effects#spellcraft-effect-hastened>)
 
+<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_3.png" height="40" width="40" align="left" alt="" />
+
 #### Spellcraft Power III
 
-- Gain the [<img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power III](<#spellcraft-power>) toggle, adding 3d8 damage or healing for 3 extra Mana.
+- Gain the [Spellcraft Power III](#spellcraft-power) toggle, adding 3d8 damage or healing for 3 extra Mana.
 
 #### Damage: 2d8
 
@@ -462,9 +471,11 @@ Stop Focusing, immediately ending the Spellcraft effect you were Focusing on.
 - Choose 1 additional [Spellcraft Effect](<Spellcraft-Effects>) to learn.
 - Newly available: [<img src="Game/ControllerUIIcons/skills_png/Spell_Enchantment_Confusion.png" height="25" width="25" align="top" alt="Spellcraft Effect: Confused" />Confused](<Spellcraft-Effects#spellcraft-effect-confused>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_FreedomOfMovement.png" height="25" width="25" align="top" alt="Spellcraft Effect: Freedom of Movement" />Freedom of Movement](<Spellcraft-Effects#spellcraft-effect-freedom-of-movement>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Illusion_GreaterInvisibility.png" height="25" width="25" align="top" alt="Spellcraft Effect: Greater Invisibility" />Greater Invisibility](<Spellcraft-Effects#spellcraft-effect-greater-invisibility>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_DeathWard.png" height="25" width="25" align="top" alt="Spellcraft Effect: Death Ward" />Death Ward](<Spellcraft-Effects#spellcraft-effect-death-ward>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Transmutation_Polymorph.png" height="25" width="25" align="top" alt="Spellcraft Effect: Polymorphed" />Polymorphed](<Spellcraft-Effects#spellcraft-effect-polymorphed>)
 
+<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_4.png" height="40" width="40" align="left" alt="" />
+
 #### Spellcraft Power IV
 
-- Gain the [<img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power IV](<#spellcraft-power>) toggle, adding 4d8 damage or healing for 4 extra Mana.
+- Gain the [Spellcraft Power IV](#spellcraft-power) toggle, adding 4d8 damage or healing for 4 extra Mana.
 
 ### Level 8
 
@@ -498,9 +509,11 @@ Stop Focusing, immediately ending the Spellcraft effect you were Focusing on.
 - Choose 1 additional [Spellcraft Effect](<Spellcraft-Effects>) to learn.
 - Newly available: [<img src="Game/ControllerUIIcons/skills_png/Spell_Enchantment_HoldMonster.png" height="25" width="25" align="top" alt="Spellcraft Effect: Hold Monster" />Hold Monster](<Spellcraft-Effects#spellcraft-effect-hold-monster>), [<img src="Game/ControllerUIIcons/skills_png/Spell_Enchantment_DominatePerson.png" height="25" width="25" align="top" alt="Spellcraft Effect: Dominated" />Dominated](<Spellcraft-Effects#spellcraft-effect-dominated>)
 
+<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_5.png" height="40" width="40" align="left" alt="" />
+
 #### Spellcraft Power V
 
-- Gain the [<img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power V](<#spellcraft-power>) toggle, adding 5d8 damage or healing for 5 extra Mana.
+- Gain the [Spellcraft Power V](#spellcraft-power) toggle, adding 5d8 damage or healing for 5 extra Mana.
 
 ### Level 10
 
@@ -564,9 +577,11 @@ Stop Focusing, immediately ending the Spellcraft effect you were Focusing on.
 - Choose 1 additional [Spellcraft Effect](<Spellcraft-Effects>) to learn.
 - Newly available: [<img src="Game/ControllerUIIcons/skills_png/Spell_Conjuration_HeroesFeast.png" height="25" width="25" align="top" alt="Spellcraft Effect: Thoroughly Stuffed" />Thoroughly Stuffed](<Spellcraft-Effects#spellcraft-effect-thoroughly-stuffed>)
 
+<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_6.png" height="40" width="40" align="left" alt="" />
+
 #### Spellcraft Power VI
 
-- Gain the [<img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power VI](<#spellcraft-power>) toggle, adding 6d8 damage or healing for 6 extra Mana.
+- Gain the [Spellcraft Power VI](#spellcraft-power) toggle, adding 6d8 damage or healing for 6 extra Mana.
 
 ### Level 12
 

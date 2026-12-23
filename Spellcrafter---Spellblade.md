@@ -22,6 +22,16 @@
 
 - [<img src="Game/Shared_c/ProficiencyIcons/ico_proficiency_lightArmour.png" height="25" width="25" align="top" alt="Light Armour" />Light armour](<https://bg3.wiki/wiki/Armour#List_of_light_armour>) and [<img src="Game/CharacterPanel/ico_prof_martial.png" height="25" width="25" align="top" alt="Martial Weapons" />Martial weapons](<https://bg3.wiki/wiki/Martial_weapons>)
 
+<img src="Game/ControllerUIIcons/skills_png/Action_WeaponBond.png" height="40" width="40" align="left" alt="" />
+
+#### Bind Spell Weapon
+
+Bind your main-hand weapon. Its damage becomes magical, it can't be knocked out of your hand, and it returns to you when [Thrown](<https://bg3.wiki/wiki/Thrown>).
+
+
+
+It uses your [<img src="Game/AbilityIcons/intelligence.png" height="25" width="25" align="top" alt="Intelligence" />Intelligence](<https://bg3.wiki/wiki/Intelligence>) modifier for [Attack Rolls](<https://bg3.wiki/wiki/Attack_roll>) if Intelligence is higher than the ability it would normally use.
+
 <img src="images/ControllerIcons/skills_png/Action_Spellcrafter_Strike_Utility.png" height="40" width="40" align="left" alt="" />
 
 #### Strike

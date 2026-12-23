@@ -12,6 +12,8 @@ Initiative die is now a D12
 
 After being healed by a health potion, you must take a [Short](<https://bg3.wiki/wiki/Short_Rest>) or [Long Rest](<https://bg3.wiki/wiki/Long_Rest>) before you can be healed again by one.
 
+NPCs outside player control recover from Potion Sickness after 10 turns.
+
 Explanation: This is an experiment aimed at changing the incentives around "Potion Baths" outside of combat being so strong that they significantly change the rate at which rests are needed.
 
 ## Main Changes
@@ -24,6 +26,9 @@ Explanation: This is an experiment aimed at changing the incentives around "Poti
 
 ### <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Radiating+Orb'>Radiating Orb</a>
 - Stacks capped at 5 instead of 10
+
+### <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Shadow+Blade'>Shadow Blade</a>
+- Now uses d6s for damage instead of d8
 
 ### <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Slashing+Flourish+%28Ranged%29'>Slashing Flourish</a>
 
@@ -69,7 +74,7 @@ Level 1
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Enhance+Leap'>Jump</a>
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Mage+Armour'>Mage Armour</a>
 - [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_ProtectionFromEvilAndGood_2.png" height="25" width="25" align="top" alt="Protection from Evil and Good" />Protection from Evil and Good](<https://bg3.wiki/wiki/Protection_from_Evil_and_Good>)
-
+  
 Level 2
 
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Darkvision'>Darkvision</a>
@@ -81,7 +86,7 @@ Level 2
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Web'>Web</a>
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Arcane+Lock'>Arcane Lock</a>
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=See+Invisibility'>See Invisibility</a>
-
+  
 Level 3
 
 - [Fly](<https://bg3.wiki/wiki/Fly>)
@@ -90,14 +95,14 @@ Level 3
 - [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_ProtectionFromEnergy.png" height="25" width="25" align="top" alt="Protection from Energy" />Protection from Energy](<https://bg3.wiki/wiki/Protection_from_Energy>)
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Remove+Curse'>Remove Curse</a>
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Speak+with+Dead'>Speak with Dead</a>
-
+  
 Level 4
 
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Dimension+Door'>Dimension Door</a>
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Stoneskin'>Stoneskin</a>
-
+  
 Level 5
 
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Seeming'>Seeming</a>
-
+  
 </details>

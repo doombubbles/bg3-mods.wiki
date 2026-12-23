@@ -1,4 +1,4 @@
-# **[View the Full Wiki Here](<Home>)**
+# **[View the Full Wiki Here](<WoW-Subclasses>)**
 
 ## New Subclasses
 

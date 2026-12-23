@@ -1,4 +1,4 @@
-# **[View the Full Wiki Here](<Home>)**
+# **[View the Full Wiki Here](<Spellcrafter>)**
 
 
 
@@ -85,10 +85,10 @@ Spellcrafters learn Spellcraft components and assemble individual spells when ca
 - **[Spellcraft Bases](<Spellcraft-Bases>)** are passive toggles for choosing whether your spells deal a type of damage, heal, or deal no damage, and which ability targets use if they make a saving throw.
 - **[Spellcraft Effects](<Spellcraft-Effects>)** are passive toggles that add a condition or buff. Harmful effects land on enemies that fail your chosen harmful base's saving throw. Beneficial effects apply to allies when you use a non-damaging base.
 - **[Spellcraft Deliveries](<Spellcraft-Deliveries>)** are the spells you cast from your hotbar. They determine how your spell reaches its targets, such as through a projectile, a melee attack, or an area of effect. Additional targets and larger areas cost more Mana.
-- **[<img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power](<Spellcrafter#spellcraft-power>)** toggles spend extra Mana to increase damage or healing, or to apply a stronger version of an effect.
+- **[<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power](<Spellcrafter#spellcraft-power>)** toggles spend extra Mana to increase damage or healing, or to apply a stronger version of an effect.
 - **[<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Spellcraft Focus](<Spellcrafter#spellcraft-focus>)** is a passive toggle that makes your spell effects last much longer for 1 extra Mana. You can maintain only one focused effect at a time through a status similar to Concentration.
 
-Your crafted spells cost the delivery's Mana plus the extra Mana for every toggle that's on. Choosing to both deal damage and apply a harmful effect in the same spell costs 1 extra Mana.
+Your crafted spells cost the delivery's Mana plus the extra Mana for every toggle that's on. Crafted spells that deal damage or restore Hit Points cost 1 extra [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) when they also apply a Spellcraft Effect.
 
 <img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="40" width="40" align="left" alt="" />
 
@@ -118,7 +118,7 @@ The base power of your damaging Spellcraft Bases increases from 1d8 to 2d8. This
 
 The base power of your damaging Spellcraft Bases increases from 2d8 to 3d8. This doesn't apply when casting with [<img src="images/ControllerIcons/skills_png/Action_Spellcrafter_Strike_Utility.png" height="25" width="25" align="top" alt="Spellcraft Delivery: Strike" />Spellcraft Delivery: Strike](<Spellcraft-Deliveries#spellcraft-delivery-strike>) or [<img src="images/ControllerIcons/skills_png/Action_Spellcrafter_Shoot_Utility.png" height="25" width="25" align="top" alt="Spellcraft Delivery: Shoot" />Spellcraft Delivery: Shoot](<Spellcraft-Deliveries#spellcraft-delivery-shoot>).
 
-<img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="40" width="40" align="left" alt="" />
+<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration.png" height="40" width="40" align="left" alt="" />
 
 #### Spellcraft Power
 
@@ -126,12 +126,12 @@ Each Spellcraft Power tier is a separate toggle that adds damage or healing dice
 
 | Tier | Gained at Level | Extra Mana | Extra Damage or Healing |
 | ---- | --------------- | ---------- | ----------------------- |
-| I | 1 | 1 | 1d8 |
-| II | 3 | 2 | 2d8 |
-| III | 5 | 3 | 3d8 |
-| IV | 7 | 4 | 4d8 |
-| V | 9 | 5 | 5d8 |
-| VI | 11 | 6 | 6d8 |
+| [<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_1.png" height="25" width="25" align="top" alt="Spellcraft Power I" />I](<Spellcrafter#spellcraft-power-i>) | 1 | 1 | 1d8 |
+| [<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_2.png" height="25" width="25" align="top" alt="Spellcraft Power II" />II](<Spellcrafter#spellcraft-power-ii>) | 3 | 2 | 2d8 |
+| [<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_3.png" height="25" width="25" align="top" alt="Spellcraft Power III" />III](<Spellcrafter#spellcraft-power-iii>) | 5 | 3 | 3d8 |
+| [<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_4.png" height="25" width="25" align="top" alt="Spellcraft Power IV" />IV](<Spellcrafter#spellcraft-power-iv>) | 7 | 4 | 4d8 |
+| [<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_5.png" height="25" width="25" align="top" alt="Spellcraft Power V" />V](<Spellcrafter#spellcraft-power-v>) | 9 | 5 | 5d8 |
+| [<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration_6.png" height="25" width="25" align="top" alt="Spellcraft Power VI" />VI](<Spellcrafter#spellcraft-power-vi>) | 11 | 6 | 6d8 |
 
 <img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="40" width="40" align="left" alt="" />
 

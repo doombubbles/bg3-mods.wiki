@@ -7,7 +7,7 @@ Each delivery is a spell that costs an [<img src="Game/ActionResources_c/Icons/A
 
 Every [Spellcrafter](<Spellcrafter>) knows [<img src="images/ControllerIcons/skills_png/Action_Spellcrafter_Self_Utility.png" height="25" width="25" align="top" alt="Spellcraft Delivery: Self" />Spellcraft Delivery: Self](<#spellcraft-delivery-self>) and [<img src="images/ControllerIcons/skills_png/Action_Spellcrafter_Remote_Utility.png" height="25" width="25" align="top" alt="Spellcraft Delivery: Remote" />Spellcraft Delivery: Remote](<#spellcraft-delivery-remote>), and chooses 1 more delivery every odd numbered level.
 
-The Mana listed for each delivery is its starting cost. Your [Spellcraft Base](<Spellcraft-Bases>), [Spellcraft Effect](<Spellcraft-Effects>), [<img src="Game/ControllerUIIcons/skills_png/Skill_Sorcerer_Passive_Metamagic_HeightenedSpell.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power](<Spellcrafter#spellcraft-power>) and [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Spellcraft Focus](<Spellcrafter#spellcraft-focus>) toggles can add to it.
+The Mana listed for each delivery is its starting cost. Your [Spellcraft Base](<Spellcraft-Bases>), [Spellcraft Effect](<Spellcraft-Effects>), [<img src="Game/ControllerUIIcons/skills_png/Action_Mag_SpellSlotRestoration.png" height="25" width="25" align="top" alt="Spellcraft Power" />Spellcraft Power](<Spellcrafter#spellcraft-power>) and [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_IronMind.png" height="25" width="25" align="top" alt="Spellcraft Focus" />Spellcraft Focus](<Spellcrafter#spellcraft-focus>) toggles can add to it.
 
 Deliveries deal 1d8 of the base's damage, increasing with Spellcrafter level to 2d8 at level 5 and to 3d8 at level 10 due to [<img src="images/ControllerIcons/skills_png/Action_Spellcrafter_Remote_Utility.png" height="25" width="25" align="top" alt="Proficient Spellcrafting" />Proficient Spellcrafting](<Spellcrafter#proficient-spellcrafting>).
 
@@ -29,7 +29,7 @@ Deliveries deal 1d8 of the base's damage, increasing with Spellcrafter level to 
 - Costs 0 [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) for 1 target, 1 [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) for 2 targets or 2 [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) for 3 targets.
 - 18m range
 - Affect 1, 2 or 3 different target(s) from afar, dealing your Spellcraft base's damage or healing. Targets must succeed on the base's [Saving Throw](<https://bg3.wiki/wiki/Saving_throw>) or suffer your Spellcraft effect.
-- When at least 1 [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) is spent, targets will take half damage even if they succeed on the saving throw.
+- When at least 1 [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" width="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) is spent on the spell in total, targets will take half damage even if they succeed on the saving throw.
 
 ## Spell Attacks
 
