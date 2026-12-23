@@ -10,13 +10,13 @@
 
 ### Pact of Demonology
 
-Your patron grants you power from the twisting nether. You gain the ability to cast [<img src='Game/ControllerUIIcons/skills_png/Spell_Conjuration_PlanarAlly.png' height='25' align='top' alt='Conjure Fiend' />Conjure Fiend](<#conjure-fiend>).
+Your patron grants you power from the twisting nether. You gain the ability to cast [<img src="Game/ControllerUIIcons/skills_png/Spell_Conjuration_PlanarAlly.png" height="25" align="top" alt="Conjure Fiend" />Conjure Fiend](<#conjure-fiend>).
 
 <img src="Game/ControllerUIIcons/skills_png/Spell_Conjuration_PlanarAlly.png" height="40" align="left" alt="" />
 
 #### Conjure Fiend
 
-- Costs 1 [<img src='Game/ActionResources_c/Icons/ActionPoint.png' height='25' align='top' alt='Action Point' />Action](<https://bg3.wiki/wiki/Action>), 1 [<img src='Game/ActionResources_c/Icons/WarlockSpellSlot.png' height='25' align='top' alt='Warlock Spell Slot' />Warlock Spell Slot](<https://bg3.wiki/wiki/Warlock_Spell_Slot>)
+- Costs 1 [<img src="Game/ActionResources_c/Icons/ActionPoint.png" height="25" align="top" alt="Action Point" />Action](<https://bg3.wiki/wiki/Action>), 1 [<img src="Game/ActionResources_c/Icons/WarlockSpellSlot.png" height="25" align="top" alt="Warlock Spell Slot" />Warlock Spell Slot](<https://bg3.wiki/wiki/Warlock_Spell_Slot>)
 - Bring forth demons from the twisting nether to fight for you.
 - As a Level 2 Spell, summons 1 <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Imp'>Imp</a>
 - As a Level 3 Spell, summons 1 <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Hellsboar'>Hellsboar</a>, or 2 <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Imp'>Imps</a>

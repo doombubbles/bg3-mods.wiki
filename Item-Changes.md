@@ -6,6 +6,10 @@
 
 ## Act 1
 
+### Dank Crypt
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Amulet+of+Lost+Voices'>The Amulet of Lost Voices</a>** - Also grants the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Toll+the+Dead'>Toll the Dead</a> cantrip.
+
 ### Druid Grove
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Training+Shield'>Training Shield</a>** - Can be used without Shield Proficiency
@@ -18,17 +22,17 @@
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Spellthief'>Spellthief</a>** - Now +1 enchanted, and Arcane Vehemence no longer limited to once per short rest
 
-**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Dragon%27s+Grasp'>Dragon&#39;s Grasp</a> and <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Firestoker'>Firestoker</a>** - Now +1 enchanted, bonus damage to [<img src='Icons/Textures/Icons/Icons_Skills.DDS/Status_Burning.png' height='25' align='top' alt='Burning' />Burning](<https://bg3.wiki/wiki/Burning_(Condition)>) targets is 1d6 instead of 1d4
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Dragon%27s+Grasp'>Dragon&#39;s Grasp</a> and <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Firestoker'>Firestoker</a>** - Now +1 enchanted, bonus damage to [<img src="Icons/Textures/Icons/Icons_Skills.DDS/Status_Burning.png" height="25" align="top" alt="Burning" />Burning](<https://bg3.wiki/wiki/Burning_(Condition)>) targets is 1d6 instead of 1d4
 
-**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Rain+Dancer'>Rain Dancer</a>** - Now +1 enchanted, the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Create+Water'>Create Water</a> spell it grants is a [<img src='Game/ActionResources_c/Icons/BonusActionPoint.png' height='25' align='top' alt='Bonus Action' />Bonus Action](<https://bg3.wiki/wiki/Bonus_action>), and also gives the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Watery+Guidance'>Watery Guidance</a> passive.
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Rain+Dancer'>Rain Dancer</a>** - Now +1 enchanted, the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Create+Water'>Create Water</a> spell it grants is a [<img src="Game/ActionResources_c/Icons/BonusActionPoint.png" height="25" align="top" alt="Bonus Action" />Bonus Action](<https://bg3.wiki/wiki/Bonus_action>), and also gives the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Watery+Guidance'>Watery Guidance</a> passive.
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Nature%27s+Snare'>Nature&#39;s Snare</a>** - Fly Trap passive now applies to spell damage too, and properly synergizes with effects like <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Sharpened+Snare+Cuirass'>Sharpened Snare Cuirass</a>
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Komira%27s+Locket'>Komira&#39;s Locket</a>** - Its <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Dancing+Lights'>Dancing Lights</a> now makes creatures nearby take 1d4/2d4/3d4 Radiant damage (CON save) each turn like <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Moonbeam'>Moonbeam</a>
 
-### Dank Crypt
+### Forest
 
-**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Amulet+of+Lost+Voices'>The Amulet of Lost Voices</a>** - Also grants the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Toll+the+Dead'>Toll the Dead</a> cantrip.
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Fleetfingers'>Fleetfingers</a>** - Now works for any movement speed increasing status, and any jump spell, and you can stack up multiple uses of it in combat.
 
 ### Secluded Cove
 
@@ -44,7 +48,7 @@
 
 ### Owlbear Nest
 
-**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Oak+Father%27s+Embrace'>The Oak Father&#39;s Embrace</a>** - Base Armour Class increased to 14 and now grants [Balance](<https://bg3.wiki/wiki/Balance>). Deal an extra 1d6 [<img src='Game/Shared_c/c_damage_icons/c_ico_dmg_radiant.png' height='25' align='top' alt='Radiant Damage' />Radiant](<https://bg3.wiki/wiki/Radiant>) damage against Undead.
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Oak+Father%27s+Embrace'>The Oak Father&#39;s Embrace</a>** - Base Armour Class increased to 14 and now grants [Balance](<https://bg3.wiki/wiki/Balance>). Deal an extra 1d6 [<img src="Game/Shared_c/c_damage_icons/c_ico_dmg_radiant.png" height="25" align="top" alt="Radiant Damage" />Radiant](<https://bg3.wiki/wiki/Radiant>) damage against Undead.
 
 ### Riverside Teahouse
 
@@ -52,11 +56,21 @@
 
 ### Ancient Abode
 
-**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Staff+of+Crones'>Staff of Crones</a>** - Now grants <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Arcane+Enchantment+%2B1'>Arcane Enchantment +1</a>, and has a new toggled passive to replace its default <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Ray+of+Sickness'>Ray of Sickness</a> with a "Rays of Sickness" cantrip (1d8 damage, 1/2/3 targets)
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Staff+of+Crones'>Staff of Crones</a>** - Now grants <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Arcane+Enchantment+%2B1'>Arcane Enchantment +1</a>, and has a new toggled passive to replace its default <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Ray+of+Sickness'>Ray of Sickness</a> with a "Rays of Sickness" cantrip (1d8 damage, 1/2/3 targets, Poison DC is set to only 10)
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Ever-Seeing+Eye'>The Ever-Seeing Eye</a>** - Creatures you protect with <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Protection+from+Evil+and+Good'>Protection from Evil and Good</a> are also Immune to Blinded, Surprised, and Sleeping for its duration
 
+### The Risen Road
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Shattered+Flail'>Shattered Flail</a>** - Its healing now triggers other items that react to healing, such as <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Whispering+Promise'>The Whispering Promise</a>
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Reason%27s+Grasp'>Reason&#39;s Grasp</a>** - Now gives the temp hp whenever Rage ends early during combat, not just when using <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=End+Rage'>End Rage</a>, and if it ended from being downed you'll regain 1 HP.
+
 ### Zhentarim Hideout
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Rupturing+Blade'>Rupturing Blade</a>** - Special weapon action is now Once per Combat
+
+<!-- **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Rupturing+Blade'>Rupturing Blade</a>** - Also grants a Searing Blood passive: weapon attacks deal an extra 1d6 Fire damage, but you take 1d6 Slashing damage whenever you hit -->
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Gloves+of+Hail+of+Thorns'>Gloves of Hail of Thorns</a>** - Also makes <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Hail+of+Thorns'>Hail of Thorns</a> no longer cost a Bonus Action, and enemies have Disadvantage on its Saving Throw
 
@@ -68,7 +82,7 @@
 
 ### Shattered Sanctum
 
-**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Gold+Wyrmling+Staff'>Gold Wyrmling Staff</a>** - Provided <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Firebolt'>Firebolt</a> is now a once per combat bonus action
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Gold+Wyrmling+Staff'>Gold Wyrmling Staff</a>** - Provided <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Firebolt'>Firebolt</a> is now a once per short rest bonus action
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Blooded+Greataxe'>Blooded Greataxe</a>** - Damage bonus is now 1d6
 
@@ -86,12 +100,14 @@
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Faithbreaker'>Faithbreaker</a>** - Deals +1d4 Force damage if the wielder bears the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Absolute%27s+Brand'>Absolute&#39;s Brand</a>
 
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Amulet+of+Sel%C3%BBne%27s+Chosen'>Amulet of Selûne&#39;s Chosen</a>** - Unique spell is now a bonus action and restores 2d8, and has a new passive that makes creatures you heal gain Resistance to Necrotic Damage and Advantage on Wisdom Saving Throws and Perception Checks for 2 turns.
+
 ### Underdark
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Mourning+Frost'>Mourning Frost</a>**
  - DC for Chilled debuff is now your spell save DC instead of flat 12
  - Cold damage buff is 1d4 instead of 1
- - Provided Ray of Frost is now a once per combat bonus action
+ - Provided Ray of Frost is now a once per short rest bonus action
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Spectator+Eyes'>The Spectator Eyes</a>** - Spells cooldown is now once per combat
 
@@ -106,16 +122,6 @@
   - Lasts until Long Rest, or switching to a different melody
   - Whenever you heal a creature, give it 2 turns of Singing
 
-### Arcane Tower
-
-**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Club+of+Hill+Giant+Strength'>Club of Hill Giant Strength</a>** - Now properly sets Strength to 21 instead of 19
-
-### Selûnite Outpost
-
-**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Blast+Pendant'>The Blast Pendant</a>** - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Lightning+Blast'>Lightning Blast</a> cooldown is now once per combat, and deals damage for 2x the duration
-
-**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Helmet+of+Smiting'>Helmet of Smiting</a>** - Now triggers whenever you hit with any Smite (including Divine Smite), and its temporary hit points no longer expire after 2 turns
-
 ### Myconid Colony
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Ring+of+Mind-Shielding'>Ring of Mind-Shielding</a>** - Has a new effect that gives Advantage on Intelligence saving throws
@@ -123,6 +129,36 @@
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Circlet+of+Blasting'>Circlet of Blasting</a>** - Also makes <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Scorching+Ray'>Scorching Ray</a> shoot an additional ray
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Melf%27s+First+Staff'>Melf&#39;s First Staff</a>** - Also makes <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Melf%27s+Acid+Arrow'>Melf&#39;s Acid Arrow</a> apply its delayed damage for 2 turns on a hit, or 1 on a miss
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Lifebringer'>The Lifebringer</a>** - Temp HP no longer goes away when you lose Lightning Charges. Now also makes healing a creature grant them 3 Lightning Charges.
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Sunwalker%27s+Gift'>Sunwalker&#39;s Gift</a>** - Also grants the wearer +1 to Saving Throws while they're brightly illuminated.
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Herbalist%27s+Gloves'>Herbalist&#39;s Gloves</a>** - Now applies a full <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Protection+from+Poison'>Protection from Poison</a> on heal. Also grants a once per long rest Plant Growth cast, and <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Land%27s+Stride%3A+Plants'>Land&#39;s Stride: Plants</a>
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Ring+of+Jumping'>Ring of Jumping</a>** - The Enhance Leap spell granted now costs a Reaction instead of a Bonus Action and can be used once per combat instead of per short rest.
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Corrosive+Flail'>Corrosive Flail</a>** - Special weapon action is now Once per Combat
+
+
+
+### Arcane Tower
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Skybreaker'>Skybreaker</a>** - The Searing Smite cast it gives no longer mistakenly still costs a spell slot, and now can be used once per combat
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Mage%27s+Friend'>Mage&#39;s Friend</a>** - Also gives +1 to Spell Save DC and spell attack rolls if you are proficient in Arcana
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Club+of+Hill+Giant+Strength'>Club of Hill Giant Strength</a>** - Now properly sets Strength to 21 instead of 19
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Guiding+Light'>Guiding Light</a>** - Now gives a cast of Guiding Bolt once per short rest, and the "Guided Bolt" toggled passive (you have advantage on Guiding Bolt attack rollls, but Guiding Bolt no longer gives advantage on the next attack against the target)
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Staff+of+Arcane+Blessing'>Staff of Arcane Blessing</a>** - Now affects other sources of applying <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Bless'>Bless</a> as well, such as <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Whispering+Promise'>The Whispering Promise</a>
+
+### Selûnite Outpost
+f
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Blast+Pendant'>The Blast Pendant</a>** - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Lightning+Blast'>Lightning Blast</a> cooldown is now once per combat, and deals damage for 2x the duration
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Helmet+of+Smiting'>Helmet of Smiting</a>** - Now triggers whenever you hit with any Smite (including Divine Smite), and its temporary hit points no longer expire after 2 turns
 
 ### The Festering Cove
 
@@ -166,11 +202,15 @@
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Sword+of+Lifestealing'>Sword of Lifestealing</a>** - Damage and temp hp on crit increased from 10 to 15
 
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Cindersnap+Gloves'>Cindersnap Gloves</a>** - Now just gives the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Protection+from+Missiles'>Protection from Missiles</a> effect permanently
+
 ### Moonrise Towers
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Derivation+Cloak'>Derivation Cloak</a>** - Healing increased from 1d4 to 1d6, and also now correctly applies to the Poisoned condition from <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Basic+Poison'>Basic Poison</a>
 
-**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Poisoner%27s+Ring'>Poisoner&#39;s Ring</a>** - Added a new toggled passive to replace it's default <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Virulent+Venom'>Virulent Venom</a> with an alternate passive effect: Advantage on Attack Rolls for abilities that deal Poison damage, and ignoring Poison Resistance
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Poisoner%27s+Ring'>Poisoner&#39;s Ring</a>** - Added a new toggled passive to replace it's default <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Virulent+Venom'>Virulent Venom</a> with an alternate passive effect: Disadvantage on Saving Throws against your effects that inflict Poisoned, and ignoring Poison Resistance
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Robe+of+Exquisite+Focus'>Robe of Exquisite Focus</a>** - Now also makes you have advantage on attack rolls against creatures when you're concentrating on a spell effect on them.
 
 ### Gauntlet of Shar
 
@@ -206,6 +246,8 @@
 
 ### Lower City
 
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Abdel%27s+Trusted+Shield'>Abdel&#39;s Trusted Shield</a>** - Now just gives the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Protection+from+Missiles'>Protection from Missiles</a> effect permanently
+
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Handmaiden%27s+Mace'>Handmaiden&#39;s Mace</a>** - Strength increased to 20, and gives you access to a 1d8 version of <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Shadow+Ambush'>Shadow Ambush</a>
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Viconia%27s+Priestess+Robe'>Viconia&#39;s Priestess Robe</a>** - Now gives <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Born+into+Darkness'>Born into Darkness</a> and lets you use <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Shar%27s+Aegis'>Shar&#39;s Aegis</a>, which grants <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Shar%27s+Protection'>Shar&#39;s Protection</a>
@@ -221,6 +263,8 @@
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Quickspell+Gloves'>Quickspell Gloves</a>** - Effect now usable once per combat instead of Short Rest
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Robe+of+the+Weave'>Robe of the Weave</a>** - Now has the more powerful <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Arcane+Enchantment+%2B2'>Arcane Enchantment +2</a>, heals 1d6 per spell level, and also grants the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Spell+Resistance'>Spell Resistance</a> passive
+
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Foebreaker'>Foebreaker</a>** - This weapon deals extra damage based on the size of the creature being attacked. 1d4 for Tiny, 1d6 for Small, 1d8 for Medium, 1d10 for Large, and 1d12 for Huge.
 
 ### Ramazith's Tower
 

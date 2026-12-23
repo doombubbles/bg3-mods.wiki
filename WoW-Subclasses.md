@@ -83,7 +83,7 @@ A new <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Favoured+Enemy'>Fav
 
 ### [Retribution Paladin](<Paladin---Retribution>)
 
-**Oath of Retribution** is a modded Subclass of [Paladin](<https://bg3.wiki/wiki/Paladin>) that focuses on using its [<img src='Game/ActionResources_c/Icons/ChannelOath.png' height='25' align='top' alt='Channel Oath Charge' />Channel Oath Charges](<https://bg3.wiki/wiki/Channel_Oath_Charge>) on empowered weapon attacks, with strong combat oriented Oath Spells.
+**Oath of Retribution** is a modded Subclass of [Paladin](<https://bg3.wiki/wiki/Paladin>) that focuses on using its [<img src="Game/ActionResources_c/Icons/ChannelOath.png" height="25" align="top" alt="Channel Oath Charge" />Channel Oath Charges](<https://bg3.wiki/wiki/Channel_Oath_Charge>) on empowered weapon attacks, with strong combat oriented Oath Spells.
 
 > "You are an instrument of retribution against those who dare defy the laws of the divine, a crusader judging and punishing the wicked."
 
@@ -93,7 +93,7 @@ A new <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Favoured+Enemy'>Fav
 
 ### [Holy Paladin](<Paladin---Holy>)
 
-**Oath of Holiness** is a modded Subclass of [Paladin](<https://bg3.wiki/wiki/Paladin>) that focuses on using its [<img src='Game/ActionResources_c/Icons/ChannelOath.png' height='25' align='top' alt='Channel Oath Charge' />Channel Oath Charges](<https://bg3.wiki/wiki/Channel_Oath_Charge>) on new empowered healing abilities, with support oriented Oath Spells.
+**Oath of Holiness** is a modded Subclass of [Paladin](<https://bg3.wiki/wiki/Paladin>) that focuses on using its [<img src="Game/ActionResources_c/Icons/ChannelOath.png" height="25" align="top" alt="Channel Oath Charge" />Channel Oath Charges](<https://bg3.wiki/wiki/Channel_Oath_Charge>) on new empowered healing abilities, with support oriented Oath Spells.
 
 > "You are a sacred knight dedicated to revitalizing your comrades, invoking the power of the Light to protect and to heal."
 
@@ -102,7 +102,7 @@ A new <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Favoured+Enemy'>Fav
 
 ### [Protection Paladin](<Paladin---Protection>)
 
-**Oath of Protection** is a modded Subclass of [Paladin](<https://bg3.wiki/wiki/Paladin>) that focuses on using its [<img src='Game/ActionResources_c/Icons/ChannelOath.png' height='25' align='top' alt='Channel Oath Charge' />Channel Oath Charges](<https://bg3.wiki/wiki/Channel_Oath_Charge>) on new shield-related abilities, with defensive oriented Oath Spells.
+**Oath of Protection** is a modded Subclass of [Paladin](<https://bg3.wiki/wiki/Paladin>) that focuses on using its [<img src="Game/ActionResources_c/Icons/ChannelOath.png" height="25" align="top" alt="Channel Oath Charge" />Channel Oath Charges](<https://bg3.wiki/wiki/Channel_Oath_Charge>) on new shield-related abilities, with defensive oriented Oath Spells.
 
 > "You are an ardent defender of the Light, using holy magic to shield yourself and defend allies from attackers."
 
@@ -113,7 +113,7 @@ A new <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Favoured+Enemy'>Fav
 
 ### [Destruction Warlock](<Warlock---Destruction>)
 
-**Pact of Destruction** is a modded [Warlock](<https://bg3.wiki/wiki/Warlock>) [Pact](<https://bg3.wiki/wiki/Pact_Boon>) that focuses on [<img src='Game/Shared_c/c_damage_icons/c_ico_dmg_fire.png' height='25' align='top' alt='Fire Damage' />Fire](<https://bg3.wiki/wiki/Fire>) spells as an alternative to [<img src='Game/ControllerUIIcons/skills_png/Spell_Evocation_EldritchBlast.png' height='25' align='top' alt='Eldritch Blast' />Eldritch Blast](<https://bg3.wiki/wiki/Eldritch_Blast>).
+**Pact of Destruction** is a modded [Warlock](<https://bg3.wiki/wiki/Warlock>) [Pact](<https://bg3.wiki/wiki/Pact_Boon>) that focuses on [<img src="Game/Shared_c/c_damage_icons/c_ico_dmg_fire.png" height="25" align="top" alt="Fire Damage" />Fire](<https://bg3.wiki/wiki/Fire>) spells as an alternative to [<img src="Game/ControllerUIIcons/skills_png/Spell_Evocation_EldritchBlast.png" height="25" align="top" alt="Eldritch Blast" />Eldritch Blast](<https://bg3.wiki/wiki/Eldritch_Blast>).
 
 
 <img align="right" alt="Pact of Demonology Icon" height="100" src="Game/ControllerUIIcons/skills_png/PassiveFeature_DraconicAncestry_Red.png" />
@@ -130,7 +130,7 @@ A new <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Favoured+Enemy'>Fav
 
 ### [Fire Wizard](<Wizard---Fire>)
 
-**Fire** is a modded Subclass of [Wizard](<https://bg3.wiki/wiki/Wizard>) that focuses on utilizing [<img src='Game/Shared_c/c_damage_icons/c_ico_dmg_fire.png' height='25' align='top' alt='Fire Damage' />Fire](<https://bg3.wiki/wiki/Fire>) spells and synergizing with Critical Hits.
+**Fire** is a modded Subclass of [Wizard](<https://bg3.wiki/wiki/Wizard>) that focuses on utilizing [<img src="Game/Shared_c/c_damage_icons/c_ico_dmg_fire.png" height="25" align="top" alt="Fire Damage" />Fire](<https://bg3.wiki/wiki/Fire>) spells and synergizing with Critical Hits.
 > "Beyond the eight traditional schools of magic, Wizards can also specialize in mastering primordial elements like Fire."
 
 
@@ -138,7 +138,7 @@ A new <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Favoured+Enemy'>Fav
 
 ### [Frost Wizard](<Wizard---Frost>)
 
-**Frost** is a modded Subclass of [Wizard](<https://bg3.wiki/wiki/Wizard>) that focuses on utilizing [<img src='Game/Shared_c/c_damage_icons/c_ico_dmg_cold.png' height='25' align='top' alt='Cold Damage' />Cold](<https://bg3.wiki/wiki/Cold>) spells
+**Frost** is a modded Subclass of [Wizard](<https://bg3.wiki/wiki/Wizard>) that focuses on utilizing [<img src="Game/Shared_c/c_damage_icons/c_ico_dmg_cold.png" height="25" align="top" alt="Cold Damage" />Cold](<https://bg3.wiki/wiki/Cold>) spells
 > "Beyond the eight traditional schools of magic, Wizards can also specialize in mastering the force of cold."
 
 
@@ -147,7 +147,7 @@ A new <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Favoured+Enemy'>Fav
 
 ### [Arcane Wizard](<Wizard---Arcane>)
 
-**Arcane** is a modded Subclass of [Wizard](<https://bg3.wiki/wiki/Wizard>) that focuses on utilizing [<img src='Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png' height='25' align='top' alt='Arcane Recovery Charge' />Arcane Recovery Charges](<https://bg3.wiki/wiki/Arcane_Recovery>) in new ways.
+**Arcane** is a modded Subclass of [Wizard](<https://bg3.wiki/wiki/Wizard>) that focuses on utilizing [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" align="top" alt="Arcane Recovery Charge" />Arcane Recovery Charges](<https://bg3.wiki/wiki/Arcane_Recovery>) in new ways.
 
 > "Beyond the eight traditional schools of magic, Wizards can also specialize in manipulating the very weave itself."
 
