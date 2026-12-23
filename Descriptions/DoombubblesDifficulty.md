@@ -17,7 +17,7 @@ Explanation: This is an experiment aimed at changing the incentives around "Poti
 ## Main Changes
 
 ### <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Tavern+Brawler'>Tavern Brawler</a>
-- Now uses your [Proficiency Bonus](<https://bg3.wiki/wiki/Proficiency>) instead of your [<img src="Game/AbilityIcons/strength.png" height="25" align="top" alt="Strength Modifier" />Strength modifier](<https://bg3.wiki/wiki/Strength> 'Strength Modifier')
+- Now uses your [Proficiency Bonus](<https://bg3.wiki/wiki/Proficiency>) instead of your [<img src="Game/AbilityIcons/strength.png" height="25" width="25" align="top" alt="Strength Modifier" />Strength modifier](<https://bg3.wiki/wiki/Strength> 'Strength Modifier')
 
 ### <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Arcane+Acuity'>Arcane Acuity</a>
 - Stacks capped at 5 instead of 10
@@ -33,7 +33,7 @@ Explanation: This is an experiment aimed at changing the incentives around "Poti
 ### <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Wild+Shape%3A+Earth+Myrmidon'>Wild Shape: Earth Myrmidon</a>
 
 - Tavern Brawler no longer double dips its damage bonuses
-- Now deals 1d10 [<img src="Game/Shared_c/c_damage_icons/c_ico_dmg_thunder.png" height="25" align="top" alt="Thunder Damage" />Thunder damage](<https://bg3.wiki/wiki/Thunder>), in line with the tooltip and the other myrmidon wild shape forms
+- Now deals 1d10 [<img src="Game/Shared_c/c_damage_icons/c_ico_dmg_thunder.png" height="25" width="19" align="top" alt="Thunder Damage" />Thunder damage](<https://bg3.wiki/wiki/Thunder>), in line with the tooltip and the other myrmidon wild shape forms
 
 ### <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Vulnerability'>Vulnerability</a>
 
@@ -68,7 +68,7 @@ Level 1
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Longstrider'>Longstrider</a>
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Enhance+Leap'>Jump</a>
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Mage+Armour'>Mage Armour</a>
-- [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_ProtectionFromEvilAndGood_2.png" height="25" align="top" alt="Protection from Evil and Good" />Protection from Evil and Good](<https://bg3.wiki/wiki/Protection_from_Evil_and_Good>)
+- [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_ProtectionFromEvilAndGood_2.png" height="25" width="25" align="top" alt="Protection from Evil and Good" />Protection from Evil and Good](<https://bg3.wiki/wiki/Protection_from_Evil_and_Good>)
 
 Level 2
 
@@ -87,7 +87,7 @@ Level 3
 - [Fly](<https://bg3.wiki/wiki/Fly>)
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Feign+Death'>Feign Death</a>
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Gaseous+Form'>Gaseous Form</a>
-- [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_ProtectionFromEnergy.png" height="25" align="top" alt="Protection from Energy" />Protection from Energy](<https://bg3.wiki/wiki/Protection_from_Energy>)
+- [<img src="Game/ControllerUIIcons/skills_png/Spell_Abjuration_ProtectionFromEnergy.png" height="25" width="25" align="top" alt="Protection from Energy" />Protection from Energy](<https://bg3.wiki/wiki/Protection_from_Energy>)
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Remove+Curse'>Remove Curse</a>
 - <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Speak+with+Dead'>Speak with Dead</a>
 

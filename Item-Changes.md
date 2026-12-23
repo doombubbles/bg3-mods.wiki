@@ -22,9 +22,9 @@
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Spellthief'>Spellthief</a>** - Now +1 enchanted, and Arcane Vehemence no longer limited to once per short rest
 
-**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Dragon%27s+Grasp'>Dragon&#39;s Grasp</a> and <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Firestoker'>Firestoker</a>** - Now +1 enchanted, bonus damage to [<img src="Icons/Textures/Icons/Icons_Skills.DDS/Status_Burning.png" height="25" align="top" alt="Burning" />Burning](<https://bg3.wiki/wiki/Burning_(Condition)>) targets is 1d6 instead of 1d4
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Dragon%27s+Grasp'>Dragon&#39;s Grasp</a> and <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Firestoker'>Firestoker</a>** - Now +1 enchanted, bonus damage to [<img src="Icons/Textures/Icons/Icons_Skills.DDS/Status_Burning.png" height="25" width="25" align="top" alt="Burning" />Burning](<https://bg3.wiki/wiki/Burning_(Condition)>) targets is 1d6 instead of 1d4
 
-**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Rain+Dancer'>Rain Dancer</a>** - Now +1 enchanted, the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Create+Water'>Create Water</a> spell it grants is a [<img src="Game/ActionResources_c/Icons/BonusActionPoint.png" height="25" align="top" alt="Bonus Action" />Bonus Action](<https://bg3.wiki/wiki/Bonus_action>), and also gives the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Watery+Guidance'>Watery Guidance</a> passive.
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Rain+Dancer'>Rain Dancer</a>** - Now +1 enchanted, the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Create+Water'>Create Water</a> spell it grants is a [<img src="Game/ActionResources_c/Icons/BonusActionPoint.png" height="25" width="25" align="top" alt="Bonus Action" />Bonus Action](<https://bg3.wiki/wiki/Bonus_action>), and also gives the <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Watery+Guidance'>Watery Guidance</a> passive.
 
 **<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Nature%27s+Snare'>Nature&#39;s Snare</a>** - Fly Trap passive now applies to spell damage too, and properly synergizes with effects like <a href='https://bg3.wiki/w/index.php?go=Go&amp;search=Sharpened+Snare+Cuirass'>Sharpened Snare Cuirass</a>
 
@@ -48,7 +48,7 @@
 
 ### Owlbear Nest
 
-**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Oak+Father%27s+Embrace'>The Oak Father&#39;s Embrace</a>** - Base Armour Class increased to 14 and now grants [Balance](<https://bg3.wiki/wiki/Balance>). Deal an extra 1d6 [<img src="Game/Shared_c/c_damage_icons/c_ico_dmg_radiant.png" height="25" align="top" alt="Radiant Damage" />Radiant](<https://bg3.wiki/wiki/Radiant>) damage against Undead.
+**<a href='https://bg3.wiki/w/index.php?go=Go&amp;search=The+Oak+Father%27s+Embrace'>The Oak Father&#39;s Embrace</a>** - Base Armour Class increased to 14 and now grants [Balance](<https://bg3.wiki/wiki/Balance>). Deal an extra 1d6 [<img src="Game/Shared_c/c_damage_icons/c_ico_dmg_radiant.png" height="25" width="19" align="top" alt="Radiant Damage" />Radiant](<https://bg3.wiki/wiki/Radiant>) damage against Undead.
 
 ### Riverside Teahouse
 

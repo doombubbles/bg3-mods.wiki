@@ -2,13 +2,13 @@
 
 ## New Class Variants
 
-<img src="images/ClassIcons/Witch.png" height="40" align="left" alt="" />
+<img src="images/ClassIcons/Witch.png" height="40" width="40" align="left" alt="" />
 
 ### [Witch](<Witch>)
 
 **Witch** is an experimental class varient of [Warlock](<https://bg3.wiki/wiki/Warlock>) that uses normal Spell Slot progression instead of Pact Magic.
 
-<img src="images/ClassIcons/Magician.png" height="40" align="left" alt="" />
+<img src="images/ClassIcons/Magician.png" height="40" width="40" align="left" alt="" />
 
 ### [Magician](<Magician>)
 
@@ -16,11 +16,11 @@
 
 ## New Subclasses
 
-<img src="images/ClassIcons/StandardMagic.png" height="40" align="left" alt="" />
+<img src="images/ClassIcons/StandardMagic.png" height="40" width="40" align="left" alt="" />
 
 ### [Standard Magic Sorcerer](<Sorcerer---Standard-Magic>)
 
-**Standard Magic** is a modded [Sorcerer](<https://bg3.wiki/wiki/Sorcerer>) Subclass that turns the unpredictable effects of [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_WildMagicSurge.png" height="25" align="top" alt="Wild Magic" />Wild Magic](<https://bg3.wiki/wiki/Wild_Magic>) into a collection of spells you can learn and cast deliberately.
+**Standard Magic** is a modded [Sorcerer](<https://bg3.wiki/wiki/Sorcerer>) Subclass that turns the unpredictable effects of [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_WildMagicSurge.png" height="25" width="25" align="top" alt="Wild Magic" />Wild Magic](<https://bg3.wiki/wiki/Wild_Magic>) into a collection of spells you can learn and cast deliberately.
 
 ## Class Changes
 
