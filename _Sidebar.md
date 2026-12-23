@@ -86,7 +86,7 @@
 - [Bard](<Bard-Changes>)
 - [Cleric](<Cleric-Changes>)
 - [Druid](<Druid-Changes>)
-  - [Wild Aspect](<Druid---Wild-Aspect>)
+  - [Wild Aspect](<Druid-Changes#wild-aspect>)
 - [Fighter](<Fighter-Changes>)
 - [Monk](<Monk-Changes>)
 - [Paladin](<Paladin-Changes>)

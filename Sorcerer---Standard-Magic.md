@@ -2,7 +2,11 @@
 
 <img align="right" alt="Standard Magic class icon" height="150" src="images/ClassIcons/StandardMagic.png" />
 
+<!-- excerpt: overview -->
+
 **Standard Magic** is a modded [Sorcerer](<https://bg3.wiki/wiki/Sorcerer>) Subclass that turns the unpredictable effects of [<img src="Game/ControllerUIIcons/skills_png/PassiveFeature_WildMagicSurge.png" height="25" align="top" alt="Wild Magic" />Wild Magic](<https://bg3.wiki/wiki/Wild_Magic>) into a collection of spells you can learn and cast deliberately.
+
+<!-- /excerpt: overview -->
 
 > "Your powers come from ancient forces of order. They churn within you - waiting to burst free at times of your choosing."
 

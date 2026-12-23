@@ -2,13 +2,12 @@
 
 <!-- markdownlint-configure-file {"MD013": false, "MD033": false, "MD024": {"siblings_only": true}, "MD036": false, "MD055": false, "MD056": false} -->
 
-**Spellcrafter** is a new class added by the Spellcrafting mod. Instead of getting [<img src="Game/Tooltips/ico_spellSlotTT.png" height="25" align="top" alt="Spell Slot" />Spell Slots](<https://bg3.wiki/wiki/Spell_slot>) and learning normal spells, Spellcrafters get a pool of [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) to spend on customized spells that they assemble at the moment of casting. Crafted spells have 3 main components: a [Spellcraft Base](<Spellcraft-Bases>) that sets its damage type and/or saving throw, a [Spellcraft Delivery](<Spellcraft-Deliveries>) that sets its range / targets / area / etc., and optionally a [Spellcraft Effect](<Spellcraft-Effects>) to apply a status condition.
+**Spellcrafter** is a new class added by the Spellcrafting mod. Instead of getting [<img src="Game/Tooltips/ico_spellSlotTT.png" height="25" align="top" alt="Spell Slot" />Spell Slots](<https://bg3.wiki/wiki/Spell_slot>) and learning normal spells, Spellcrafters get a pool of [<img src="Game/ActionResources_c/Icons/ArcaneRecoveryPoint.png" height="25" align="top" alt="Mana" />Mana](<Spellcrafter#mana>) to spend on customized spells that they assemble at the moment of casting. Crafted spells have 3 main components: a [Spellcraft Base](<Spellcraft-Bases>) that sets its damage type and/or saving throw, a [Spellcraft Delivery](<Spellcraft-Deliveries>) that sets its range / targets / area / etc., and optionally a [Spellcraft Effect](<Spellcraft-Effects>) to apply a status condition. Spellcrafters use Intelligence for their casting.
 
-**Hotbar tip.** Press K and drag your Spellcraft toggles onto the main hotbar. Use the + button to make room.
+**Hotbar tip:** Press K and drag your Spellcraft toggles in the Common tab onto the main hotbar. Use the + button to make room, and the Lock icon to unlock for easier movement.
 
 <img align="right" alt="Spellcrafter Class Icon" height="150" src="images/ClassIcons/Spellcrafter.png" />
 
-Spellcrafters use Intelligence for their spellcasting.
 
 <h3>
 
